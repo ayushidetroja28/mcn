@@ -1,0 +1,14 @@
+.suggestion-profile-right-container {
+  width: 27%;
+}
+
+.suggestion-profile-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 50px;
+  gap: 1em;
+}
+
+.suggestion-profile-outlet {
+  flex: 1;
+}

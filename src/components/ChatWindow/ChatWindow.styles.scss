@@ -1,0 +1,48 @@
+@import "../../styles/variables";
+
+.btn-main {
+  .button {
+    display: block;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: 500;
+    background: #1f6bd9 !important;
+  }
+
+  .buttonSmall {
+    background: #4d4d4d;
+    border: 1px solid #4d4d4d;
+    color: #fff;
+  }
+}
+
+.popover {
+  --bs-popover-max-width: 367px !important;
+}
+
+.popover-body {
+  padding: 5px !important;
+}
+
+.chat-bottom {
+  .fixed-bottom {
+    width: 150px;
+    left: auto;
+  }
+}
+
+.chat-now-btn {
+  display: flex;
+  padding: 10px 15px;
+  border-radius: 23.5px;
+  color: #ffffff;
+  cursor: pointer;
+  background-color: #1f6bd9;
+  font-family: $font_montserrat;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* .button-cmp {
+  background-color: #1f6bd9 !important;
+} */

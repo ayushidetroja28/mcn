@@ -1,0 +1,14 @@
+.cep-interview-wrapper {
+  padding: 40px 50px 0px 50px;
+}
+
+.cep-interview-inner-wrapper {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+.cep-card-item-interview-container {
+  flex: 1;
+  min-width: 400px;
+}

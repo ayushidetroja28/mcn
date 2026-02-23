@@ -1,0 +1,22 @@
+.training-list-trainings-container {
+  display: flex;
+  gap: 2em;
+}
+
+.training-list-sub-header {
+  margin: 0;
+  margin-bottom: 20px;
+}
+
+.training-list-label {
+  margin-bottom: 5px;
+  color: #a8a8a8;
+}
+
+.training-list-container {
+  padding: 40px 50px 0px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* height: 80vh; */
+}

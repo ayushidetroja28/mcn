@@ -1,0 +1,17 @@
+RewriteEngine On
+RewriteBase /
+
+# Redirect non-www to www for HTTPS requests
+RewriteCond %{HTTPS} on
+RewriteCond %{HTTP_HOST} ^mycareernext\.com$ [NC]
+RewriteRule ^(.*)$ https://www.mycareernext.com/$1 [L,R=301]
+
+# Redirect HTTP to HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
+
+# Existing rules for ReactJS routing
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.html [L]

@@ -1,0 +1,48 @@
+.past-projects-container {
+  padding: 40px 50px;
+}
+
+.past-projects-sub-container {
+  display: flex;
+  gap: 1em;
+}
+
+.past-projects-list-container {
+  flex: 1;
+}
+
+.project-detail-header-text-container {
+  position: relative;
+}
+
+@media screen and (max-width: 965px) {
+  .performance-tip-container .choose-test-your-performance-container {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 1375px) {
+  .past-projects-sub-container {
+    flex-direction: column;
+  }
+  .performance-ratings-container .choose-test-your-performance-container {
+    width: 100%;
+  }
+}
+
+
+
+@media screen and (max-width: 670px) {
+  .requested-survey-filter-button-container.past-projects-filter-button-container {
+    display: none;
+  }
+  .requested-surveys-navigate-container.past-projects-navigate-container {
+    display: flex;
+  }
+}
+
+@media screen and (min-width: 670px) {
+  .requested-surveys-navigate-container.past-projects-navigate-container {
+    display: none;
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="5" viewBox="0 0 7 5">
+    <defs>
+        <filter id="prefix__a" width="100%" height="100%" x="0%" y="0%" filterUnits="objectBoundingBox">
+            <feGaussianBlur in="SourceGraphic"/>
+        </filter>
+    </defs>
+    <path fill="#FFF" d="M1869 2442v-2.069h1.474V2442H1869zm2.763 0v-3.62h1.474v3.62h-1.474zm2.763 0v-5H1876v5h-1.474z" filter="url(#prefix__a)" transform="translate(-1869 -2437)"/>
+</svg>

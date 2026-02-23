@@ -1,0 +1,79 @@
+.cep-profile-layout-container {
+  display: flex;
+  padding: 40px 50px 0 50px;
+  height: 100%;
+}
+
+.cep-profile-layout-outlet-container {
+  flex: 1;
+}
+
+.app-right-cep-profile-layout {
+  margin-top: 0 !important;
+}
+
+@media screen and (max-width: 450px) {
+  .cep-profile-layout-container {
+    padding: 0px 0px 0 10px;
+  }
+  .cep-career-goals-container {
+    padding-right: 0px;
+  }
+}
+@media screen and (max-width: 990px) {
+  .cep-profile-wide-screen-container {
+    display: none;
+  }
+  .cep-profile-layout-container {
+    padding-right: 0;
+  }
+  .navigation-layout-cep-outlet {
+    padding: 00;
+  }
+  .cep-profile-layout-container {
+    padding-top: 0;
+  }
+  .cep-career-goals-container {
+    padding-top: 40px;
+  }
+}
+@media screen and (min-width: 990px) {
+  .cep-profile-layout-container
+    .cep-profile-small-screen-container.navigation-layout-content-container.navigation-layout-collapsable-content-container {
+    display: none;
+  }
+}
+@media screen and (max-width: 420px) {
+  .question-next-button-container.cep-career-goals-button-container {
+    flex-direction: column;
+  }
+  .question-next-button-container.cep-career-goals-button-container
+    .generic-button-two-container {
+    width: 100%;
+  }
+  .question-next-button-container.cep-career-goals-button-container
+    .generic-button-two-container
+    .generic-button-two-back-image {
+    margin-right: 150px;
+  }
+  .cep-time-commitment-container.cep-career-goals-container
+    .cep-tip-container-main {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 682px) {
+  .cep-slider-one-text-container.cep-slider-text-container {
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 530px) {
+  .question-tip-image {
+    width: 80px;
+  }
+  .cep-time-commitment-container.cep-career-goals-container
+    .cep-tip-container-main {
+    bottom: 90px;
+  }
+}

@@ -1,0 +1,48 @@
+.question-tip-image {
+  width: 117px;
+}
+
+.question-tip-close-icon {
+  width: 14px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.question-tip-dialog-image {
+  width: 20px;
+  text-align: right;
+}
+
+.question-tip-text-container {
+  width: 200px;
+  height: 125px;
+  background-color: #fff;
+  position: absolute;
+  top: -70px;
+  left: -192px;
+}
+
+.question-tip-close-icon-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.question-tip-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.question-tip-text {
+  margin-top: 5px;
+  width: 80%;
+  text-align: center;
+}
+
+.question-tip-container {
+  position: absolute;
+  top: 59vh;
+  left: 80vh;
+}

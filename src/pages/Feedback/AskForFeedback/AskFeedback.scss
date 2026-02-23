@@ -1,0 +1,473 @@
+@import "../../../styles/variables";
+
+::placeholder {
+  color: #9e9e9e;
+  font-family: $font_open_sans;
+  font-size: 16px;
+  font-weight: normal;
+  opacity: 1;
+  /* Firefox */
+}
+
+.ask-feedback-bottom-connection {
+  .fixed-bottom {
+    margin-left: 500px;
+    font-size: 12px;
+    font-family: $font_open_sans !important;
+    font-weight: normal;
+    color: #666666;
+
+    .pop-up {
+      max-width: 203px;
+      top: -85px;
+      right: 53px;
+    }
+  }
+}
+
+.ask-feedback-bottom-relation {
+  .fixed-bottom {
+    margin-left: 500px;
+    font-size: 12px;
+    font-family: $font_open_sans !important;
+    font-weight: normal;
+    color: #666666;
+
+    .pop-up {
+      max-width: 203px;
+      top: -68px;
+      right: 53px;
+    }
+  }
+}
+
+.ask-feedback-bottom {
+  .fixed-bottom {
+    margin-left: 500px;
+    font-size: 12px;
+    font-family: $font_open_sans !important;
+    font-weight: normal;
+    color: #666666;
+
+    .pop-up {
+      max-width: 203px;
+      top: -55px;
+      right: 53px;
+    }
+  }
+}
+
+.step-text {
+  font-family: $font_open_sans;
+  font-size: 12px;
+  font-weight: 600;
+  color: #a8a8a8;
+}
+
+.step-header {
+  font-family: $font_montserrat;
+  font-size: 24px;
+  font-weight: bold;
+  color: #212121;
+}
+
+.step-sub-header {
+  font-family: $font_open_sans;
+  font-size: 14px;
+  font-weight: normal;
+  color: #666666;
+}
+
+.choose-skill {
+  .react-checkbox-tree {
+    font-size: 14px !important;
+  }
+
+  font-family: $font_open_sans !important;
+  font-size: 14px !important;
+  font-weight: 600;
+
+  .rct-text label {
+    border-radius: 4px;
+    border: solid 1px #1f6bd9;
+    background-color: rgba(31, 107, 217, 0.06);
+    margin-top: 6px;
+  }
+}
+
+.selected-skills-div {
+  background: #fff;
+  min-height: 350px;
+  box-shadow: 0 0px 4px rgb(0 0 0 / 28%);
+  padding: 15px;
+  border-radius: 5px;
+  max-height: 500px;
+  overflow-y: scroll;
+  overflow-x: hidden;
+
+  .title {
+    font-family: $font_montserrat;
+    font-size: 12px;
+    font-weight: bold;
+  }
+
+  .nodata {
+    font-family: $font_open_sans;
+    font-size: 12px;
+    font-weight: 600;
+    color: #666666;
+  }
+}
+
+.skill-name {
+  border: 1px solid #f5cf4a;
+  padding: 2px 14px 6px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0px 10px 10px 0px;
+
+  .level {
+    font-family: $font_open_sans;
+    font-size: 10px;
+    font-weight: normal;
+  }
+}
+
+.edit-skill-name {
+  width: 150px;
+}
+
+.skill-name span {
+  color: #f5cf4a;
+  font-size: 18px;
+  padding-left: 4px;
+  position: relative;
+  top: -1px;
+  cursor: pointer;
+}
+
+.selected-skill {
+  .title {
+    font-family: $font_montserrat;
+    font-size: 12px;
+    font-weight: bold;
+  }
+
+  .pill {
+    padding: 4px 5px 6px 12px;
+    border-radius: 21px;
+    border: solid 0.5px #f4c92e;
+    background-color: rgba(244, 201, 46, 0.05);
+  }
+
+  .text {
+    font-family: $font_open_sans;
+    font-size: 12px;
+    font-weight: 600;
+  }
+}
+
+.search {
+  border-radius: 7px;
+  border: solid 1px #f4c92e;
+  max-width: 270px;
+
+  input {
+    background-color: transparent;
+    border-radius: 0px !important;
+    border: transparent;
+    font-family: $font_open_sans;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  input:focus-visible {
+    outline: none !important;
+  }
+}
+
+.select-connection {
+  max-width: 240px;
+
+  .name {
+    font-family: $font_montserrat;
+    font-size: 14px;
+    font-weight: bold;
+    color: #212121;
+  }
+
+  .designation {
+    font-family: $font_open_sans;
+    font-size: 10px;
+    font-weight: normal;
+    color: #9e9e9e;
+  }
+
+  .profile-score {
+    width: 77px;
+    border-radius: 4px;
+    background-color: #e0d9ff;
+
+    .score {
+      font-family: $font_open_sans;
+      font-size: 11px;
+      font-weight: 600;
+      color: #272b41;
+    }
+
+    .text {
+      font-family: $font_open_sans;
+      font-size: 9px;
+      font-weight: normal;
+      color: rgba(39, 43, 65, 0.54);
+    }
+  }
+
+  .level {
+    width: 77px;
+    border-radius: 4px;
+    background-color: #caf7f0;
+
+    .score {
+      font-family: $font_open_sans;
+      font-size: 11px;
+      font-weight: 600;
+      color: #272b41;
+    }
+
+    .text {
+      font-family: $font_open_sans;
+      font-size: 9px;
+      font-weight: normal;
+      color: rgba(39, 43, 65, 0.54);
+    }
+  }
+
+  .select-connection-btn {
+    font-family: $font_montserrat;
+    font-size: 14px;
+    font-weight: 500;
+  }
+}
+
+.invite {
+  font-family: $font_open_sans;
+  font-size: 16px;
+  font-weight: 600;
+
+  .text {
+    color: #1f6bd9;
+  }
+}
+
+.invite-modal {
+  .modal-name {
+    font-size: 18px;
+    font-family: $font_montserrat;
+    font-weight: bold;
+  }
+
+  .email-label {
+    font-family: $font_open_sans;
+    font-size: 12px;
+    font-weight: 600;
+    color: #9e9e9e;
+  }
+
+  .email {
+    border-radius: 4px;
+    border: solid 1px #f4c92e;
+    // max-width: 236px;
+
+    input {
+      border-radius: 0px !important;
+      border: transparent;
+      font-family: $font_open_sans;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    input:focus-visible {
+      outline: none !important;
+    }
+  }
+
+  .send-invite-btn {
+    font-size: 16px;
+    font-weight: 500;
+    font-family: $font_montserrat;
+
+    .disable {
+      background-color: #ebebeb !important;
+      color: #9e9e9e;
+      border: none;
+    }
+
+    .enable {
+      background-color: #1f6bd9 !important;
+      color: #ffffff;
+      border: none;
+    }
+  }
+}
+
+.invite-done-modal {
+  --bs-modal-width: 400px;
+
+  .invite-text {
+    font-size: 20px;
+    font-family: $font_montserrat;
+    font-weight: bold;
+    color: #7ed321;
+  }
+
+  .invite-description {
+    max-width: 200px;
+    font-family: $font_open_sans;
+    font-weight: normal;
+    font-size: 14px;
+    color: #666666;
+  }
+
+  .button-hurray {
+    width: 150px;
+    height: 50px;
+    border-radius: 25px !important;
+    font-size: 16px;
+    color: white;
+    font-family: $font_montserrat;
+    font-weight: bold;
+    background-color: #1f6bd9;
+  }
+
+  .emogi-m {
+    margin-top: -58px;
+  }
+}
+
+.relation-select {
+  width: 356px;
+  font-family: $font_open_sans;
+  // font-size: 16px;
+  font-weight: 600;
+
+  .label {
+    font-family: $font_open_sans;
+    font-size: 12px;
+    font-weight: 600;
+    color: #9e9e9e;
+  }
+
+  .css-1nmdiq5-menu {
+    z-index: 9999;
+  }
+}
+
+.survey-bottom {
+  .fixed-bottom {
+    background-color: #fafafa;
+    margin-left: 260px;
+  }
+
+  .send-request-btn {
+    font-size: 16px;
+    font-weight: 500;
+    font-family: $font_montserrat;
+
+    .disable {
+      background-color: #ebebeb;
+      background: #ebebeb !important;
+      color: #9e9e9e;
+      border: none;
+    }
+
+    .enable {
+      background-color: #1f6bd9;
+      background: #1f6bd9 !important;
+      color: #ffffff;
+      border: none;
+    }
+  }
+}
+
+.select-connection-cards-wrapper {
+  height: 50vh;
+  overflow-y: scroll;
+}
+
+.select-connection-send-request-wrapper {
+  border-top: 1px solid rgba(51, 51, 51, 0.1);
+}
+
+.view-feedback.select-connection-button-pressed {
+  box-shadow: 0 2px 10px #21212178 inset;
+}
+
+.feedback {
+  .select-connection-email-invite-input {
+    width: 300px;
+  }
+
+}
+
+
+@media (max-width: 992px) {
+  .survey-bottom {
+    .fixed-bottom {
+      margin-left: 50px;
+      margin-right: 50px;
+    }
+  }
+}
+
+.select-relation {
+  .css-t3ipsp-control {
+    height: 50px;
+    border-color: #f5cc39 !important;
+    box-shadow: 0 0 0 1px #f5cc39 !important;
+  }
+
+  .css-tr4s17-option {
+    background-color: #f5cc39 !important;
+  }
+
+  .css-1224hz6-option {
+    background-color: #ffffff !important;
+  }
+
+  .css-d7l1ni-option {
+    background-color: #fafafa !important;
+  }
+
+  .css-13cymwt-control {
+    height: 50px;
+    border-color: #f5cc39 !important;
+    background-color: #fafafa !important;
+  }
+
+  .css-sp6brv-option {
+    background-color: transparent !important;
+  }
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #faf7f0;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #f5cc39;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #fdce24;
+}

@@ -1,0 +1,33 @@
+.add-connection-candidate-list-wrapper {
+  height: 52vh;
+  overflow-y: scroll;
+}
+
+.add-connection-footer-container {
+  padding: 10px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.candidate-list-wrapper-container {
+  width: 100%;
+}
+
+.react-tel-input {
+  margin-right: 10px;
+  width: 320px !important;
+  height: 43px !important;
+
+  .form-control {
+    height: 43px !important;
+    width: 370px !important;
+    background: #FFFFFF !important;
+    border: 1px solid #f4c92f !important;
+  }
+
+  .flag-dropdown {
+    height: 43px !important;
+    background: #f4c92f2b !important;
+    border: 1px solid #f4c92f !important;
+  }
+}

@@ -1,0 +1,21 @@
+.take-survey-question-text {
+  text-transform: uppercase;
+}
+
+.survey-response-answer-container {
+  margin-top: 40px;
+}
+
+.survey-response-question-type {
+  margin-left: 4px;
+}
+
+.take-survey-required-question-asterix {
+  color: tomato;
+}
+
+@media screen and (max-width: 900px) {
+  .survey-response-tip-container {
+    display: none;
+  }
+}

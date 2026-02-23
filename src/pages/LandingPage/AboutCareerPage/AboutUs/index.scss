@@ -1,0 +1,238 @@
+.about-page {
+
+    --primary-blue: #3E5AFF;
+    --light-blue: #EEF1FF;
+    --dark-text: #333333;
+    --light-text: #666666;
+    --white: #FFFFFF;
+
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        color: var(--dark-text) !important;
+        line-height: 1.6;
+    }
+
+    .hero {
+        background-color: var(--primary-blue) !important;
+        color: var(--white) !important;
+        padding: 80px 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 20px;
+        font-weight: 700;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+        max-width: 800px;
+        margin: 0 auto;
+        opacity: 0.9;
+        color: #FFFFFF;
+    }
+
+    .mission {
+        padding: 80px 0;
+        background-color: var(--white) !important;
+    }
+
+    .mission-content {
+        display: flex;
+        align-items: center;
+        gap: 60px;
+    }
+
+    .mission-text {
+        flex: 1;
+    }
+
+    .mission-text h2 {
+        font-size: 2.2rem;
+        margin-bottom: 20px;
+        color: var(--primary-blue) !important;
+    }
+
+    .mission-list {
+        list-style-type: none;
+        margin-bottom: 20px;
+    }
+
+    .mission-list li {
+        position: relative;
+        padding-left: 25px;
+        margin-bottom: 12px;
+        color: var(--light-text) !important;
+        font-size: 1.1rem;
+    }
+
+    .mission-list li:before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        color: var(--primary-blue) !important;
+        font-weight: bold;
+    }
+
+    .mission-image {
+        flex: 1;
+    }
+
+    .mission-image img {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .offerings {
+        padding: 80px 0;
+        background-color: var(--light-blue) !important;
+    }
+
+    .offerings h2 {
+        text-align: center;
+        font-size: 2.2rem;
+        margin-bottom: 50px;
+        color: var(--primary-blue) !important;
+    }
+
+    .offerings-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+
+    .offering-card {
+        background-color: var(--white) !important;
+        border-radius: 10px;
+        padding: 30px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .offering-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .offering-card h3 {
+        color: var(--primary-blue) !important;
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    .offering-list {
+        list-style-type: none;
+    }
+
+    .offering-list li {
+        position: relative;
+        padding-left: 25px;
+        margin-bottom: 10px;
+        color: var(--light-text) !important;
+    }
+
+    .offering-list li:before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: var(--primary-blue) !important;
+        font-weight: bold;
+    }
+
+    .who-we-are {
+        padding: 80px 0;
+        background-color: var(--white) !important;
+    }
+
+    .who-we-are h2 {
+        text-align: center;
+        font-size: 2.2rem;
+        margin-bottom: 50px;
+        color: var(--primary-blue) !important;
+    }
+
+    .who-we-are-content {
+        display: flex;
+        align-items: center;
+        gap: 60px;
+    }
+
+    .who-we-are-text {
+        flex: 1;
+    }
+
+    .who-we-are-list {
+        list-style-type: none;
+    }
+
+    .who-we-are-list li {
+        position: relative;
+        padding-left: 25px;
+        margin-bottom: 12px;
+        color: var(--light-text) !important;
+        font-size: 1.1rem;
+    }
+
+    .who-we-are-list li:before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        color: var(--primary-blue) !important;
+        font-weight: bold;
+    }
+
+    .who-we-are-image {
+        flex: 1;
+    }
+
+    .who-we-are-image img {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .cta {
+        padding: 80px 0;
+        background-color: var(--primary-blue) !important;
+        color: var(--white);
+        text-align: center;
+    }
+
+    .cta h2 {
+        font-size: 2.2rem;
+        margin-bottom: 20px;
+    }
+
+    .cta p {
+        font-size: 1.1rem;
+        max-width: 700px;
+        margin: 0 auto 30px;
+        opacity: 0.9;
+        color: #FFFFFF;
+    }
+
+    .cta-button {
+        display: inline-block;
+        background-color: var(--white) !important;
+        color: var(--primary-blue) !important;
+        padding: 12px 30px;
+        border-radius: 30px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .cta-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+}

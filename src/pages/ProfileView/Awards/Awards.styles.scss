@@ -1,0 +1,39 @@
+@import "../../../styles/_variables.scss";
+
+.awards-addedit-div {
+  .exp-row {
+    // margin-top: 155px;
+  }
+
+  .exp-step-form-button {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .projecturl-div {
+    position: relative;
+
+    .close-icon-div {
+      position: absolute;
+      top: 3px;
+      right: -19px;
+      cursor: pointer;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-size: 25px;
+      color: #f96c6c;
+    }
+  }
+}
+
+.address-view-main {
+  .preview-img {
+    border: 1px solid #ccc;
+    padding: 2px;
+    float: left;
+    margin-right: 10px;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+  }
+}

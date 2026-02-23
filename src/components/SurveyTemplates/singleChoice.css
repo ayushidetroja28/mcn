@@ -1,0 +1,139 @@
+@font-face {
+  font-family: mont-bold;
+  src: url(../../assets/fonts/Montserrat/static/Montserrat-Bold.ttf);
+}
+
+@font-face {
+  font-family: open-sans-reg;
+  src: url(../../assets/fonts/Open_Sans/static/OpenSans-Regular.ttf);
+}
+
+.single-choice-question-input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #e8c753;
+  background-color: transparent;
+  margin: 0;
+}
+
+.single-choice-question-input::placeholder {
+  font-family: mont-bold;
+  color: #9e9e9e;
+}
+
+.single-choice-question-input:focus {
+  outline: none;
+}
+
+.single-choice-options-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4em 0;
+}
+
+.single-choice-input-placeholder {
+  margin: 0;
+  margin-bottom: 10px;
+  color: #9f9f9f;
+  font-weight: 600;
+}
+
+.single-input-option {
+  padding: 15px;
+  border: 2px solid #e8c753;
+  border-radius: 4px;
+  width: 70%;
+  height: 50px;
+  background-color: #fafafa;
+}
+
+.single-input-option::placeholder {
+  color: #9e9e9e;
+  font-family: open-sans-reg;
+  font-weight: normal;
+  font-size: 16px;
+}
+
+.single-input-option:focus {
+  outline: none;
+}
+
+.single-choice-add-more-image {
+  margin-right: 10px;
+}
+
+.single-option-close-icon {
+  width: 22px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.single-choice-input-close-container {
+  display: flex;
+  align-items: center;
+}
+
+.single-choice-add-more-button {
+  margin-top: 40px;
+}
+
+.create-survey-name-validation-text.single-choice-question-validation-text {
+  width: 100%;
+  margin: 20px 0 20px 0;
+}
+
+.single-choice-add-more-button {
+  display: flex;
+  gap: 2em;
+}
+
+.question-list-button-star-rating-container {
+  margin-top: 15px;
+}
+
+@media screen and (max-width: 514px) {
+  .single-choice-options-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+@media screen and (max-width: 540px) {
+  .question-container-footer {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .question-container-footer button {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .single-choice-add-more-button {
+    flex-direction: column;
+    gap: 1em;
+  }
+  .single-choice-add-more-button button {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 590px) {
+  .question-wrapper-main .question-wrapper-upper {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  .question-wrapper-toggle-selector {
+    justify-content: space-between;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 748px) {
+  .single-input-option {
+    width: 100%;
+  }
+  .single-choice-options-container {
+    gap: 2em;
+  }
+}

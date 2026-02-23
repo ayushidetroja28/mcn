@@ -1,0 +1,244 @@
+@import "../../../styles/_variables.scss";
+
+@media print {
+
+    @page {
+        size: A4 portrait;
+        margin: 2rem 0rem 2rem 0rem !important;
+    }
+
+    ::-webkit-scrollbar {
+        height: 0px;
+        width: 0px;
+    }
+}
+
+.resume-template22 {
+    ::-webkit-scrollbar {
+        height: 0px;
+        width: 0px;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f4f4;
+    }
+
+    .container-resume-22 {
+        margin-top: 10px;
+    }
+
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Arial', sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f5f5f5;
+        padding: 20px;
+    }
+
+    .resume-container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+    }
+
+    .header {
+        background: linear-gradient(135deg, #2c5f41, #3d7a56);
+        color: white;
+        padding: 30px;
+        position: relative;
+    }
+
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .contact-info {
+        flex: 1;
+    }
+
+    .contact-info p {
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+    .name-section {
+        text-align: right;
+        flex: 1;
+    }
+
+    .name {
+        font-size: 2.5em;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .title-badge {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 8px 20px;
+        border-radius: 25px;
+        display: inline-block;
+        font-size: 1.2em;
+        backdrop-filter: blur(10px);
+    }
+
+    .main-content {
+        padding: 30px;
+    }
+
+    .summary {
+        margin-bottom: 30px;
+        font-size: 16px;
+        line-height: 1.7;
+        color: #555;
+    }
+
+    .section {
+        margin-bottom: 30px;
+    }
+
+    .section-title {
+        font-size: 1.3em;
+        font-weight: bold;
+        color: #2c5f41;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-bottom: 2px solid #e0e0e0;
+        padding-bottom: 5px;
+    }
+
+    .job {
+        margin-bottom: 25px;
+        padding-left: 20px;
+        border-left: 3px solid #3d7a56;
+    }
+
+    .job-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+
+    .job-title {
+        font-weight: bold;
+        font-size: 1.1em;
+        color: #2c5f41;
+    }
+
+    .job-date {
+        color: #666;
+        font-style: italic;
+        font-size: 0.9em;
+    }
+
+    .job-duties {
+        list-style: none;
+        padding-left: 0;
+    }
+
+    .job-duties li {
+        margin-bottom: 8px;
+        padding-left: 20px;
+        position: relative;
+    }
+
+    .job-duties li:before {
+        content: "•";
+        color: #3d7a56;
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+    }
+
+    .education-item {
+        margin-bottom: 20px;
+        padding: 15px;
+        background: #f9f9f9;
+        border-radius: 8px;
+        border-left: 4px solid #3d7a56;
+    }
+
+    .education-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 5px;
+    }
+
+    .degree {
+        font-weight: bold;
+        color: #2c5f41;
+    }
+
+    .school {
+        color: #666;
+        font-size: 0.9em;
+        margin-bottom: 8px;
+    }
+
+    .education-description {
+        color: #555;
+        font-size: 0.9em;
+    }
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .skill-category {
+        background: #f9f9f9;
+        padding: 15px;
+        border-radius: 8px;
+        border-left: 4px solid #3d7a56;
+    }
+
+    .skill-name-resume {
+        font-weight: bold;
+        color: #2c5f41;
+        margin-bottom: 5px;
+    }
+
+    .skill-level {
+        color: #666;
+        font-size: 0.9em;
+        font-style: italic;
+    }
+
+    @media (max-width: 768px) {
+        // .header-content {
+        //     flex-direction: column;
+        //     text-align: center;
+        // }
+
+        // .name-section {
+        //     text-align: center;
+        //     margin-top: 20px;
+        // }
+
+        // .job-header {
+        //     flex-direction: column;
+        //     align-items: flex-start;
+        // }
+
+        // .skills-container {
+        //     justify-content: center;
+        // }
+    }
+}

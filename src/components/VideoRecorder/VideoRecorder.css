@@ -1,0 +1,10 @@
+.video-recorder-container .kCseZt {
+  width: 70%;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  bottom: 50%;
+}

@@ -1,0 +1,38 @@
+// img {
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+// }
+
+.div-ml-mr {
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+@media (max-width: 1200.98px) {
+    .div-ml-mr {
+        margin-left: 180px;
+        margin-right: 180px;
+    }
+}
+
+@media (max-width: 1000.98px) {
+    .div-ml-mr {
+        margin-left: 160px;
+        margin-right: 160px;
+    }
+}
+
+@media (max-width: 800.98px) {
+    .div-ml-mr {
+        margin-left: 80px;
+        margin-right: 80px;
+    }
+}
+
+@media (max-width: 700.98px) {
+    .div-ml-mr {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}

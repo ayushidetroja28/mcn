@@ -1,0 +1,14 @@
+.training-resources-container{
+    padding: 20px;
+}
+
+.training-resources-sub-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.training-resources-sub-container:not(:last-child) {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}

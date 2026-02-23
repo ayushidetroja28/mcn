@@ -1,0 +1,99 @@
+.take-survey-layout-user-additional-details-container {
+  padding-left: 20px;
+  overflow-y: scroll;
+  height: 29vh;
+}
+
+.take-survey-user-image {
+  height: 112px;
+  border-radius: 50%;
+}
+
+.take-survey-user-details-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.take-survey-layout-divider {
+  height: 1px;
+  background-color: #e5e5e5;
+}
+
+.take-survey-layout-user-company-details {
+  display: flex;
+}
+
+.take-survey-layout-user-company-details:last-child {
+  padding-bottom: 20px;
+}
+
+.take-survey-layout-image-container {
+  background-color: #1f6bd9;
+  height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.take-survey-company-image {
+  width: 10px;
+  height: 12px;
+}
+
+.take-survey-company-text {
+  margin: 0;
+}
+
+.take-survey-skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.take-survey-skill-wrapper {
+  border: solid 1px #f4c92e;
+  padding: 6px 12px;
+  border-radius: 21px;
+  background-color: rgba(244, 201, 46, 0.05);
+}
+
+.take-survey-company-wrapper {
+  width: 70%;
+}
+
+.take-survey-upper-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5em;
+  margin-top: 50px;
+}
+
+.take-survey-user-details-username {
+  margin-top: 19px;
+}
+
+.take-survey-user-details-designation {
+  margin-bottom: 30px;
+}
+
+.take-survey-content-container {
+  display: flex;
+  height: 100vh;
+  margin-top: 50px;
+}
+
+.take-survey-sidebar-container {
+  width: 100%;
+}
+
+@media screen and (min-width: 990px) {
+  .navigation-layout-test-container
+    .navigation-layout-collapsable-content-container.navigation-layout-content-container.take-survey-layout-collapsable-content-container {
+    display: none;
+  }
+}

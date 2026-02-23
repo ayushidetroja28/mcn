@@ -1,0 +1,240 @@
+{
+    "main_section": {
+        "title": "Foundations Certification Course in Generative AI",
+        "offered_under": "Punyashlok Ahilyadevi Holkar Solapur University, Solapur - Skill Development Centre",
+        "logo_url": "https://s3mcnfiles.s3.ap-south-1.amazonaws.com/logo/pasus_logo.png",
+        "highlights": [
+            {
+                "number": "6",
+                "text": "Months Duration"
+            },
+            {
+                "number": "12",
+                "text": "Credits"
+            },
+            {
+                "number": "120+",
+                "text": "Course Hours"
+            },
+            {
+                "number": "6",
+                "text": "Months Internship"
+            }
+        ]
+    },
+    "course_overview": {
+        "description": "The <strong>Generative AI Foundations</strong> course offers a comprehensive introduction to the rapidly evolving field of generative artificial intelligence. Designed for learners aiming to build a strong foundational understanding, this course covers key concepts such as neural networks, large language models (LLMs) like GPT and BERT, generative models including GANs and VAEs",
+        "cards": [
+            {
+                "title": "Duration & Structure",
+                "description": "6-month certification course followed by 6-month internship program for practical experience and industry exposure."
+            },
+            {
+                "title": "Credits & Recognition",
+                "description": "Earn 12 credits with 120 total course hours, providing university-level recognition for your achievements."
+            },
+            {
+                "title": "Hands-on Learning",
+                "description": "Practical projects, assignments, and real-world applications to ensure comprehensive skill development."
+            }
+        ]
+    },
+    "why_choose_course": {
+        "benefits": [
+            {
+                "title": "High Industry Demand",
+                "description": "Generative AI is one of the fastest-growing tech domains with rising demand across industries."
+            },
+            {
+                "title": "Foundation in Emerging Tech",
+                "description": "Master core technologies like LLMs, GANs, VAEs, and image generation tools."
+            },
+            {
+                "title": "Hands-on Skill Development",
+                "description": "Gain practical experience through real-world projects in text, image, and chatbot generation."
+            },
+            {
+                "title": "Ethical & Responsible AI Use",
+                "description": "Learn to build AI responsibly, addressing bias, misinformation, and fairness."
+            }
+        ]
+    },
+    "course_syllabus": {
+        "description": "Our comprehensive curriculum is designed to provide both theoretical knowledge and practical skills in generative AI technologies.",
+        "activities": [
+            {
+                "type": "training",
+                "name": "Introduction to Generative AI",
+                "syllabus": "Overview of AI & ML, Basics of Generative AI, Introduction to LLMs, Overview of GANs, VAEs"
+            },
+            {
+                "type": "training",
+                "name": "Fundamentals of Generative AI",
+                "syllabus": "Neural Networks Basics, Transformers Overview, LLMs like GPT & BERT"
+            },
+            {
+                "type": "training",
+                "name": "Prompt Engineering & AI Tools",
+                "syllabus": "Effective prompting techniques, Using ChatGPT & Llama 3, Common AI Tools"
+            },
+            {
+                "type": "assignment",
+                "name": "Exploring AI-generated Content",
+                "syllabus": "Experiment with text & image generation tools, Analyse AI outputs"
+            },
+            {
+                "type": "training",
+                "name": "AI Ethics & Responsible Usage",
+                "syllabus": "Bias in AI, Ethical considerations, Avoiding misinformation"
+            },
+            {
+                "type": "project",
+                "name": "AI-Powered Text Generation",
+                "syllabus": "Generate short stories, articles, or poetry using LLMs"
+            },
+            {
+                "type": "training",
+                "name": "Basics of AI Model Fine-Tuning",
+                "syllabus": "Introduction to fine-tuning, Data preparation, Model customization"
+            },
+            {
+                "type": "assignment",
+                "name": "Simple AI Model Experimentation",
+                "syllabus": "Use pre-trained models, Analyse changes with different prompts"
+            },
+            {
+                "type": "training",
+                "name": "Introduction to AI Chatbots",
+                "syllabus": "Building simple chatbots, Understanding chatbot logic, AI-powered chat systems"
+            },
+            {
+                "type": "project",
+                "name": "Simple AI Chatbot",
+                "syllabus": "Develop a basic chatbot using an AI model"
+            },
+            {
+                "type": "training",
+                "name": "AI in Image Generation",
+                "syllabus": "Overview of AI-generated images, Intro to Stable Diffusion & DALL-E"
+            },
+            {
+                "type": "assignment",
+                "name": "Generating & Analysing AI Images",
+                "syllabus": "Create images using AI tools, Compare outputs based on different prompts"
+            },
+            {
+                "type": "interview",
+                "name": "Knowledge Assessment",
+                "syllabus": "Q&A on AI basics, Generative AI concepts, Ethical considerations"
+            },
+            {
+                "type": "exam",
+                "name": "Final Certification Exam",
+                "syllabus": "MCQ on AI concepts, Hands-on AI task, AI case study analysis"
+            }
+        ]
+    },
+    "examination_structure": {
+        "total_marks": {
+            "value": "100 Marks",
+            "description": "Total Assessment Marks:"
+        },
+        "assessment_breakdown": [
+            {
+                "score": "80",
+                "title": "Certification Exam",
+                "description": "Written examination covering all course topics and practical applications"
+            },
+            {
+                "score": "20",
+                "title": "Projects & Assignments",
+                "description": "Continuous assessment through hands-on projects and practical assignments"
+            }
+        ],
+        "passing_criteria": {
+            "title": "Minimum Passing Requirements",
+            "description": "To successfully complete the course, students must achieve:",
+            "requirements": [
+                {
+                    "score": "40",
+                    "label": "Total Minimum Marks"
+                },
+                {
+                    "score": "32",
+                    "label": "Certification Exam"
+                },
+                {
+                    "score": "8",
+                    "label": "Projects & Assignments"
+                }
+            ]
+        }
+    },
+    "career_opportunities": {
+        "description": "Upon completion of this course, students will be well-equipped to pursue various career paths and entrepreneurial ventures in the rapidly growing field of generative AI.",
+        "opportunities": [
+            {
+                "title": "AI Product Development",
+                "description": "Build innovative tools like AI-powered chatbots, content generators, and image synthesis applications."
+            },
+            {
+                "title": "Job Roles in AI & ML",
+                "description": "Qualify for roles such as AI Developer, ML Engineer, Prompt Engineer, and Data Analyst."
+            },
+            {
+                "title": "Freelancing in Generative AI",
+                "description": "Offer services in custom model building, prompt engineering, and AI content creation."
+            },
+            {
+                "title": "Startup Potential",
+                "description": "Launch startups in AI content generation, personalized learning, marketing automation, and more."
+            },
+            {
+                "title": "AI Consulting & training",
+                "description": "Provide training, workshops, or consultancy for organizations adopting AI tools and workflows."
+            }
+        ]
+    },
+    "students_gain": {
+        "gains": [
+            {
+                "icon": "🧠",
+                "title": "Technical Expertise",
+                "description": "Comprehensive understanding of generative AI technologies, including LLMs, GANs, VAEs, and modern AI tools with hands-on implementation experience."
+            },
+            {
+                "icon": "⚡",
+                "title": "Practical Skills",
+                "description": "Hands-on experience with industry-standard tools and platforms for AI development, deployment, and optimization in real-world scenarios."
+            },
+            {
+                "icon": "💼",
+                "title": "Professional Portfolio",
+                "description": "Complete multiple industry-relevant projects demonstrating your capabilities in text generation, image creation, and intelligent chatbot development."
+            },
+            {
+                "icon": "🚀",
+                "title": "Industry Readiness",
+                "description": "6-month structured internship program providing real-world experience, mentorship, and valuable industry connections for career advancement."
+            },
+            {
+                "icon": "⚖️",
+                "title": "Ethical AI Understanding",
+                "description": "Deep knowledge of responsible AI practices, bias mitigation strategies, and ethical considerations essential for professional AI development."
+            },
+            {
+                "icon": "🎓",
+                "title": "University Certification",
+                "description": "Official certification from Punyashlok Ahilyadevi Holkar Solapur University with 12 academic credits and industry recognition."
+            }
+        ]
+    },
+    "cta_section": {
+        "title": "Ready to Shape the Future with AI?",
+        "description": "Join our comprehensive program and become a certified professional in Generative AI. Limited seats available.",
+        "course_fee": {
+            "amount": "₹18,000",
+            "description": "Complete Course Fee (6 Months + Internship)"
+        }
+    }
+}

@@ -1,0 +1,7 @@
+.btncc{
+    display: flex;
+    
+}
+.btncc button{
+    margin: 15px;
+}

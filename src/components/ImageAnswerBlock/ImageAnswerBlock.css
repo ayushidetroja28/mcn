@@ -1,0 +1,49 @@
+.image-answer-block-container {
+  display: flex;
+  gap: 1em;
+  cursor: pointer;
+  flex-wrap: wrap;
+}
+
+.image-answer-block-wrapper.selected {
+  background-color: rgba(244, 201, 46, 0.06);
+}
+
+.image-answer-block-container.disabled {
+  pointer-events: none;
+}
+
+.image-answer-block-container.show-case .image-answer-block-wrapper {
+  border-color: #cccccc;
+}
+
+.image-answer-block-container.show-case .image-answer-block-wrapper.selected {
+  border: solid 1px #f4c92e;
+}
+
+.image-answer-block-wrapper {
+  width: 93px;
+  height: 107px;
+  border: solid 1px #f4c92e;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  position: relative;
+  text-transform: capitalize;
+}
+
+.image-answer-block-image {
+  width: 40px;
+  height: 40px;
+}
+
+.image-answer-block-check-image {
+  width: 16px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 2px 2px 0 0;
+}

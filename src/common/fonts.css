@@ -1,0 +1,328 @@
+@font-face {
+  font-family: mont-reg;
+  src: url(../assets/fonts/Montserrat/static/Montserrat-Regular.ttf);
+}
+
+@font-face {
+  font-family: mont-medium;
+  src: url(../assets/fonts/Montserrat/static/Montserrat-Medium.ttf);
+}
+
+@font-face {
+  font-family: mont-semibold;
+  src: url(../assets/fonts/Montserrat/static/Montserrat-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: mont-bold;
+  src: url(../assets/fonts/Montserrat/static/Montserrat-Bold.ttf);
+}
+
+@font-face {
+  font-family: open-sans-reg;
+  src: url(../assets/fonts/Open_Sans/static/OpenSans-Regular.ttf);
+}
+
+@font-face {
+  font-family: open-sans-semibold;
+  src: url(../assets/fonts/Open_Sans/static/OpenSans-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: open-sans-bold;
+  src: url(../assets/fonts/Open_Sans/static/OpenSans-Bold.ttf);
+}
+
+.header-1a {
+  font-family: mont-bold;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.header-1 {
+  font-family: mont-bold;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.header-1a {
+  font-family: mont-bold;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.header-2 {
+  font-family: mont-bold;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.header-3 {
+  font-family: mont-bold;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.header-4 {
+  font-family: mont-bold;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.header-5 {
+  font-family: mont-bold;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.header-6 {
+  font-family: mont-bold;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.title-1 {
+  font-family: mont-semibold;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.title-2 {
+  font-family: mont-semibold;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.title-3 {
+  font-family: mont-semibold;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.title-4 {
+  font-family: mont-semibold;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.title-5 {
+  font-family: mont-semibold;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.title-6 {
+  font-family: mont-semibold;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.title-7 {
+  font-family: mont-semibold;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.btn-text-1 {
+  font-family: mont-medium;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.btn-text-2 {
+  font-family: mont-medium;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-text-3 {
+  font-family: mont-medium;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.btn-text-4 {
+  font-family: mont-medium;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.nav-link-text {
+  font-family: open-sans-bold;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.nav-link-text-2 {
+  font-family: open-sans-bold;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.date-1 {
+  font-family: open-sans-semibold;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.date-2 {
+  font-family: open-sans-semibold;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.label-1 {
+  font-family: open-sans-semibold;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.breadcrumb-open-sans {
+  font-family: open-sans-reg;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.placeholder-1 {
+  font-family: open-sans-reg;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.text-1 {
+  font-family: open-sans-semibold;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.text-1a {
+  font-family: open-sans-reg;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.text-1aa {
+  font-family: open-sans-reg;
+  font-size: 8px;
+  font-weight: normal;
+}
+
+.text-1b {
+  font-family: mont-reg;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.text-1bbb {
+  font-family: mont-reg;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.text-1bb {
+  font-family: mont-reg;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.text-1c {
+  font-family: mont-reg;
+  font-size: 10px;
+  font-weight: normal;
+}
+
+.text-1d {
+  font-family: mont-reg;
+  font-size: 8px;
+  font-weight: normal;
+}
+
+.text-2 {
+  font-family: open-sans-semibold;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.text-2c {
+  font-family: open-sans-semibold;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.text-2a {
+  font-family: open-sans-semibold;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.text-2b {
+  font-family: open-sans-semibold;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.text-3 {
+  font-family: open-sans-semibold;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.text-medium-normal {
+  font-family: open-sans-reg;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.text-tiny-normal {
+  font-family: open-sans-reg;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.text-tiny-normal-11 {
+  font-family: open-sans-reg;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.text-tiny-bold {
+  font-family: open-sans-semibold;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.text-tiny-semi-normal {
+  font-family: open-sans-semibold;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.text-very-tiny-bold {
+  font-family: open-sans-semibold;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.text-extra {
+  font-family: mont-bold;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.text-bold {
+  font-family: open-sans-bold;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.text-bold-11 {
+  font-family: open-sans-bold;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.text-normal-sans {
+  font-family: open-sans-bold;
+  font-size: 20px;
+  font-weight: normal;
+}

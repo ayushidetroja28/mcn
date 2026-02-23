@@ -1,0 +1,85 @@
+@import "../../../styles/_variables.scss";
+
+@media print {
+
+    @page {
+        size: A4 portrait;
+        margin: 2rem 0rem 2rem 0rem !important;
+    }
+
+    ::-webkit-scrollbar {
+        height: 0px;
+        width: 0px;
+    }
+}
+
+.resume-template3 {
+    ::-webkit-scrollbar {
+        height: 0px;
+        width: 0px;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f4f4;
+    }
+
+    .container-resume-3 {
+        margin-top: 10px;
+    }
+
+    h1,
+    h2,
+    h3 {
+        color: #333;
+    }
+
+    .header {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .header h1 {
+        margin: 0;
+        font-size: 32px;
+    }
+
+    .header p {
+        margin: 5px 0;
+    }
+
+    .section {
+        margin-bottom: 20px;
+    }
+
+    .section h2 {
+        border-bottom: 2px solid #333;
+        padding-bottom: 5px;
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .job-title {
+        font-weight: bold;
+    }
+
+    .job-period {
+        float: right;
+        font-style: italic;
+        color: #666;
+    }
+
+    .skills ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .skills li {
+        display: inline-block;
+        background: #ddd;
+        padding: 5px 10px;
+        margin: 5px;
+        border-radius: 5px;
+    }
+}

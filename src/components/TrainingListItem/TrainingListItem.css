@@ -1,0 +1,37 @@
+.training-list-item-duration-value {
+  text-transform: uppercase;
+  color: #717171;
+}
+
+.training-list-item-duration-image {
+  width: 17px;
+}
+
+.training-list--item-duration-container {
+  display: flex;
+  gap: 5px;
+}
+
+.coin-duration-training-list-item-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.training-list--item-duration-container {
+  margin-bottom: 10px;
+}
+
+.training-list-item-container {
+  margin-top : 10px;
+  padding: 20px;
+  box-shadow: 0px 2px 10px #0000001a;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.training-list-item-header {
+  margin: 0;
+}

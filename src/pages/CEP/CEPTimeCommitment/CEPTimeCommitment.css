@@ -1,0 +1,60 @@
+.cep-slider-one-text-container {
+  display: flex;
+  gap: 5px;
+}
+
+.cep-slider-one-text {
+  color: #666666;
+}
+
+.cep-slider-one-text-2 {
+  color: #212121;
+}
+
+.cep-slider-text-container {
+  margin-bottom: 10px;
+}
+
+.cep-sliders-main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4em;
+  width: 70%;
+  margin-top: 35px;
+}
+@media screen and (max-width: 530px) {
+.cep-sliders-main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4em;
+  width: 100%;
+  margin-top: 35px;
+}
+}
+
+.cep-time-commitment-total-time-display {
+  border: 1px solid #f4c92e;
+  border-radius: 20px;
+  padding: 2px 8px;
+}
+
+.cep-time-commitment-total-time-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 50px;
+}
+
+.cep-time-commitment-total-time-text {
+  margin: 0;
+}
+
+.cep-tip-container-main {
+  position: absolute;
+  bottom: 0;
+  right: 50px;
+}
+
+.cep-career-goals-container {
+  position: relative;
+}

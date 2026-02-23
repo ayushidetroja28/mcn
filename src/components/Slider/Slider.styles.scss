@@ -1,0 +1,24 @@
+.slider-div {
+  padding: 20px;
+
+  label {
+    font-size: 15px;
+    margin-top: 5px;
+    font-weight: 600;
+  }
+}
+
+
+
+.slider-components {
+
+  .rc-slider-track,
+  .rc-slider-tracks {
+    background-color: #1f6bd9;
+  }
+
+  .rc-slider-handle {
+    background-color: #1f6bd9;
+    border: solid 2px #1f6bd9;
+  }
+}

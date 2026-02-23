@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signin Email</title>
+    <style media="all" type="text/css">
+        /* -------------------------------------
+        GLOBAL RESETS
+    ------------------------------------- */
+
+        body {
+            font-family: Helvetica, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            font-size: 16px;
+            line-height: 1.3;
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        table {
+            border-collapse: separate;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+            width: 100%;
+        }
+
+        table td {
+            font-family: Helvetica, sans-serif;
+            font-size: 16px;
+            vertical-align: top;
+        }
+
+        /* -------------------------------------
+        BODY & CONTAINER
+    ------------------------------------- */
+
+        body {
+            background-color: #f4f5f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .body {
+            background-color: #f4f5f6;
+            width: 100%;
+        }
+
+        .container {
+            margin: 0 auto !important;
+            max-width: 950px;
+            padding: 0;
+            padding-top: 24px;
+            width: 950px;
+        }
+
+        .content {
+            box-sizing: border-box;
+            display: block;
+            margin: 0 auto;
+            max-width: 950px;
+            padding: 0;
+        }
+
+        /* -------------------------------------
+        HEADER, FOOTER, MAIN
+    ------------------------------------- */
+
+        .main {
+            background: #ffffff;
+            border: 1px solid #eaebed;
+            border-radius: 16px;
+            width: 100%;
+        }
+
+
+        .wrapper {
+            box-sizing: border-box;
+            padding: 24px;
+        }
+
+        .logWrapper {
+            padding: 24px;
+        }
+
+        .my-text {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1f6bd9;
+        }
+
+        .career-text {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ffc106;
+        }
+
+        .my-small-text {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1f6bd9;
+        }
+
+        .career-small-text {
+            font-size: 16px;
+            font-weight: bold;
+            color: #ffc106;
+        }
+
+
+        /* -------------------------------------
+        TYPOGRAPHY
+    ------------------------------------- */
+
+        p {
+            font-family: Helvetica, sans-serif;
+            font-size: 16px;
+            font-weight: normal;
+            margin: 0;
+            margin-bottom: 8px;
+            margin-top: 8px;
+        }
+
+        .joint {
+            display: flex;
+        }
+
+        .mt-8 {
+            margin-top: 8px;
+        }
+
+        .mb-8 {
+            margin-bottom: 8px;
+        }
+
+        .mt-4 {
+            margin-top: 4px;
+        }
+
+        .mb-4 {
+            margin-bottom: 4px;
+        }
+
+        .mt-12 {
+            margin-top: 12px;
+        }
+
+        .mb-12 {
+            margin-bottom: 12px;
+        }
+
+        .mt-16 {
+            margin-top: 16px;
+        }
+
+        .mb-16 {
+            margin-bottom: 16px;
+        }
+
+        .mt-20 {
+            margin-top: 20px;
+        }
+
+        .mb-20 {
+            margin-bottom: 20px;
+        }
+
+        .mt-24 {
+            margin-top: 24px;
+        }
+
+        .mb-24 {
+            margin-bottom: 24px;
+        }
+
+        .mt-28 {
+            margin-top: 28px;
+        }
+
+        .mb-28 {
+            margin-bottom: 28px;
+        }
+
+        .mt-32 {
+            margin-top: 32px;
+        }
+
+        .mb-32 {
+            margin-bottom: 32px;
+        }
+
+        .intro-text {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1f6bd9;
+        }
+
+        .intro-text-2 {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1f6bd9;
+        }
+
+        .user-name {
+            margin-left: 0px;
+            margin-right: 4px;
+            font-family: Helvetica, sans-serif;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .center-video {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        video {
+            width: 500px;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+        }
+
+        .column {
+            display: inline-block;
+            width: 23%;
+            box-sizing: border-box;
+            vertical-align: top;
+            padding: 25px 20px;
+            margin-top: 16px;
+            border: 3px solid #1f6bd9;
+
+            border-radius: 40px;
+            margin-left: 10px;
+            margin-right: 8px;
+        }
+
+
+
+        .col-header {
+            text-align: center;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .col-body {
+            text-align: center;
+            margin-top: 26px;
+            font-size: 14px;
+            font-weight: normal;
+            color: #666666;
+        }
+
+        .text-blue {
+            color: #1f6bd9;
+        }
+
+        a {
+            color: #0867ec;
+            text-decoration: underline;
+        }
+
+        /* -------------------------------------
+        BUTTONS
+        ------------------------------------- */
+
+        .btn {
+            margin-top: 24px;
+
+            box-sizing: border-box;
+            min-width: 100% !important;
+            width: 100%;
+        }
+
+        .btn>tbody>tr>td {
+            padding-bottom: 16px;
+        }
+
+        .btn table {
+            width: auto;
+        }
+
+        .btn table td {
+            background-color: #ffffff;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .btn a {
+            background-color: #ffffff;
+            border: solid 2px #0867ec;
+            border-radius: 4px;
+            box-sizing: border-box;
+            color: #0867ec;
+            cursor: pointer;
+            display: inline-block;
+            font-size: 14px;
+            font-weight: 500;
+            margin: 0;
+            padding: 8px 16px;
+            text-decoration: none;
+            text-transform: capitalize;
+        }
+
+        .btn-primary table td {
+            background-color: #0867ec;
+        }
+
+        .btn-primary a {
+            background-color: #0867ec;
+            border-color: #0867ec;
+            color: #ffffff;
+        }
+
+
+        @media (max-width: 600px) {
+            .column {
+                width: 50%;
+            }
+        }
+
+        /* Responsive layout - makes the four columns stack on top of each other instead of next to each other */
+        @media screen and (max-width: 980px) {
+            .column {
+                width: 40%;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .column {
+                width: 80%;
+            }
+        }
+
+        @media only screen and (max-width: 640px) {
+
+            .main p,
+            .main td,
+            .main span {
+                font-size: 16px !important;
+            }
+
+            .wrapper {
+                padding: 8px !important;
+            }
+
+            .content {
+                padding: 0 !important;
+            }
+
+            .container {
+                padding: 0 !important;
+                padding-top: 8px !important;
+                width: 100% !important;
+            }
+
+            .main {
+                border-left-width: 0 !important;
+                border-radius: 0 !important;
+                border-right-width: 0 !important;
+            }
+
+            .btn table {
+                max-width: 100% !important;
+                width: 100% !important;
+            }
+
+            .btn a {
+                font-size: 16px !important;
+                max-width: 100% !important;
+                width: 100% !important;
+            }
+        }
+
+        /* -------------------------------------
+        PRESERVE THESE STYLES IN THE HEAD
+    ------------------------------------- */
+    </style>
+</head>
+
+
+<body>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" class="body">
+        <tr>
+            <td>&nbsp;</td>
+            <td class="container">
+                <div class="content">
+
+                    <table role="presentation" border="0" cellpadding="0" cellspacing="0" class="main">
+
+                        <!-- START MAIN CONTENT AREA -->
+                        <tr>
+                            <td class="wrapper">
+                                <div style="text-align: center;" class="logWrapper">
+
+                                    <span class="my-text">my<span class="career-text">CareerNext</span></span>
+
+                                </div>
+
+                                <span>Dear
+                                    <span class="user-name">[Name],</span>
+                                </span>
+
+                                <p class="mt-24 mb-24">Hope you're doing great!</p>
+                                <p class="mb-24">In today's fast-paced world, focusing on your professional growth is
+                                    more important than ever. That's why we're thrilled to invite you to be among the
+                                    first to experience something truly special that can help you advance your skills
+                                    and career.</p>
+                                <p class="mt-24 mb-24 intro-text">Introducing myCareerNext!</p>
+
+                                <p class="mb-24">At myCareerNext, our goal is to help talented professionals reach new
+                                    heights. Whether you're looking to build on your experience or take your career to
+                                    the next level, our platform is designed to support your unique journey!</p>
+
+                                <table align="center" border="0" cellpadding="0" cellspacing="0"
+                                    style="margin: 32px 0;">
+                                    <tr>
+                                        <td align="center">
+                                            <a href="https://share.synthesia.io/embeds/videos/d9177d12-ad15-4596-af4d-1210ed4b849f"
+                                                target="_blank">
+                                                <img src="https://s3mcnfiles.s3.ap-south-1.amazonaws.com/candidate/images/video_frame.png"
+                                                    style="display:block; width: 500px;" />
+                                            </a>
+                                        </td>
+                                    </tr>
+                                </table>
+
+                                <table role="presentation" border="0" cellpadding="0" cellspacing="0"
+                                    class="btn btn-primary">
+                                    <tbody>
+                                        <tr>
+                                            <td align="center">
+                                                <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                                                    <tbody>
+                                                        <tr>
+                                                            <td> <a href="https://dev1.mycareernext.com/"
+                                                                    target="_blank">JOIN NOW</a> </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+
+                                <p class="mt-24 mb-24 intro-text">What's In It for You?</p>
+
+                                <p class="mb-24">When your workplace targets and daily tasks take priority, your
+                                    personal career growth often take a backseat. <span class="my-small-text">my<span
+                                            class="career-small-text">CareerNext</span></span>
+                                    is all about putting your
+                                    professional development first.
+                                </p>
+                                <p class="mb-24" style="color: #666666;"><b>Here's how we make that happen:</b></p>
+
+                                <div
+                                    style="margin-top: 50px;margin-bottom: 50px; margin-left: 20px; margin-right: 20px;">
+                                    <div class="">
+                                        <img src="https://s3mcnfiles.s3.ap-south-1.amazonaws.com/candidate/images/step1.png"
+                                            style="display:block; width: 400px;" />
+                                    </div>
+                                    <table align="right" border="0" cellpadding="0" cellspacing="0"
+                                        style="margin-top: 36px;">
+                                        <tr>
+                                            <td align="right">
+                                                <img src="https://s3mcnfiles.s3.ap-south-1.amazonaws.com/candidate/images/step2.png"
+                                                    style="display: block; width: 400px;" />
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                    <div style="margin-top: 36px; margin-left: 24px;">
+                                        <img src="https://s3mcnfiles.s3.ap-south-1.amazonaws.com/candidate/images/step3.png"
+                                            style="display:block; width: 400px;" />
+                                    </div>
+
+                                </div>
+
+                                <div class="center-video">
+                                    <div class="row">
+                                        <div class="column">
+                                            <div class="col-header">PERSONALIZED CAREER PLANS</div>
+                                            <div class="col-body">Get interviews, tests, training, projects, assignments
+                                                and
+                                                coaching/mentoring sessions tailored to your goals.</div>
+                                        </div>
+                                        <div class="column">
+                                            <div class="col-header">EXPERT MENTORSHIP</div>
+                                            <div class="col-body">Learn from industry leaders in various domains like AI
+                                                &
+                                                ML to elevate your skills and expertise.</div>
+                                        </div>
+                                        <div class="column">
+                                            <div class="col-header">HANDS-ON LEARNING</div>
+                                            <div class="col-body">Engage in real-world projects and interactive training
+                                                to
+                                                gain practical experience.</div>
+                                        </div>
+                                        <div class="column">
+                                            <div class="col-header">PROGRESS ASSESSMENTS</div>
+                                            <div class="col-body">Track your growth with targeted tests and feedback.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div style="text-align: center;" class="mt-32 mb-32">
+                                    <p class="intro-text-2">Ready to Be a Part of Something Big?</p>
+                                </div>
+
+                                <table role="presentation" border="0" cellpadding="0" cellspacing="0"
+                                    class="btn btn-primary">
+                                    <tbody>
+                                        <tr>
+                                            <td align="center">
+                                                <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                                                    <tbody>
+                                                        <tr>
+                                                            <td> <a href="https://dev1.mycareernext.com/"
+                                                                    target="_blank">JOIN NOW</a> </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+
+                                <div>
+                                    <p class="mb-32"
+                                        style="text-align: center;color: #666666; font-size: small; font-weight: lighter;">
+                                        <i>We can't wait
+                                            to see
+                                            how myCareerNext helps you take your career to the next level!</i>
+                                    </p>
+                                </div>
+                                <div class="mt-24">
+                                    <p>Warmest Regards,</p>
+                                    <p><span class="my-small-text">my<span style="margin-right: 2px;"
+                                                class="career-small-text">CareerNext</span></span>
+                                        Team
+                                    </p>
+
+                                </div>
+                            </td>
+                        </tr>
+
+                        <!-- END MAIN CONTENT AREA -->
+                    </table>
+                </div>
+            </td>
+            <td>&nbsp;</td>
+        </tr>
+    </table>
+</body>
+
+</html>

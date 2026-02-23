@@ -1,0 +1,153 @@
+.scenario-text-container {
+  width: 80%;
+  margin: 10px 0;
+}
+
+.scenario-answer-block-container {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+.match-height {
+  >[class*="col"] {
+    display: flex;
+    flex-flow: column;
+
+    >.card {
+      flex: 1 1 auto;
+    }
+  }
+}
+
+.image-labelling-question-container {
+  display: flex;
+  gap: 1em;
+}
+
+.problem-solving-container {
+  display: flex;
+  gap: 1em;
+  width: 100%;
+  padding: 0 20px 0 0;
+}
+
+.problem-solving-question-image {
+  width: 35%;
+  min-width: 350px;
+  min-height: 300px;
+}
+
+.problem-solving-input {
+  border: solid 1px #f4c92e;
+  border-radius: 4px;
+  background-color: #fafafa;
+  padding: 10px;
+  height: 100%;
+  width: 50%;
+}
+
+.problem-solving-input:focus {
+  outline: none;
+}
+
+.take-test-header-container {
+  margin-bottom: 15px;
+}
+
+.take-test-question {
+  /* width: 85%; */
+  margin-bottom: 20px;
+}
+
+.test-wrapper-audio-question-options-container {
+  display: flex;
+  gap: 1em;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.test-response-answer-inner-container {
+  /* overflow: scroll; */
+  height: 100%;
+  /* width: 100%; */
+}
+
+.take-test-wrapper-question-container {
+  overflow: scroll;
+  /* max-height: 78vh; */
+  max-height: 100%;
+  padding-right: 20px;
+}
+
+.take-test-wrapper-audio-answer-note {
+  color: #e41515;
+}
+
+.take-test-header-wrapper {
+  margin-bottom: 50px;
+}
+
+.survey-response-answer-inner-container.survey-response-answer-inner-container-video {
+  display: block;
+  width: 70%;
+}
+
+.video-recorder-container .SVGInline-svg {
+  display: none;
+}
+
+.take-test-question-header-container {
+  width: 80%;
+}
+
+.take-test-wrapper-audio-answer-container {
+  margin-top: 20px;
+}
+
+.take-test-wrapper-container {
+  width: 100%;
+}
+
+.survey-response-answer-inner-container {
+  width: 100%;
+}
+
+.survey-response-answer-inner-container.survey-response-answer-inner-container-coding {
+  display: block;
+  padding-right: 20px;
+}
+
+.survey-response-answer-inner-container.survey-response-answer-inner-container-coding
+  .w-tc-editor {
+  height: 450px;
+  overflow: scroll !important;
+}
+
+.coding-based-question-select {
+  margin-bottom: 20px;
+}
+
+.coding-based-question-select-container {
+  display: flex;
+}
+
+.coding-based-question-select-label {
+  margin-right: 10px;
+}
+
+.take-test-container .question-share-button-container {
+  padding-top: 0;
+}
+
+.take-test-container {
+  height: 95vh;
+  margin-top: 50px;
+}
+
+@media screen and (max-height: 768px) {
+  .take-test-wrapper-question-container {
+    overflow: scroll;
+    max-height: 74vh;
+  }
+}

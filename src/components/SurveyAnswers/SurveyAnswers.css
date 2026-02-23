@@ -1,0 +1,13 @@
+.survey-response-question {
+  text-transform: uppercase;
+  color: #9e9e9e;
+  display: inline-block;
+}
+
+.survey-response-header-question-container {
+  margin-bottom: 31px;
+}
+
+.survey-response-question-type {
+  color: #666666;
+}

@@ -1,0 +1,61 @@
+@import "../../styles/_variables.scss";
+
+.icon-content-main {
+  display: flex;
+  align-items: center;
+  color: $color_black;
+  // margin-right: 50px;
+
+  &:last-child {
+    margin-right: 0px;
+  }
+
+  .card-icon {
+    border-radius: 50%;
+    width: 30px !important;
+    height: 30px;
+    text-align: center;
+    // line-height: 45px;
+    padding: 0px;
+    margin-right: 10px;
+    flex-basis: 30px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    margin-bottom: auto;
+  }
+
+  .card-icon-text {
+    .icon-title {
+      margin-bottom: 0px;
+      font-family: $font_montserrat;
+      font-size: 10px;
+      font-weight: normal;
+      color: $color_brownish_grey;
+    }
+
+    .icon-text {
+      margin-bottom: 0px;
+      font-weight: $font_weight_600;
+      color: #212121;
+      font-size: 12px;
+      font-family: $font_montserrat;
+      display: block;
+    }
+
+    .content-rating {
+      background-color: #7ed320;
+      width: 55px;
+      margin: 5px;
+      border-radius: 2rem;
+      color: $color_white;
+      text-align: center;
+      float: left;
+    }
+
+    .content-datetime {
+      position: relative;
+      top: 5px;
+      left: 10px;
+    }
+  }
+}

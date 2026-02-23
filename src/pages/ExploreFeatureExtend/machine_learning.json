@@ -1,0 +1,240 @@
+{
+    "main_section": {
+        "title": "Foundations Certification Course in Machine Learning",
+        "offered_under": "Punyashlok Ahilyadevi Holkar Solapur University, Solapur - Skill Development Centre",
+        "logo_url": "https://s3mcnfiles.s3.ap-south-1.amazonaws.com/logo/pasus_logo.png",
+        "highlights": [
+            {
+                "number": "6",
+                "text": "Months Duration"
+            },
+            {
+                "number": "12",
+                "text": "Credits"
+            },
+            {
+                "number": "120+",
+                "text": "Course Hours"
+            },
+            {
+                "number": "6",
+                "text": "Months Internship"
+            }
+        ]
+    },
+    "course_overview": {
+        "description": "The <strong>Machine Learning Foundations</strong> course is designed to equip learners with a strong conceptual and practical understanding of core machine learning techniques. Starting with an overview of AI and ML types—including supervised, unsupervised, and reinforcement learning—the course delves into essential topics such as data preprocessing, feature engineering, model training, evaluation, and optimization.",
+        "cards": [
+            {
+                "title": "Duration & Structure",
+                "description": "6-month certification course followed by 6-month internship program for practical experience and industry exposure."
+            },
+            {
+                "title": "Credits & Recognition",
+                "description": "Earn 12 credits with 120 total course hours, providing university-level recognition for your achievements."
+            },
+            {
+                "title": "Hands-on Learning",
+                "description": "Practical projects, assignments, and real-world applications to ensure comprehensive skill development."
+            }
+        ]
+    },
+    "why_choose_course": {
+        "benefits": [
+            {
+                "title": "High Industry Demand",
+                "description": "Machine learning is the backbone of most modern AI systems, essential for data-driven decision-making."
+            },
+            {
+                "title": "Foundation for Advanced AI",
+                "description": "Serves as a prerequisite for deeper AI learning, including deep learning, reinforcement learning, and generative AI."
+            },
+            {
+                "title": "Hands-on Skill Development",
+                "description": "Teaches crucial skills in data preprocessing, feature engineering, model evaluation, and optimization."
+            },
+            {
+                "title": "Industry-Relevant Tools",
+                "description": "Covers real-world ML tools and workflows using Python."
+            }
+        ]
+    },
+    "course_syllabus": {
+        "description": "Our comprehensive curriculum is designed to provide both theoretical knowledge and practical skills in Machine Learning technologies.",
+        "activities": [
+            {
+                "type": "training",
+                "name": "Introduction to Machine Learning",
+                "syllabus": "Definition of ML, Supervised vs Unsupervised Learning, Key ML applications"
+            },
+            {
+                "type": "training",
+                "name": "Linear Regression & Classification",
+                "syllabus": "Simple & Multiple Linear Regression, Logistic Regression, Evaluation Metrics"
+            },
+            {
+                "type": "training",
+                "name": "Decision Trees & Ensemble Methods",
+                "syllabus": "Decision Trees, Random Forests, Gradient Boosting"
+            },
+            {
+                "type": "assignment",
+                "name": "Regression Analysis",
+                "syllabus": "Build and evaluate linear regression models using real-world data"
+            },
+            {
+                "type": "training",
+                "name": "Clustering & Dimensionality Reduction",
+                "syllabus": "K-Means, Hierarchical Clustering, PCA, t-SNE"
+            },
+            {
+                "type": "project",
+                "name": "Customer Segmentation",
+                "syllabus": "Apply clustering to segment customer data for a business use-case"
+            },
+            {
+                "type": "training",
+                "name": "Model Evaluation & Validation",
+                "syllabus": "Train-Test Split, Cross Validation, Bias-Variance Trade-off"
+            },
+            {
+                "type": "assignment",
+                "name": "Model Tuning Practice",
+                "syllabus": "Use GridSearchCV/RandomizedSearchCV to optimize model performance"
+            },
+            {
+                "type": "training",
+                "name": "Intro to Neural Networks",
+                "syllabus": "Perceptrons, Activation Functions, Backpropagation Basics"
+            },
+            {
+                "type": "project",
+                "name": "Image Classifier",
+                "syllabus": "Train a neural network to classify basic image datasets like MNIST or CIFAR-10"
+            },
+            {
+                "type": "training",
+                "name": "ML in Real-world Applications",
+                "syllabus": "ML in Healthcare, Finance, Retail, and Smart Systems"
+            },
+            {
+                "type": "assignment",
+                "name": "Use-case Analysis",
+                "syllabus": "Evaluate how ML is used in various industries and assess impact"
+            },
+            {
+                "type": "interview",
+                "name": "Knowledge Assessment",
+                "syllabus": "Q&A on ML algorithms, model evaluation, and real-world applications"
+            },
+            {
+                "type": "exam",
+                "name": "Final Certification Exam",
+                "syllabus": "MCQ on ML concepts, Hands-on ML task, Case study interpretation"
+            }
+        ]
+    },
+    "examination_structure": {
+        "total_marks": {
+            "value": "100 Marks",
+            "description": "Total Assessment Marks:"
+        },
+        "assessment_breakdown": [
+            {
+                "score": "80",
+                "title": "Certification Exam",
+                "description": "Written examination covering all course topics and practical applications"
+            },
+            {
+                "score": "20",
+                "title": "Projects & Assignments",
+                "description": "Continuous assessment through hands-on projects and practical assignments"
+            }
+        ],
+        "passing_criteria": {
+            "title": "Minimum Passing Requirements",
+            "description": "To successfully complete the course, students must achieve:",
+            "requirements": [
+                {
+                    "score": "40",
+                    "label": "Total Minimum Marks"
+                },
+                {
+                    "score": "32",
+                    "label": "Certification Exam"
+                },
+                {
+                    "score": "8",
+                    "label": "Projects & Assignments"
+                }
+            ]
+        }
+    },
+    "career_opportunities": {
+        "description": "Upon completion of this course, students will be well-equipped to pursue various career paths and entrepreneurial ventures in the rapidly growing field of generative AI.",
+        "opportunities": [
+            {
+                "title": "AI Product Development",
+                "description": "Build innovative tools like AI-powered chatbots, content generators, and image synthesis applications."
+            },
+            {
+                "title": "Job Roles in AI & ML",
+                "description": "Qualify for roles such as AI Developer, ML Engineer, Prompt Engineer, and Data Analyst."
+            },
+            {
+                "title": "Freelancing in Machine Learning",
+                "description": "Offer services in custom model building, prompt engineering, and AI content creation."
+            },
+            {
+                "title": "Startup Potential",
+                "description": "Launch startups in AI content generation, personalized learning, marketing automation, and more."
+            },
+            {
+                "title": "AI Consulting & training",
+                "description": "Provide training, workshops, or consultancy for organizations adopting Machine learning."
+            }
+        ]
+    },
+    "students_gain": {
+        "gains": [
+            {
+                "icon": "🧠",
+                "title": "Technical Expertise",
+                "description": "Machine learning is the backbone of most modern AI systems, essential for data-driven decision-making."
+            },
+            {
+                "icon": "⚡",
+                "title": "Practical Skills",
+                "description": "Hands-on experience with industry-standard tools and platforms for AI development, deployment, and optimization in real-world scenarios."
+            },
+            {
+                "icon": "💼",
+                "title": "Professional Portfolio",
+                "description": "Complete multiple industry-relevant projects demonstrating your capabilities in data preprocessing, feature engineering, model evaluation, and optimization."
+            },
+            {
+                "icon": "🚀",
+                "title": "Industry Readiness",
+                "description": "6-month structured internship program providing real-world experience, mentorship, and valuable industry connections for career advancement."
+            },
+            {
+                "icon": "🧱",
+                "title": "Foundation for Advanced AI",
+                "description": "Serves as a prerequisite for deeper AI learning, including deep learning, reinforcement learning, and generative AI."
+            },
+            {
+                "icon": "🎓",
+                "title": "University Certification",
+                "description": "Official certification from Punyashlok Ahilyadevi Holkar Solapur University with 12 academic credits and industry recognition."
+            }
+        ]
+    },
+    "cta_section": {
+        "title": "Ready to Shape the Future with AI?",
+        "description": "Join our comprehensive program and become a certified professional in Machine Learning. Limited seats available.",
+        "course_fee": {
+            "amount": "₹18,000",
+            "description": "Complete Course Fee (6 Months + Internship)"
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "title": "Ready to Shape the Future with AI?",
+    "description": "Join our comprehensive program and become a certified professional in Generative AI. Limited seats available.",
+    "course_fee": [
+        {
+            "plan_type": "full",
+            "amount": {
+                "IN": 18000,
+                "SG": 2,
+                "UK": 4,
+                "AU": 5,
+                "US": 3
+            },
+            "description": "Complete Course Fee (6 months training + 6 months Internship))"
+        },
+        {
+            "plan_type": "partial",
+            "amount": {
+                "IN": 9000,
+                "SG": 2,
+                "UK": 4,
+                "AU": 5,
+                "US": 3
+            },
+            "description": "Complete Course Fee (6 months training + 6 months Internship))"
+        }
+    ]
+}

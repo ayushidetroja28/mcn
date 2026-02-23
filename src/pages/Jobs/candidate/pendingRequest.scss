@@ -1,0 +1,29 @@
+@import "../../../styles/variables";
+
+.job-card-status {
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-family: $font_open_sans;
+    font-size: 10px;
+    font-weight: 600;
+    display: inline;
+    float: right;
+
+    &.pending {
+        background-color: #f89117;
+        color: #FFFFFF;
+        font-weight: 700;
+    }
+
+    &.completed {
+        background-color: #7ed321;
+        color: #FFFFFF;
+        font-weight: 700;
+    }
+
+    &.cancelled {
+        background-color: #e45756;
+        color: #FFFFFF;
+        font-weight: 700;
+    }
+}

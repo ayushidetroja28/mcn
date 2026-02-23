@@ -1,0 +1,91 @@
+.past-submitted-project-materials-wrapper {
+  border: none;
+}
+
+.past-submitted-project-header-container {
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+.past-submitted-project-details-image {
+  width: 14px;
+}
+
+.past-submitted-project-details-image-container {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #8a47e5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.past-submitted-project-detail-sub-container {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.past-submitted-project-details-image-container1 {
+  background-color: #62f6b8;
+}
+
+.past-submitted-project-details-image-container2 {
+  background-color: #d662f6;
+}
+
+.past-submitted-project-details-upper-container {
+  display: flex;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+
+.past-submitted-project-details-bars {
+  flex: 0.9;
+}
+
+.past-submitted-project-details-middle-container {
+  display: flex;
+  gap: 4em;
+}
+
+.past-choose-test-performance-sub-container {
+  display: flex;
+}
+
+.past-submitted-project-details-bars {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.past-submitted-project-details-middle-container {
+  margin: 20px 0;
+  padding: 20px 0;
+}
+
+.submitted-project-wrapper-type {
+  color: #696969;
+}
+
+.past-submitted-evaluating-feedback-text {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+@media screen and (max-width: 740px) {
+  .past-submitted-project-details-middle-container {
+    flex-direction: column;
+  }
+  .past-submitted-project-details-bars {
+    gap: 0.5em;
+  }
+}
+
+@media screen and (max-width: 520px) {
+  .choose-test-performance-filler-track {
+    width: 100px;
+  }
+}

@@ -1,0 +1,60 @@
+/* .share-confirmation-modal-container {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 99;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+.share-confirmation-modal-wrapper {
+  background-color: #fff;
+  height: 250px;
+  width: 350px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.share-confirmation-modal-header {
+  display: inline;
+  font-weight: bold;
+  margin: 0;
+  color: #7ed321;
+}
+
+.share-confirmation-modal-header-container {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 20px;
+  width: 90%;
+  text-align: center;
+}
+
+.share-confirmation-modal-description {
+  text-align: center;
+}
+
+.share-confirmation-button {
+  height: 50px;
+  width: 150px;
+  text-transform: uppercase;
+  border: none;
+  background-color: #1f6bd9;
+  color: #fff;
+  border-radius: 4px !important;
+}
+
+.share-confirmation-modal-emoji-image {
+  position: absolute;
+  top: -40px;
+  width: 80px;
+}

@@ -1,0 +1,17 @@
+@import "../../../styles/variables";
+
+.btncc {
+    display: flex;
+}
+
+.btncc button {
+    margin: 15px;
+}
+
+.cancel-btn {
+    border-radius: 4px !important;
+    border: solid 1px #1f6bd9 !important;
+    color: #1f6bd9 !important;
+    background: #ffffff !important;
+    background-color: white !important;
+}

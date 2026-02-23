@@ -1,0 +1,106 @@
+.start-training-tools-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0px;
+}
+
+.training {
+  .iframe-container {
+    height: 65vh;
+  }
+}
+
+.start-training-tools-right-container {
+  display: flex;
+  gap: 1em;
+}
+
+.start-training-sub-wrapper {
+  padding: 40px 50px;
+}
+
+@media screen and (max-width: 630px) {
+  .start-training-sub-wrapper {
+    padding: 10px 16px;
+  }
+}
+
+.start-training-sub-wrapper-2 {
+  padding: 16px 50px;
+}
+
+.beta-version {
+  padding: 20px 50px 0px 50px;
+}
+
+.start-training-content-table-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.start-training-wrapper {
+  display: flex;
+  gap: 1em;
+}
+
+.start-training-content-container {
+  flex: 1.8;
+}
+
+.start-training-content-table-container {
+  flex: 0.8;
+}
+
+.start-training-content-container-jupitar {
+  flex: 1;
+}
+
+.start-training-content-table-container-jupitar {
+  flex: 1;
+}
+
+.start-training-content-table-sub-container {
+  padding: 20px;
+  box-shadow: 0 2px 4px #00000017;
+  border-radius: 4px;
+}
+
+.start-training-list-item-text {
+  color: #666666;
+  margin: 0;
+}
+
+.start-training-content-table-button-container {
+  margin-top: 30px;
+}
+
+.start-training-content-table-list-container {
+  border-bottom: 2px solid #ededed;
+}
+
+.start-training-pause-image {
+  width: 8px;
+  height: 10px;
+  cursor: pointer;
+}
+
+.start-training-play-pause-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.start-training-action-name-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.start-training-play-image {
+  width: 8px;
+  height: 10px;
+  margin-right: -2px;
+  cursor: pointer;
+}

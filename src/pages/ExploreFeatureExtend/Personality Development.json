@@ -1,0 +1,207 @@
+{
+    "main_section": {
+        "title": "Foundations Certification Course in Personality Development",
+        "offered_under": "Punyashlok Ahilyadevi Holkar Solapur University, Solapur - Skill Development Centre",
+        "logo_url": "https://s3mcnfiles.s3.ap-south-1.amazonaws.com/logo/pasus_logo.png",
+        "pdf_url": "https://s3mcnfiles.s3.ap-south-1.amazonaws.com/training/resources/Foundations_Certification_Course_in_Personality_Development_compressed.pdf",
+        "highlights": [
+            {
+                "number": "1.5",
+                "text": "Months Duration"
+            },
+            {
+                "number": "2",
+                "text": "Credits"
+            },
+            {
+                "number": "30+",
+                "text": "Course Hours"
+            }
+        ]
+    },
+    "course_overview": {
+        "description": "The <strong>Personality Development Foundations</strong> course offers a comprehensive approach to enhancing personal and professional skills. It focuses on building self-confidence, effective communication, emotional intelligence, and leadership qualities to thrive in diverse environments.",
+        "cards": [
+            {
+                "title": "Duration & Structure",
+                "description": "1.5-month certification course followed by a 1.5-month internship program for practical application and real-world exposure."
+            },
+            {
+                "title": "Credits & Recognition",
+                "description": "Earn 2 credits with 30+ total course hours, providing university-level recognition for your achievements."
+            },
+            {
+                "title": "Hands-on Learning",
+                "description": "Interactive workshops, role-playing activities, and real-world scenarios to ensure comprehensive skill development."
+            }
+        ]
+    },
+    "why_choose_course": {
+        "benefits": [
+            {
+                "title": "High Professional Demand",
+                "description": "Personality development skills are essential for career growth and effective interpersonal interactions across industries."
+            },
+            {
+                "title": "Foundation for Leadership",
+                "description": "Serves as a prerequisite for advanced skills in leadership, team management, and professional communication."
+            },
+            {
+                "title": "Wide Industry Application",
+                "description": "Valued in sectors like corporate, education, hospitality, and public services for building strong relationships and leadership."
+            },
+            {
+                "title": "Foundation for Personal Growth",
+                "description": "Essential for individuals seeking to enhance self-confidence, emotional resilience, and career readiness."
+            }
+        ]
+    },
+    "course_syllabus": {
+        "description": "Our comprehensive curriculum is designed to provide both theoretical knowledge and practical skills in personality development and professional growth.",
+        "activities": [
+            {
+                "id": 221,
+                "type": "training",
+                "name": "Personality Development",
+                "syllabus": "An introductory course covering the core concepts of personality development, including self-awareness, confidence building, and goal setting. Perfect for beginners looking to enhance their personal and professional presence.",
+                "duration": 1
+            },
+            {
+                "id": 420,
+                "type": "assignment",
+                "name": "Conflict Resolution Presentation",
+                "syllabus": "Create a PowerPoint presentation outlining a conflict resolution strategy, including key steps and roles in a professional setting.",
+                "duration": 1
+            },
+            {
+                "id": 427,
+                "type": "assignment",
+                "name": "Resume and Cover Letter Creation",
+                "syllabus": "Create a professional resume and cover letter tailored to a specific job role, highlighting personal strengths and skills.",
+                "duration": 1
+            },
+            {
+                "id": 431,
+                "type": "project",
+                "name": "Leadership Simulation Project",
+                "syllabus": "In this project, you will lead a simulated team scenario, applying leadership, communication, and conflict resolution skills to achieve a team goal.",
+                "duration": 6
+            },
+            {
+                "id": 432,
+                "type": "test",
+                "name": "Personality Development",
+                "syllabus": "This test evaluates your knowledge of personality development fundamentals, including communication, leadership, and emotional intelligence.",
+                "duration": 1
+            }
+        ]
+    },
+    "examination_structure": {
+        "total_marks": {
+            "value": "100 Marks",
+            "description": "Total Assessment Marks:"
+        },
+        "assessment_breakdown": [
+            {
+                "score": "80",
+                "title": "Certification Exam",
+                "description": "Written examination covering all course topics and practical applications"
+            },
+            {
+                "score": "20",
+                "title": "Projects & Assignments",
+                "description": "Continuous assessment through hands-on projects and practical assignments"
+            }
+        ],
+        "passing_criteria": {
+            "title": "Minimum Passing Requirements",
+            "description": "To successfully complete the course, students must achieve:",
+            "requirements": [
+                {
+                    "score": "40",
+                    "label": "Total Minimum Marks"
+                },
+                {
+                    "score": "32",
+                    "label": "Certification Exam"
+                },
+                {
+                    "score": "8",
+                    "label": "Projects & Assignments"
+                }
+            ]
+        }
+    },
+    "career_opportunities": {
+        "description": "Upon completion of this course, students will be well-equipped to pursue various career paths and entrepreneurial ventures in roles requiring strong interpersonal and leadership skills.",
+        "opportunities": [
+            {
+                "title": "Corporate Trainer",
+                "description": "Design and deliver training programs to enhance employee skills in communication and leadership."
+            },
+            {
+                "title": "Human Resources Specialist",
+                "description": "Support organizations in talent development, team building, and employee engagement."
+            },
+            {
+                "title": "Startup Potential",
+                "description": "Launch ventures focused on personal development coaching, career counseling, or leadership training."
+            },
+            {
+                "title": "Life Coach or Consultant",
+                "description": "Provide coaching services to individuals seeking personal growth and career advancement."
+            }
+        ]
+    },
+    "students_gain": {
+        "gains": [
+            {
+                "icon": "🧠",
+                "title": "Personal Expertise",
+                "description": "Master core concepts of personality development, including self-confidence, communication, and emotional intelligence."
+            },
+            {
+                "icon": "⚡",
+                "title": "Practical Skills",
+                "description": "Hands-on experience with communication techniques, leadership strategies, and professional etiquette."
+            },
+            {
+                "icon": "💼",
+                "title": "Professional Portfolio",
+                "description": "Complete projects showcasing skills in personal branding, leadership, and career planning."
+            },
+            {
+                "icon": "🚀",
+                "title": "Industry Readiness",
+                "description": "1.5-month internship program providing real-world experience, mentorship, and professional connections."
+            },
+            {
+                "icon": "🧱",
+                "title": "Foundation for Leadership",
+                "description": "Serves as a prerequisite for advanced skills in leadership, team management, and professional communication."
+            },
+            {
+                "icon": "🎓",
+                "title": "University Certification",
+                "description": "Official certification from Punyashlok Ahilyadevi Holkar Solapur University with 2 academic credits."
+            }
+        ]
+    },
+    "cta_section": {
+        "title": "Ready to Transform Your Future?",
+        "description": "Join our comprehensive program and become a certified professional in Personality Development. Limited seats available.",
+        "course_fee": [
+            {
+                "plan_type": "full",
+                "amount": {
+                    "IN": 5000,
+                    "SG": 2,
+                    "UK": 4,
+                    "AU": 5,
+                    "US": 3
+                },
+                "description": "Complete Course Fee (1.5 months training)"
+            }
+        ]
+    }
+}

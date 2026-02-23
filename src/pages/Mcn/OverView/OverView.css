@@ -1,0 +1,59 @@
+.cep-list-item {
+  padding: 14px 5px;
+}
+
+.cep-div {
+  
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.cep-div .cep-icon-text {
+  width: calc(80%-6px);
+  display: flex;
+  align-items: center;
+}
+
+.cep-div .cep-icon {
+  padding-right: 6px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  line-height: 35px;
+  padding: 0px;
+  margin-right: 10px;
+  flex-basis: 40px;
+  flex-grow: 0;
+  flex-shrink: 0;
+  background-color:#75cddb;
+  
+}
+
+.cep-div .cep-icon svg {
+  font-size: 22px;
+  color: #fff;
+}
+
+.cep-div .cep-number {
+  width: calc(20%-6px);
+  font-weight: 600;
+  text-align: right;
+}
+.cep-div .cep-icon p {
+  float: left;
+}
+.cep-icon-text p{
+    margin-bottom: 3px;
+}
+/* div p{
+    font-weight: bold;
+}
+div p span{
+    color: blue;
+    font-weight: bold;
+    margin-left: 35px;
+} */

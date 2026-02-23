@@ -1,0 +1,320 @@
+.dashboard-wrapper {
+  padding-top: 50px;
+}
+
+.dashboard-wrapper .dashboard-upper-container .dashboard-spider-img {
+  width: 55px;
+}
+
+.dashboard-spider-img {
+  width: 60px;
+}
+.dashboard-progress-circle-container {
+  padding-right: 10px;
+}
+.dashboard-progress-circle-container .rs-progress-circle-info span {
+  color: #1f6bd9;
+}
+
+.recommended-trainings-trainings-card-container.dashboard-recommended-trainings-trainings-card-container {
+  flex-wrap: nowrap;
+}
+
+.saved-jobs-slider-container .carousel-indicators button {
+  width: 5px;
+  background-color: #d8d8d8;
+  border-radius: 50%;
+  border-top: none;
+  border-bottom: none;
+}
+
+.saved-jobs-slider-container .carousel-indicators .active {
+  width: 5px;
+  background-color: #1f6bd9;
+  border-radius: 50%;
+  border-top: none;
+  border-bottom: none;
+}
+
+.dashboard-upper-container {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fceebd;
+  padding: 10px 20px;
+  position: fixed;
+  width: 100%;
+  z-index: 99;
+  margin-top: -1px;
+  box-shadow: 0 2px 10px #0000001e;
+}
+
+.dashboard-spideman-text-container {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.dashboard-upper-container-right {
+  display: flex;
+  align-items: center;
+}
+
+.dashboard-address-arrow-image {
+  width: 16px;
+  height: 12px;
+}
+
+.dashboard-upper-container-divider {
+  height: 100%;
+  width: 2px;
+  background-color: #f4c92e;
+  margin: 0 10px;
+}
+
+.dashboard-address-container {
+  display: inline-flex;
+  gap: 0.5em;
+  cursor: pointer;
+}
+
+.dashboard-address-container .dashboard-address-text {
+  margin: 0;
+}
+
+.dashboard-madhuri-image {
+  width: 80px;
+}
+
+.dashboard-progress-extreme-right-container {
+  display: flex;
+}
+
+.dashboard-progress-extreme-right-container-text {
+  padding-top: 10px;
+  margin-right: 10px;
+}
+
+.dashboard--middle-container {
+  display: flex;
+  gap: 1em;
+  align-items: flex-end;
+}
+
+.dashboard-container .cep-line-chart-container {
+  flex: 1;
+}
+
+.dashboard-container .saved-jobs-congrats-container.saved-jobs-reach-container {
+  margin-top: 0;
+  height: 225px;
+  /* min-width: 300px; */
+}
+
+.dashboard-container .saved-jobs-slider-container {
+  margin-top: 20px;
+}
+
+.dashboard-container .saved-jobs-right-container {
+  width: 20%;
+}
+
+.dashboard-line-chart-container {
+  z-index:1;
+  flex: 1;
+}
+
+.dashboard-line-chart-header-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dashboard-line-chart-button-container {
+  display: flex;
+  gap: 1em;
+}
+
+.dashboard-line-chart-container,
+.dashboard-activity-wrapper {
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px #0000001e;
+}
+
+.dashboard-line-chart-container {
+  z-index:1;
+  padding: 20px;
+  overflow: hidden;
+  height : 64vh;
+}
+
+.dashboard-activity-list-container {
+  height: 100%;
+  overflow-y: scroll;
+  padding: 0 20px 20px 20px;
+}
+
+.dashboard-activity-wrapper {
+  overflow: hidden;
+  height: 64vh;
+  padding-top: 0;
+  width: 20%;
+}
+
+.dashboard-activity-wrapper-header {
+  padding: 20px;
+  color: #1f6bd9;
+}
+
+.activity-list-item-container:not(:last-child) {
+  border-bottom: 1px solid #f5f6f9;
+  padding-bottom: 16px;
+}
+
+.dashboard-leaderboard-container {
+  border-radius: 4px;
+  box-shadow: 0 2px 10px #0000001e;
+  width: 30%;
+  height: 669px;
+}
+
+.dashboard-lower-container .dashboard-activity-wrapper-header {
+  margin: 0;
+  padding: 20px;
+}
+
+.dashboard-lower-container {
+  padding: 0 20px 20px 20px;
+}
+
+.dashboard-lower-container {
+  display: flex;
+  gap: 1em;
+  align-items: flex-start;
+}
+
+.dashboard-test-slider-nav-image {
+  width: 15px;
+  cursor: pointer;
+}
+
+.dashboard-test-slider-container {
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px #0000001e;
+  /* width: 31%; */
+  height: 100%;
+}
+.dashboard-test-slider-header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-bottom: 5px;
+}
+.dashboard-test-slider-header-container h1 {
+  margin: 0;
+}
+
+.dashboard-test-slider-images-container {
+  display: flex;
+  gap: 1em;
+}
+
+.attempted-test-dashboard-test-slider-container {
+  width: 100%;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+}
+
+.attempted-test-dashboard-test-slider-container .attempted-test-card-container {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: 20%;
+}
+
+.attempted-test-dashboard-test-slider-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.attempted-test-dashboard-test-slider-container {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.dashboard-address-text {
+  color: #1f6bd9;
+}
+
+.leader-board-item-list-container {
+  height: 85%;
+  overflow-y: scroll;
+  padding: 0 20px;
+}
+
+.dashboard-leaderboard-test-slider-main-container {
+  display: flex;
+  width: 58%;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.dashboard-leaderboard-test-slider-main-container
+  .attempted-test-cards-main-container {
+  flex-wrap: nowrap;
+}
+
+.dashboard-spider-man-right-container {
+  width: 28%;
+}
+
+.dashboard-reach-container {
+  height: 240px;
+}
+
+.dashboard-wrapper .saved-jobs-congrats-image {
+  width: 160px;
+}
+
+/* @media screen and (max-width: 1500px) {
+  .dashboard-wrapper .saved-jobs-congrats-image {
+    width: 0px;
+  }
+} */
+
+.dashboard-reach-button-container {
+  margin-top: 70px;
+}
+
+.dashboard-wrapper.saved-jobs-congrats-image .saved-jobs-carousel-1-image {
+  width: 220px;
+}
+
+.activity-list-item-container {
+  cursor: pointer;
+}
+
+.dashboard-line-chart-no-cep-container {
+  height: 410px;
+}
+
+.saved-jobs-slider-container .carousel-control-prev {
+  display: none;
+}
+
+.saved-jobs-slider-container .carousel-control-next {
+  display: none;
+}
+
+.dashboard-slider-button-container {
+  margin-top: 22px;
+}
+/* dashboard-slider-description */
+
+@media screen and (min-width: 1900px) {
+  .dashboard-activity-wrapper {
+    height: 50vh;
+  }
+}

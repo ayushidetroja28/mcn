@@ -1,0 +1,143 @@
+.project-detail-header-container {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.project-detail-item-divider {
+  width: 1px;
+  height: 20px;
+  background-color: #d8d8d8;
+}
+
+.project-detail-header-text,
+.project-detail-header-type {
+  margin: 0;
+}
+/* .project-detail-header-text {
+  max-width: 70%;
+} */
+.project-detail-header-type {
+  color: #9e9e9e;
+}
+
+.project-detail-item-top-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.project-detail-completion-container {
+  padding: 5px;
+  background-color: rgba(52, 204, 9, 0.11);
+  color: #7ed321;
+  border-radius: 4px;
+}
+
+.training-project-detail-completion-container {
+  width: 28%;
+}
+
+.project-detail-date-text {
+  color: #717171;
+  margin: 0;
+}
+
+.project-detail-date-image {
+  width: 15px;
+  height: 15px;
+}
+
+.project-detail-date-container {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+}
+
+.project-detail-coin-button-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.project-detail-item-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  padding: 20px;
+  box-shadow: 0 2px 10px #00000014;
+  border-radius: 4px;
+  position: relative;
+}
+
+.project-detail-group-project-image {
+  width: 22px;
+}
+
+.project-detail-group-project-button {
+  border: none !important;
+  padding: 0 !important;
+}
+
+.project-detail-group-project-button:hover {
+  background-color: #fff !important;
+}
+
+.project-detail-group-project-tooltip {
+  margin: 0;
+  color: rgba(58, 58, 58, 0.87);
+}
+
+.project-detail-item-container:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.project-detail-completion-pending {
+  background-color: rgba(248, 145, 23, 0.22);
+  color: #f89117;
+}
+
+.training-project-detail-completion-pending {
+  width: 22%;
+}
+
+.project-detail-completion-text {
+  margin: 0;
+}
+
+.project-detail-rating-image {
+  height: 20px;
+}
+
+.project-detail-summary-tooltip-container {
+  position: absolute;
+  top: 65%;
+  left: 95%;
+  width: 400px;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px #0000001c;
+  padding: 10px;
+  color: #717171;
+  display: none;
+  text-overflow: -o-ellipsis-lastline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.project-detail-header-text-container {
+  cursor: pointer;
+}
+
+.project-detail-header-text-container:hover
+  .project-detail-summary-tooltip-container {
+  display: block;
+}
+
+@media screen and (max-width: 805px){
+  .project-detail-item-top-container{
+    gap: 1em;
+    flex-direction: column;
+  }
+}

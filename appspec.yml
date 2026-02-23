@@ -1,0 +1,21 @@
+version: 0.0
+os: linux
+files:
+  - source: build
+    destination: /var/www/html/front-end
+# permissions:
+#   - object: /var/www/my-angular-project
+#     pattern: '**'
+#     mode: '0755'
+#     owner: root
+#     group: root
+#     type:
+#       - file
+#       - directory
+hooks:
+  BeforeInstall:
+    - location: scripts/cleanup.sh
+      timeout: 300
+  ApplicationStart:
+    - location: scripts/application-start.sh
+      timeout: 300

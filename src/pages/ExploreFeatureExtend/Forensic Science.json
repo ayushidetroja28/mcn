@@ -1,0 +1,197 @@
+{
+    "main_section": {
+        "title": "Foundations Certification Course in Forensic Science",
+        "offered_under": "Punyashlok Ahilyadevi Holkar Solapur University, Solapur - Skill Development Centre",
+        "logo_url": "https://s3mcnfiles.s3.ap-south-1.amazonaws.com/logo/pasus_logo.png",
+        "pdf_url": "https://s3mcnfiles.s3.ap-south-1.amazonaws.com/training/resources/Foundations_Certification_Course_in_Forensic_Science_compressed.pdf",
+        "highlights": [
+            {
+                "number": "1.5",
+                "text": "Months Duration"
+            },
+            {
+                "number": "2",
+                "text": "Credits"
+            },
+            {
+                "number": "30+",
+                "text": "Course Hours"
+            }
+        ]
+    },
+    "course_overview": {
+        "description": "The <strong>Forensic Science Foundations</strong> course provides essential knowledge in digital forensics, evidence collection, and cybercrime investigation. Learners will explore tools, methodologies, and ethical principles behind forensic analysis.",
+        "cards": [
+            {
+                "title": "Duration & Structure",
+                "description": "1.5-month certification course focusing on digital and network forensics."
+            },
+            {
+                "title": "Credits & Recognition",
+                "description": "Earn 2 academic credits and gain industry-relevant forensic expertise."
+            },
+            {
+                "title": "Practical Case Studies",
+                "description": "Work on simulated cybercrime investigations and forensic reports."
+            }
+        ]
+    },
+    "why_choose_course": {
+        "benefits": [
+            {
+                "title": "Rising Demand for Forensics Experts",
+                "description": "Digital forensics professionals play a crucial role in investigating and preventing cybercrimes."
+            },
+            {
+                "title": "Real-World Applications",
+                "description": "Learn techniques used in law enforcement and corporate investigations."
+            },
+            {
+                "title": "Skill-Oriented Learning",
+                "description": "Gain experience in analyzing digital evidence and reconstructing incidents."
+            },
+            {
+                "title": "Pathway to Research",
+                "description": "Build a strong foundation for advanced forensic analysis and research roles."
+            }
+        ]
+    },
+    "course_syllabus": {
+        "description": "This curriculum focuses on practical and theoretical knowledge in digital evidence handling, malware analysis, and forensic reporting.",
+        "activities": [
+            {
+                "id": 216,
+                "type": "training",
+                "name": "Forensic Science",
+                "syllabus": "Covers fundamentals of forensic investigation, evidence collection, and chain of custody.",
+                "duration": 1
+            },
+            {
+                "id": 204,
+                "type": "assignment",
+                "name": "Log Analysis Visualization",
+                "syllabus": "Analyze network logs and identify suspicious activity using visualization tools.",
+                "duration": 1
+            },
+            {
+                "id": 205,
+                "type": "assignment",
+                "name": "Forensic Investigation Blueprint",
+                "syllabus": "Create a diagram of a forensic workflow from acquisition to analysis and reporting.",
+                "duration": 1
+            },
+            {
+                "id": 209,
+                "type": "project",
+                "name": "Digital Forensics Investigation",
+                "syllabus": "Conduct a simulated investigation, analyze evidence, and create a forensic report.",
+                "duration": 6
+            },
+            {
+                "id": 210,
+                "type": "test",
+                "name": "Digital Forensics and Investigation Test",
+                "syllabus": "Evaluate understanding of forensic processes, tools, and ethical standards.",
+                "duration": 1
+            }
+        ]
+    },
+    "examination_structure": {
+        "total_marks": {
+            "value": "100 Marks",
+            "description": "Total Assessment Marks"
+        },
+        "assessment_breakdown": [
+            {
+                "score": "80",
+                "title": "Certification Exam",
+                "description": "Theory and practical test on forensic techniques"
+            },
+            {
+                "score": "20",
+                "title": "Projects & Assignments",
+                "description": "Continuous evaluation through reports and projects"
+            }
+        ],
+        "passing_criteria": {
+            "title": "Minimum Passing Requirements",
+            "description": "Students must achieve:",
+            "requirements": [
+                {
+                    "score": "40",
+                    "label": "Total Minimum Marks"
+                },
+                {
+                    "score": "32",
+                    "label": "Certification Exam"
+                },
+                {
+                    "score": "8",
+                    "label": "Projects & Assignments"
+                }
+            ]
+        }
+    },
+    "career_opportunities": {
+        "description": "Graduates can pursue careers in law enforcement, cybersecurity, or private investigation sectors.",
+        "opportunities": [
+            {
+                "title": "Digital Forensics Investigator",
+                "description": "Collect and analyze digital evidence for legal cases."
+            },
+            {
+                "title": "Malware Analyst",
+                "description": "Study malicious software to identify threats and protection measures."
+            },
+            {
+                "title": "Incident Responder",
+                "description": "Support security teams in post-incident forensic analysis."
+            },
+            {
+                "title": "Cybercrime Analyst",
+                "description": "Work with agencies to track and analyze cyber offenses."
+            }
+        ]
+    },
+    "students_gain": {
+        "gains": [
+            {
+                "icon": "🔍",
+                "title": "Forensic Skills",
+                "description": "Gain deep insights into digital investigation methodologies."
+            },
+            {
+                "icon": "🧠",
+                "title": "Analytical Thinking",
+                "description": "Develop analytical and investigative problem-solving skills."
+            },
+            {
+                "icon": "💼",
+                "title": "Professional Readiness",
+                "description": "Work on projects simulating real-world forensic cases."
+            },
+            {
+                "icon": "🎓",
+                "title": "University Certification",
+                "description": "Earn certification from P.A.H. Solapur University."
+            }
+        ]
+    },
+    "cta_section": {
+        "title": "Start Your Forensic Science Journey",
+        "description": "Join this foundational program and begin your career in digital forensics and investigation.",
+        "course_fee": [
+            {
+                "plan_type": "full",
+                "amount": {
+                    "IN": 5000,
+                    "US": 3,
+                    "UK": 4,
+                    "SG": 2,
+                    "AU": 5
+                },
+                "description": "Full Course Fee (1.5 months training)"
+            }
+        ]
+    }
+}

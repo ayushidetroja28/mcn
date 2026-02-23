@@ -1,0 +1,13 @@
+.response-container-response-block {
+  display: flex;
+  gap: 1em;
+}
+
+.response-container-wrapper:not(:last-child) {
+  margin-bottom: 50px;
+}
+
+.response-container-question-text {
+  text-transform: uppercase;
+  color: #9e9e9e;
+}

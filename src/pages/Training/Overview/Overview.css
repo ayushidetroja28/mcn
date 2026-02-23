@@ -1,0 +1,27 @@
+.overview-upper-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.overview-container {
+  padding: 40px 50px;
+}
+@media screen and (max-width: 630px) {
+  .overview-container {
+      padding: 10px 16px;
+  }
+}
+
+.trainings-overview-middle-container {
+  display: flex;
+  gap: 1em;
+}
+
+.trainings-overview-list-container {
+  flex: 1;
+}
+
+.trainings-overview-sub-container {
+  margin-top: 20px;
+}

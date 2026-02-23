@@ -1,0 +1,29 @@
+.choose-skill-temp-main {
+  padding: 40px 50px 0 50px;
+}
+
+.choose-skill-tem-container {
+  margin-bottom: 20px;
+}
+
+.choose-skill-tem-container-text {
+  color: #9e9e9e;
+  text-transform: uppercase;
+}
+
+.choose-domain-drop-down-selector-container{
+  
+}
+
+.choose-domain-drop-down-selector-wrapper{
+  flex: 1;
+}
+
+.choose-domain-wrapper{
+  display: flex;
+  gap: 5em;
+}
+
+.choose-domain-selected-domains-list{
+  flex: 0.3;
+}

@@ -1,0 +1,168 @@
+.resume-builder-container {
+  display: flex;
+  height: 100vh;
+  margin-top: -90px;
+}
+
+.resume-builder-header-2 {
+  color: #1f6bd9;
+}
+
+.resume-builder-left-container {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 50px;
+  align-items: center;
+}
+
+.resume-builder-right-container {
+  background-color: #ecf4ff;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.resume-builder-image {
+  width: 70%;
+}
+
+.resume-builder-step-image {
+  width: 20px;
+  height: 20px;
+}
+
+.resume-builder-img-wrapper {
+  background-color: #1f6bd9;
+  padding: 10px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.resume-builder-sub-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  position: relative;
+}
+
+.resume-builder-step-text {
+  color: #666666;
+  margin: 0;
+}
+
+.resume-builder-steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4em;
+}
+
+.resume-builder-connector-container {
+  height: 1px;
+  width: 200px;
+  background-color: #66666612;
+  position: absolute;
+  transform: rotate(90deg);
+  bottom: -100px;
+  left: -80px;
+}
+
+[contenteditable]:focus {
+  outline: 0 none;
+}
+
+[contenteditable]:hover {
+  cursor: text;
+}
+
+[contenteditable][placeholder]:empty:before {
+  content: attr(placeholder);
+  width: auto;
+}
+
+.date-range-label,
+.editable-field input::placeholder,
+.editable-field::placeholder,
+[contenteditable][placeholder]:empty:before {
+  opacity: .5;
+}
+
+
+.resume-container {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  height: 1330px;
+  /* Page height */
+}
+
+.resume-editor-content-box {
+  position: relative;
+  width: 940px;
+}
+
+.center-block {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.feedback-wrapper {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  position: relative;
+}
+
+.feedback-wrapper .feedback-circle-wrapper {
+  height: 100%;
+  height: calc(100% - 40px);
+  position: absolute;
+  width: 940px;
+}
+
+.resume-renderer {
+  line-height: normal;
+  width: 940px;
+}
+
+.browser-resume-page {
+  background-color: #fff;
+}
+
+.browser-resume-page {
+  box-shadow: 0 0 2px 0 rgba(83, 83, 83, .5);
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.resume-renderer-page {
+  background-color: #fff;
+  // height: 1330px;
+  page-break-after: always;
+  position: relative;
+
+
+  .resume-background-wrapper {
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 0;
+  }
+
+  .resume-page-wrapper {
+    position: relative;
+  }
+}

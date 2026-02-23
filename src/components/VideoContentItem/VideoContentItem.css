@@ -1,0 +1,36 @@
+.start-training-content-image {
+  width: 15px;
+  margin-left: 4px;
+}
+
+.start-training-active {
+  color: #1f6bd9;
+}
+
+.video-content-item-container {
+  cursor: pointer;
+}
+
+.timer-play-pause-container {
+  position: absolute;
+  top: 25px;
+  left: 27px;
+}
+
+.start-training-video-text {
+  transform: translate(-30px, 0px);
+}
+
+.video-content-video-progress-container {
+  transform: translate(-20px, -27px);
+  height: 1px;
+}
+
+.video-content-item{
+  .accordion-button{
+    padding : 10px !important
+  }
+  .accordion-body{
+    padding : 6px 14px !important
+  }
+}

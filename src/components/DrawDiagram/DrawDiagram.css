@@ -1,0 +1,16 @@
+.video-recorder-container .kCseZt {
+  width: 70%;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  bottom: 50%;
+}
+
+.iframe-container-modal {
+  /* IE/Edge */
+  /* width: 100vw; */
+  height: 85vh;
+}

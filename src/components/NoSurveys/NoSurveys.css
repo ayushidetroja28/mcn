@@ -1,0 +1,11 @@
+.no-survey-image {
+  height: 230px;
+}
+
+.no-survey-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 1em;
+  margin-top: 80px;
+}

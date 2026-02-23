@@ -1,0 +1,29 @@
+.notification-modal-container {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #0000006d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 98;
+}
+
+.notification-modal-wrapper {
+  background-color: #fff;
+  border-radius: 8px;
+  z-index: 99;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+}
+
+.notification-modal-button-container {
+  display: flex;
+  gap: 1em;
+}

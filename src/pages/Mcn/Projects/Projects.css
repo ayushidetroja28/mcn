@@ -1,0 +1,29 @@
+.pro-images {
+    margin-top: 20px;
+}
+
+.project-modal .modal-title{
+    font-size: 20px;
+}
+.project-modal h2 {
+    font-size: 19px;
+    font-weight: 600;
+}
+.project-modal .p-icons{
+    display: flex;
+}
+.project-modal .project-content-div {
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.project-modal .social-links-div{
+    float: left;
+}
+
+.project-modal .materials{
+    padding-left: 0px;
+}
+.project-modal .materials li {
+    list-style: inside;
+}

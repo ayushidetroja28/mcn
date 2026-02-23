@@ -1,0 +1,31 @@
+.emoji-container {
+  display: flex;
+  gap: 1em;
+}
+
+.emoji-item {
+  border: 2px solid #e8c753;
+  display: inline-block;
+  height: 100px;
+  width: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 5px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.emoji-item-image {
+  width: 60px;
+}
+
+.emoji-item-text {
+  margin: 0;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.question-list-star-rating-container {
+  margin-top: 15px;
+}

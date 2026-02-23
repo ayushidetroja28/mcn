@@ -1,0 +1,31 @@
+.test-layout {
+    background: #fafafa;
+  }
+
+  .app-main-feedback {
+    /* overflow-y : scroll; */
+    margin-left: 260px;
+    min-height: 700px;
+    padding: 50px 0px 0px 0px !important;
+    position: relative;
+  }
+
+
+  @media (max-width: 992px) {
+    .app-left-feedback {
+      padding: 50px 0px 0px 0px !important;
+    }
+  
+    .app-right {
+      margin: 30px 0 0 0 !important;
+    }
+  }
+  
+  .app-left-feedback {
+    padding: 50px 0px 0px 0px !important;
+  }
+  
+  .app-right {
+    margin: 90px 0px 0px 0 !important;
+  }
+  

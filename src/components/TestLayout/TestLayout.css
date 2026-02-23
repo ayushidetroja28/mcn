@@ -1,0 +1,11 @@
+.test-layout {
+    background: #fafafa;
+  }
+  
+  .app-main-test {
+    margin-left: 250px;
+    min-height: 500px;
+    padding: 110px 30px 30px 30px !important;
+    position: relative;
+  }
+  

@@ -1,0 +1,169 @@
+.about-career-pages {
+
+    --primary-blue: #3E5AFF;
+    --light-blue: #EEF1FF;
+    --dark-text: #333333;
+    --light-text: #666666;
+    --white: #FFFFFF;
+
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        color: var(--dark-text) !important;
+        line-height: 1.6;
+    }
+
+    header {
+        background-color: var(--white);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px 0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    .padding-top-responsive {
+        margin-top: 90px;
+    }
+
+    @media (max-width: 1200px) {
+        .padding-top-responsive {
+            margin-top: 194px;
+        }
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo img {
+        height: 40px;
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+    }
+
+    nav ul li {
+        margin-left: 30px;
+    }
+
+    nav ul li a {
+        color: var(--dark-text) !important;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: var(--primary-blue) !important;
+    }
+
+    .selected {
+        color: var(--primary-blue) !important;
+    }
+
+
+    footer {
+        padding: 40px 0;
+        background-color: var(--dark-text) !important;
+        color: var(--white) !important;
+    }
+
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .footer-logo {
+        margin-bottom: 20px;
+    }
+
+    .footer-logo img {
+        height: 40px;
+    }
+
+    .footer-info p {
+        opacity: 0.8;
+        margin-bottom: 10px;
+        color: #FFFFFF !important;
+    }
+
+    .footer-links h3 {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+
+    .footer-links ul {
+        list-style: none;
+    }
+
+    .footer-links ul li {
+        margin-bottom: 10px;
+    }
+
+    .footer-links ul li a {
+        color: var(--white) !important;
+        opacity: 0.8;
+        text-decoration: none;
+        transition: opacity 0.3s;
+    }
+
+    .footer-links ul li a:hover {
+        opacity: 1;
+    }
+
+    .copyright {
+        margin-top: 40px;
+        text-align: center;
+        opacity: 0.6;
+        font-size: 0.9rem;
+
+        p {
+            color: #FFFFFF;
+        }
+    }
+
+    @media (max-width: 768px) {
+
+        .mission-content,
+        .who-we-are-content {
+            flex-direction: column;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+        }
+
+        .mission-text h2,
+        .offerings h2,
+        .who-we-are h2,
+        .cta h2 {
+            font-size: 1.8rem;
+        }
+
+        .footer-content {
+            flex-direction: column;
+        }
+
+        .footer-links {
+            margin-top: 30px;
+        }
+    }
+}

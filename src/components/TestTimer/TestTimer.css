@@ -1,0 +1,24 @@
+.test-timer-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.take-test-legends-navigation.take-survey-legends-navigation {
+  margin-top: 0;
+}
+
+.test-timer-text {
+  color: #979797;
+}
+
+.test-timer-time-text {
+  color: #5e5e5e;
+}

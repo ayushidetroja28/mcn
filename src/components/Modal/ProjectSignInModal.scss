@@ -1,0 +1,55 @@
+.project-sign-in-input {
+  height: 40px;
+  background-color: rgba(244, 201, 46, 0.05);
+  border: 2px solid #f4c92e;
+  text-indent: 5px;
+}
+
+.project-sign-in-modal-headers {
+  color: #666666;
+}
+
+.project-sign-in-modal-container {
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-sign-in-modal-container .generic-button-one-container {
+  align-self: flex-end;
+}
+
+.project-sign-in-modal-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-sign-in-modal-headers-2 {
+  margin-top: 10px;
+}
+
+.exit-test-modal-main-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.exit-test-modal-main-container {
+  background-color: #fff;
+  border-radius: 5px;
+  width: 500px;
+  z-index: 2000;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+
+.exit-test-modal-main-container{
+  box-shadow: 0px 2px 10px #00000029;
+}

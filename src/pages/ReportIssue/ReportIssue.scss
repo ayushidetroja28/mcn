@@ -1,0 +1,24 @@
+.report-issue-container {
+  padding: 50px;
+  padding-top: 75px;
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+.report-issue-image {
+  width: 50%;
+}
+
+.reporting-issue-textarea {
+  border: 2px solid #f4c92e;
+  background-color: rgba(244, 201, 46, 0.06);
+  border-radius: 4px;
+  height: 250px;
+  outline: none;
+}
+
+.report-issue-container .generic-button-one-container {
+  align-self: flex-end;
+  margin-top: 20px;
+}

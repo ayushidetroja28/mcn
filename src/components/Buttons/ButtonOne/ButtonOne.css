@@ -1,0 +1,57 @@
+.generic-button-one {
+  height: 40px;
+  border: none;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+  min-width: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.generic-button-one.full-width {
+  width: 100%;
+}
+
+.generic-button-one.back-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.generic-button-one.front-image {
+  justify-content: space-between;
+}
+
+.generic-button-one-container .generic-button-one.disabled {
+  border: 1px solid #ebebeb;
+  background-color: #ebebeb;
+  color: #9e9e9e;
+  pointer-events: none;
+}
+
+.generic-button:hover {
+  box-shadow: 0 2px 10px #00000030;
+}
+
+.generic-button-one-back-image {
+  width: 8px;
+}
+
+.generic-button-one.rounded {
+  border-radius: 50px !important;
+}
+
+.generic-button-one-front-image {
+  width: 20px;
+  margin-left: 12px;
+}
+
+.generic-button-one-back-image-large{
+  width: 15px;
+  margin-right: 5px;
+}

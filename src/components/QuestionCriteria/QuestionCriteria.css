@@ -1,0 +1,48 @@
+.question-criteria-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.question-criteria-color-1 {
+  background-color: #7ed321;
+}
+
+.question-criteria-color-2 {
+  background-color: #e45756;
+}
+
+.question-criteria-color-4 {
+  background-color: #fdd365;
+}
+
+.question-criteria-color-3 {
+  border: solid 1px rgba(31, 107, 217, 0.54);
+  background-color: rgba(31, 107, 217, 0.06);
+}
+
+.question-criteria-legends-wrapper {
+  display: flex;
+  gap: 8px;
+}
+
+.question-criteria-image {
+  height: 45px;
+}
+
+.question-criteria-legends-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.question-criteria-container {
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 4px;
+}
+
+.question-criteria-header {
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}

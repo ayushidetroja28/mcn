@@ -1,0 +1,31 @@
+.pagination-bottom {
+    .fixed-bottom {
+        background-color: #fafafa;
+        margin-left: 260px;
+        // margin-right: 350px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .pagination-bottom {
+        .fixed-bottom {
+            margin-left: 0px;
+        }
+    }
+}
+
+.table-header-bg {
+    th {
+        background-color: #d8d8d8 !important;
+        padding: 16px !important;
+        color: #A3A3A3 !important;
+        font-weight: 500;
+    }
+
+    td {
+        // background-color: #d8d8d8 !important;
+        padding: 16px !important;
+        color: #3E3E3E !important;
+        font-weight: 500;
+    }
+}

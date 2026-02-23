@@ -1,0 +1,102 @@
+.cep-overview-time-commitment-card {
+  /* width: 30%; */
+  padding: 30px 20px 40px 20px;
+  box-shadow: 0 2px 10px #00000013;
+  height: 565px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 5px;
+  flex: 1;
+  background-color: #fff;
+}
+
+.cep-time-commitment-hourglass-container {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #e45756;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cep-time-commitment-hourglass-image {
+  width: 15px;
+}
+
+.cep-overview-course-hours-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cep-time-commitment-text {
+  margin: 0;
+}
+
+.cep-time-commitment-text-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cep-time-commitment-hourglass-container-2 {
+  background-color: #65bbba;
+}
+
+.cep-overview-time-commitment-main-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.cep-overview-time-commitment-emoji-text {
+  color: #7ed321;
+  margin-bottom: 30px;
+}
+
+.cep-overview-time-commitment-middle-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cep-overview-slider-one-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.cep-overview-slider-one-value-container {
+  color: #fff;
+  background-color: #1f6bd9;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.cep-overview-slider-one-sub-container {
+  padding-top: 10px;
+  flex: 1;
+}
+
+.cep-time-commitment-text-header {
+  color: rgba(33, 33, 33, 0.54);
+}
+
+.cep-overview-time-commitment-emoji-text-sec {
+  color: rgba(33, 33, 33, 0.54);
+}
+
+.cep-overview-time-commitment-lower-header-text {
+  color: #666666;
+}
+
+.cep-overview-time-commitment-card
+  .cep-overview-time-commitment-lower-container
+  .cep-overview-slider-one-sub-container
+  .rs-tooltip {
+  display: none;
+}

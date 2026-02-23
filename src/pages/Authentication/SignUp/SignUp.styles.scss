@@ -1,0 +1,17 @@
+@import "../../../styles/variables";
+
+.sign-up-main {
+  .terms-serive {
+    font-size: 12px;
+    font-weight: $font_weight_600;
+    font-family: $font_open_sans;
+    color: $color_blue;
+    text-decoration: none;
+    margin-bottom: 5px;
+    display: block;
+
+    span {
+      color: $color_brown_grey;
+    }
+  }
+}

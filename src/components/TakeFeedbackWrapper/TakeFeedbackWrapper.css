@@ -1,0 +1,13 @@
+.take-feedback-options-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.take-feedback-training-question-text {
+  color: #666666;
+}
+
+.take-feedback-input-container {
+  padding-top: 20px;
+}

@@ -1,0 +1,17 @@
+.training-questions-container {
+  padding: 20px;
+}
+
+.training-question-description {
+  color: #666666;
+}
+
+.training-questions-button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.training-questions-button-container {
+  margin-top: 40px;
+}

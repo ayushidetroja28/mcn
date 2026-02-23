@@ -1,0 +1,86 @@
+@import '../../../styles/_variables.scss';
+
+.cep-list-item {
+  padding: 14px 5px;
+}
+
+.chart-css {
+  p {
+    font-family: $font_montserrat;
+    font-size: 14px;
+    font-weight: 600;
+    color: #212121;
+
+    span {
+      font-family: $font_montserrat;
+      color: #1f6bd9;
+      font-size: 16px;
+      font-weight: bold;
+    }
+  }
+}
+
+.cep-div {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cep-div .cep-icon-text {
+  // width: calc(80%-6px);
+  display: flex;
+  align-items: center;
+}
+
+.cep-div .cep-icon {
+  padding-right: 6px;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  text-align: center;
+  line-height: 34px;
+  padding: 0px;
+  margin-right: 10px;
+  flex-basis: 36px;
+  flex-grow: 0;
+  flex-shrink: 0;
+  background-color: #75cddb;
+}
+
+.cep-div .cep-icon svg {
+  font-size: 18px;
+  color: #fff;
+}
+
+.cep-div .cep-number {
+  // width: calc(20%-6px);
+  font-weight: bold;
+  color: #212121;
+  font-size: 16px;
+  text-align: right;
+
+}
+
+.cep-div .cep-icon p {
+  float: left;
+}
+
+.cep-icon-text p {
+  margin-bottom: 3px;
+  font-family: $font_open_sans;
+  font-size: 16px;
+  font-weight: normal;
+  color: #212121;
+}
+
+/* div p{
+    font-weight: bold;
+}
+div p span{
+    color: blue;
+    font-weight: bold;
+    margin-left: 35px;
+} */

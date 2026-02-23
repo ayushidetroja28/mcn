@@ -1,0 +1,31 @@
+@import '../../styles/_variables.scss';
+
+.text-rounded-div {
+  border: 1px solid #f4c92d;
+  float: left;
+  padding: 8px 20px;
+  border-radius: 40px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  background: #fffcf5;
+  font-family: $font_open_sans;
+
+  h5 {
+    font-family: $font_open_sans;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 0px;
+    text-transform: capitalize;
+  }
+
+  span {
+    font-size: 10px;
+    margin-bottom: 0px;
+    color: #666666;
+    font-weight: normal;
+  }
+}
+
+.text-rounded-div:last-child {
+  margin-right: 0px;
+}

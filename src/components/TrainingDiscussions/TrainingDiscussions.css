@@ -1,0 +1,13 @@
+.training-discussion-right-container {
+  gap: 0;
+}
+
+.training-discussion-rating-duration-container {
+  margin-bottom: 10px;
+}
+
+.training-discussion-reply-button {
+  text-decoration: underline;
+  color: #1f6bd9;
+  margin-top: 6px;
+}

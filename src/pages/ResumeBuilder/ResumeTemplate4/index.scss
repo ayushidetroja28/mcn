@@ -1,0 +1,195 @@
+@import "../../../styles/_variables.scss";
+
+@media print {
+
+    @page {
+        size: A4 portrait;
+        margin: 2rem 0rem 2rem 0rem !important;
+    }
+
+    ::-webkit-scrollbar {
+        height: 0px;
+        width: 0px;
+    }
+}
+
+.resume-template4 {
+    ::-webkit-scrollbar {
+        height: 0px;
+        width: 0px;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        padding: 20px;
+    }
+
+    .resume-container4 {
+        display: flex;
+        flex-direction: row;
+        // max-width: 900px;
+        background: white;
+        // box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        // overflow: hidden;
+        width: 100%;
+        min-height: 1250px;
+    }
+
+    .left-section {
+        background-color: #006666;
+        color: white;
+        padding: 20px;
+        width: 35%;
+    }
+
+    .left-section h2 {
+        font-size: 30px;
+        font-weight: bold;
+        color: #ffffff;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+    }
+
+    .left-section h3 {
+        color: #fff !important;
+        margin-top: 20px;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 19px;
+        text-transform: uppercase;
+        border-bottom: 1px solid #bdbdbd;
+        padding-bottom: 8px;
+    }
+
+    .skills {
+        font-size: 12px;
+        line-height: 15px;
+        color: #fff !important;
+        position: relative;
+        display: inline-block;
+        font-weight: 400;
+        min-width: 4px;
+        margin-right: 12px;
+        border-bottom: 1px solid #ebebeb;
+        background: transparent;
+
+    }
+
+
+    .dots {
+        content: "";
+        width: 4px;
+        background-color: #b2b4b6;
+        height: 4px;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        right: 4px;
+    }
+
+    .left-section p {
+        font-size: 14px;
+        color: #fff;
+        line-height: 1.6;
+        margin-bottom: 0rem;
+    }
+
+    .left-section-sub {
+        font-size: 12px !important;
+        color: #E0E0E0 !important;
+        line-height: 1.4 !important;
+        margin-bottom: 0rem !important;
+    }
+
+    .right-section {
+        padding: 20px;
+        width: 65%;
+    }
+
+    h2,
+    h3 {
+        margin-top: 0;
+    }
+
+    .key-achievements,
+    .certification,
+    .passions,
+    .experience,
+    .skills-title,
+    .education {
+        margin-bottom: 20px;
+    }
+
+    .title {
+        font-size: 16px;
+        font-weight: bold;
+        color: #1AB0B3;
+    }
+
+    .contact-info {
+        font-size: 12px;
+        margin-top: 10px;
+        color: #333;
+    }
+
+    .description {
+        color: #384347 !important;
+        font-size: 12px !important;
+        line-height: 15px;
+        font-weight: 400;
+    }
+
+    .exp-designation {
+        color: #384347 !important;
+        font-size: 14px !important;
+        line-height: 17px !important;
+    }
+
+    .exp-period-location {
+        color: #384347 !important;
+        font-size: 11px !important;
+        line-height: 13px !important;
+    }
+
+    .exp-company-name {
+        color: #1AB0B3 !important;
+        font-size: 13px !important;
+        line-height: 15px !important;
+    }
+
+    .exp-project-name {
+        color: #384347 !important;
+        font-size: 12px !important;
+        line-height: 15px !important;
+    }
+
+    .exp-skill {
+        color: #666666 !important;
+        font-size: 11px !important;
+        line-height: 15px !important;
+    }
+
+    .right-section p {
+        font-size: 14px;
+        color: #333;
+        line-height: 1.6;
+        margin-bottom: 0rem;
+    }
+
+    .right-section h3 {
+        margin-top: 20px;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 19px;
+        color: #384347 !important;
+        text-transform: uppercase;
+        border-bottom: 1px solid #bdbdbd;
+        padding-bottom: 8px;
+    }
+
+}

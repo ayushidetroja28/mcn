@@ -1,0 +1,39 @@
+.attempted-test-image {
+  width: 16px;
+  height: 16px;
+}
+
+.attempted-test-question-container,
+.attempted-test-marks-container,
+.attempted-test-minutes-container,
+.attempted-test-date-container {
+  display: flex;
+  gap: 0.5em;
+  margin-bottom: 7px;
+}
+
+.attempted-test-card-container {
+  width: 227px;
+  min-height: 248px;
+}
+
+.attempted-test-card-container {
+  padding: 26px 16px;
+}
+
+.attempted-test-card-header {
+  margin-bottom: 20px;
+  max-width: 300px;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+}
+
+.attempted-test-wrapper {
+  min-height: 15em;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}

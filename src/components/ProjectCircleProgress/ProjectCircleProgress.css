@@ -1,0 +1,201 @@
+.project-circle-progress-star-image {
+  width: 18px;
+  margin-bottom: 15px;
+}
+
+.circle-progress-div .rating-info.project-circle-progress-rating-info {
+  top: 18px;
+}
+
+.circle-progress-div .rating-info.project-circle-progress-rating-info.project-circle-hide-circle {
+  top: 42px;
+}
+
+.project-circle-progress-div {
+  width: 99px;
+}
+
+.project-circle-progress-div .avg-text {
+  text-align: center;
+}
+
+.past-submitted-project-upper-container {
+  display: flex;
+}
+
+.past-submitted-project-details-lower-container {
+  min-height: 125px;
+}
+
+.past-submitted-project-swot-upper-container,
+.past-submitted-project-swot-lower-container {
+  display: flex;
+}
+
+.past-submitted-project-strength-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #e1f4ff;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.past-submitted-strength-text-container {
+  padding: 20px;
+}
+
+.past-submitted-strength-s-container {
+  width: 48px;
+  height: 48px;
+  background-color: #80cdfa;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  border-radius: 100% 0 0 0;
+  -moz-border-radius: 100% 0 0 0;
+  -webkit-border-radius: 100% 0 0 0;
+  padding: 0 15px 10px 0;
+}
+
+.past-submitted-strength-sub-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.past-submitted-weakness-text-container {
+  padding: 20px;
+}
+
+.past-submitted-weakness-w-container {
+  width: 48px;
+  height: 48px;
+  background-color: #ffa877;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+  border-radius: 0 100% 0 0;
+  -moz-border-radius: 0 100% 0 0;
+  -webkit-border-radius: 0 100% 0 0;
+  padding: 0 0 10px 10px;
+}
+
+.past-submitted-project-weakness-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #fedac6;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.past-submitted-weakness-sub-container {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.past-submitted-oppurtunity-text-container {
+  padding: 20px;
+}
+
+.past-submitted-oppurtunity-o-container {
+  width: 48px;
+  height: 48px;
+  background-color: #5fc35e;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  border-radius: 0 0 0 100%;
+  -moz-border-radius: 0 0 0 100%;
+  -webkit-border-radius: 0 0 0 100%;
+  padding: 10px 12px 0 0;
+}
+
+.past-submitted-project-oppurtunity-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #daffe4;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.past-submitted-oppurtunity-sub-container {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.past-submitted-threat-text-container {
+  padding: 20px;
+}
+
+.past-submitted-threat-t-container {
+  width: 48px;
+  height: 48px;
+  background-color: #6767b1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  border-radius: 0 0 100% 0;
+  -moz-border-radius: 0 0 100% 0;
+  -webkit-border-radius: 0 0 100% 0;
+  padding: 10px 0 0 15px;
+}
+
+.past-submitted-project-threat-container {
+  display: flex;
+  /* flex-direction: row-reverse; */
+  justify-content: space-between;
+  background-color: #eaeaff;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.past-submitted-threat-sub-container {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.past-submitted-swot-letter-text {
+  margin: 0;
+  color: #fff;
+}
+
+.past-submitted-project-details-container {
+  flex: 1;
+}
+
+.past-submitted-strength-header-text {
+  text-transform: uppercase;
+  color: #007abd;
+}
+
+.past-submitted-weakness-header-text {
+  text-transform: uppercase;
+  color: #fa8746;
+}
+
+.past-submitted-oppurtunity-header-text {
+  text-transform: uppercase;
+  color: #5fc35e;
+}
+
+.past-submitted-threats-header-text {
+  text-transform: uppercase;
+  color: #6767b1;
+}
+
+@media screen and (max-width: 1365px) {
+  .past-submitted-project-upper-container {
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  .swot-container {
+    margin-bottom: 20px;
+  }
+}

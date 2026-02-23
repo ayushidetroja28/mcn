@@ -1,0 +1,19 @@
+@import "../../styles/_variables.scss";
+
+.steps-main {
+  .step-count {
+    font-size: 12px;
+    font-weight: $font_weight_600;
+    text-transform: uppercase;
+  }
+  .step-title {
+    font-family: $font_montserrat;
+    font-weight: $font_weight_bold;
+    font-size: 24px;
+  }
+  .step-desc {
+    font-size: 14px;
+    font-weight: $font_weight_normal;
+    color: #666666;
+  }
+}

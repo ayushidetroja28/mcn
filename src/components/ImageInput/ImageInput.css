@@ -1,0 +1,64 @@
+.image-input-block-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.image-input-block-wrapper.selected {
+  background-color: rgba(244, 201, 46, 0.06);
+}
+
+.image-input-block-container.disabled {
+  pointer-events: none;
+}
+
+.image-input-block-container.show-case .image-input-block-wrapper {
+  border-color: #cccccc;
+}
+
+.image-input-block-container.show-case .image-input-block-wrapper.selected {
+  border: solid 1px #f4c92e;
+}
+
+.image-input-block-wrapper {
+  border: solid 1px #f4c92e;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  position: relative;
+  text-transform: capitalize;
+  height: 160px;
+  width: 160px;
+}
+
+.image-input-block-container {
+    height: 160px;
+    width: 160px;
+}
+
+.image-input-block-image {
+  width: 100px;
+  height: 100px;
+}
+
+.image-input-block-input {
+  border: solid 1px #f4c92e;
+  border-radius: 4px;
+  background-color: #fafafa;
+  padding: 10px;
+}
+
+.image-input-block-input.disabled {
+  pointer-events: none;
+}
+
+.image-input-block-input.response {
+  background-color: rgba(244, 201, 46, 0.05);
+}
+
+.image-input-block-input:focus {
+  outline: none;
+}

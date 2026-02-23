@@ -1,0 +1,42 @@
+.cep-details-middle-container {
+  display: flex;
+  gap: 2em;
+  margin-top: 40px;
+}
+
+.cep-details-cep-structure-container {
+  flex: 1;
+}
+
+.cep-details-cep-notes-container {
+  flex: 1;
+}
+
+.cep-detail-top-button {
+  background-color: transparent;
+  border-radius: 20px !important;
+  color: #8993a4;
+  border: 1px solid #8993a4;
+  box-shadow: none;
+  outline: none;
+  padding: 5px 15px;
+}
+
+.cep-detail-top-button-container {
+  display: flex;
+  gap: 1em;
+}
+
+.cep-detail-top-button-active {
+  border-color: #1f6bd9;
+  color: #1f6bd9;
+  background-color: rgba(31, 107, 217, 0.05);
+}
+
+.past-submitted-project-details-image-container4 {
+  background-color: #7ed321;
+}
+
+.cep-detail-top-button-container {
+  margin: 40px 0 0 50px;
+}

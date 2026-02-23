@@ -1,0 +1,90 @@
+.test-common-user-image {
+  width: 345px;
+}
+
+.test-common-user-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 55px 50px;
+  background-color: #fff;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.test-common-user-card-header {
+  color: rgba(33, 33, 33, 0.87);
+  margin-bottom: 25px;
+}
+.test-common-user-card-subtext {
+  color: #666666;
+  margin-bottom: 25px;
+}
+
+.test-common-user-list-item {
+  color: rgba(33, 33, 33, 0.87);
+  list-style-type: none;
+  display: flex;
+}
+
+.test-common-user-list {
+  padding: 0;
+}
+
+.test-common-user-wrapper-left {
+  width: 54%;
+}
+
+.test-common-user-sub-header {
+  margin-bottom: 45px;
+}
+
+.test-common-user-list-image {
+  margin-top: 7px;
+  margin-right: 10px;
+  width: 10px;
+  height: 10px;
+}
+
+.test-common-user-header {
+  margin-bottom: 25px;
+}
+
+.test-common-user-wrapper.test-common-user-wrapper-secondary {
+  display: block;
+}
+
+.test-common-user-wrapper-left.test-common-user-wrapper-left-secondary {
+  width: 100%;
+}
+
+.test-common-user-image.test-common-user-image-secondary {
+  width: 230px;
+}
+
+.test-list-color-test:last-child p {
+  color: tomato;
+}
+
+@media screen and (max-width: 1040px) {
+  .test-common-user-wrapper {
+    align-items: flex-start;
+  }
+  .test-common-user-image {
+    width: 300px;
+  }
+}
+@media screen and (max-width: 825px) {
+  .test-common-user-image {
+    width: 250px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .test-common-user-image {
+    display: none;
+  }
+  .test-common-user-wrapper-left {
+    width: 100%;
+  }
+}

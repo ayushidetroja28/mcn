@@ -1,0 +1,32 @@
+.user-name-block-container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  width: 25%;
+  height: 450px;
+  overflow-y: scroll;
+}
+
+.user-name-block-question-text {
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.user-name-block-text-wrapper {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+}
+
+.user-name-block-text-wrapper:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.user-name-block-avatar-image {
+  width: 30px;
+  border-radius: 50%;
+}
+
+.user-name-block-text{
+  color: #666666;
+}

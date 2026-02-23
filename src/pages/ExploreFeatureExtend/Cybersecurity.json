@@ -1,0 +1,197 @@
+{
+    "main_section": {
+        "title": "Foundations Certification Course in Cybersecurity",
+        "offered_under": "Punyashlok Ahilyadevi Holkar Solapur University, Solapur - Skill Development Centre",
+        "logo_url": "https://s3mcnfiles.s3.ap-south-1.amazonaws.com/logo/pasus_logo.png",
+        "pdf_url": "https://s3mcnfiles.s3.ap-south-1.amazonaws.com/training/resources/Foundations_Certification_Course_in_Cybersecurity_compressed.pdf",
+        "highlights": [
+            {
+                "number": "1.5",
+                "text": "Months Duration"
+            },
+            {
+                "number": "2",
+                "text": "Credits"
+            },
+            {
+                "number": "30+",
+                "text": "Course Hours"
+            }
+        ]
+    },
+    "course_overview": {
+        "description": "The <strong>Cybersecurity Foundations</strong> course provides an essential understanding of securing digital infrastructure, network systems, and organizational data. Learners will gain hands-on experience in ethical hacking, threat detection, and implementing cybersecurity frameworks.",
+        "cards": [
+            {
+                "title": "Duration & Structure",
+                "description": "1.5-month certification course focusing on practical cybersecurity skill development."
+            },
+            {
+                "title": "Credits & Recognition",
+                "description": "Earn 2 academic credits with 30+ learning hours recognized by the university."
+            },
+            {
+                "title": "Hands-on Learning",
+                "description": "Gain real-world experience through labs, simulations, and case-based assignments."
+            }
+        ]
+    },
+    "why_choose_course": {
+        "benefits": [
+            {
+                "title": "High Industry Demand",
+                "description": "Cybersecurity experts are needed across industries to protect data and infrastructure from evolving threats."
+            },
+            {
+                "title": "Skill-Based Foundation",
+                "description": "Perfect for students and professionals aiming to start their journey in information security."
+            },
+            {
+                "title": "Practical Applications",
+                "description": "Learn to configure firewalls, analyze network traffic, and manage security incidents."
+            },
+            {
+                "title": "Gateway to Advanced Roles",
+                "description": "Provides the foundation for advanced specializations like penetration testing, threat intelligence, and cloud security."
+            }
+        ]
+    },
+    "course_syllabus": {
+        "description": "A hands-on curriculum designed to equip learners with essential skills in cybersecurity defense, ethical hacking, and incident management.",
+        "activities": [
+            {
+                "id": 217,
+                "type": "training",
+                "name": "Foundations of Cybersecurity",
+                "syllabus": "Covers basic cybersecurity principles, risk management, and understanding of common threats and vulnerabilities.",
+                "duration": 1
+            },
+            {
+                "id": 105,
+                "type": "assignment",
+                "name": "Penetration Testing Blueprint",
+                "syllabus": "Create a workflow diagram of penetration testing phases—planning, scanning, exploitation, and reporting.",
+                "duration": 1
+            },
+            {
+                "id": 105,
+                "type": "assignment",
+                "name": "Penetration Testing Blueprint ",
+                "syllabus": "Create a workflow diagram of penetration testing phases—planning, scanning, exploitation, and reporting.",
+                "duration": 1
+            },
+            {
+                "id": 110,
+                "type": "project",
+                "name": "Network Intrusion Detection System",
+                "syllabus": "Develop an intrusion detection model using network traffic data to detect potential attacks.",
+                "duration": 6
+            },
+            {
+                "id": 111,
+                "type": "test",
+                "name": "Cybersecurity Fundamentals Test",
+                "syllabus": "Assessment covering cybersecurity concepts, network defense, and ethical hacking fundamentals.",
+                "duration": 1
+            }
+        ]
+    },
+    "examination_structure": {
+        "total_marks": {
+            "value": "100 Marks",
+            "description": "Total Assessment Marks"
+        },
+        "assessment_breakdown": [
+            {
+                "score": "80",
+                "title": "Certification Exam",
+                "description": "Written and practical cybersecurity assessment"
+            },
+            {
+                "score": "20",
+                "title": "Projects & Assignments",
+                "description": "Practical evaluation through labs and projects"
+            }
+        ],
+        "passing_criteria": {
+            "title": "Minimum Passing Requirements",
+            "description": "Students must achieve:",
+            "requirements": [
+                {
+                    "score": "40",
+                    "label": "Total Minimum Marks"
+                },
+                {
+                    "score": "32",
+                    "label": "Certification Exam"
+                },
+                {
+                    "score": "8",
+                    "label": "Projects & Assignments"
+                }
+            ]
+        }
+    },
+    "career_opportunities": {
+        "description": "This course opens doors to a range of cybersecurity roles across industries.",
+        "opportunities": [
+            {
+                "title": "Cybersecurity Analyst",
+                "description": "Monitor and defend systems from security breaches."
+            },
+            {
+                "title": "Ethical Hacker",
+                "description": "Identify vulnerabilities before malicious attackers do."
+            },
+            {
+                "title": "Security Consultant",
+                "description": "Advise organizations on best practices and compliance."
+            },
+            {
+                "title": "SOC Analyst",
+                "description": "Work in Security Operations Centers analyzing real-time threats."
+            }
+        ]
+    },
+    "students_gain": {
+        "gains": [
+            {
+                "icon": "🧠",
+                "title": "Technical Mastery",
+                "description": "Deep understanding of cybersecurity frameworks and tools."
+            },
+            {
+                "icon": "⚙️",
+                "title": "Hands-on Skills",
+                "description": "Practical training in network analysis and ethical hacking."
+            },
+            {
+                "icon": "💼",
+                "title": "Career Readiness",
+                "description": "Prepared for roles like SOC Analyst or Penetration Tester."
+            },
+            {
+                "icon": "🎓",
+                "title": "University Certification",
+                "description": "Official certification from P.A.H. Solapur University."
+            }
+        ]
+    },
+    "cta_section": {
+        "title": "Become a Certified Cyber Defender",
+        "description": "Join this industry-aligned course and start your cybersecurity career today.",
+        "course_fee": [
+            {
+                "plan_type": "full",
+                "amount": {
+                    "IN": 5000,
+                    "US": 3,
+                    "UK": 4,
+                    "SG": 2,
+                    "AU": 5
+                },
+                "description": "Full Course Fee (1.5 months training)"
+            }
+        ]
+    }
+}

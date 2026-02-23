@@ -1,0 +1,132 @@
+.choose-test-container {
+  padding: 40px 50px 0 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 98%;
+  gap: 2em;
+}
+
+.choose-text-preference-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 1em;
+  margin-top: 40px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.choose-text-preference-wrapper {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+.choose-test-wrapper {
+  height: 75vh;
+}
+
+.choose-test-wrapper-text {
+  color: #9e9e9e;
+}
+
+.choose-test-performance-sub-marks-container {
+  display: flex;
+  align-items: center;
+  flex: 2;
+  gap: 5px;
+}
+
+.choose-test-your-performance-container {
+  width: 320px;
+  background-color: #fff;
+  border-radius: 7px;
+  box-shadow: 0 2px 10px #000;
+  padding: 20px;
+  box-shadow: 0 2px 10px #00000014;
+}
+
+.choose-test-performance-filler-track {
+  width: 100px;
+  height: 4px;
+  background: #ebebeb;
+  flex: 1;
+}
+
+.choose-test-performance-filler-track.choose-test-performance-filler-track-project {
+  width: auto;
+}
+
+.choose-test-performance-filler {
+  width: 50%;
+  background: #f4c92e;
+  height: 4px;
+}
+.choose-test-performance-filler-green {
+  width: 50%;
+  background: #7ed321;
+  height: 4px;
+}
+
+.choose-test-performance-sub-container-header,
+.choose-test-performance-sub-container-score {
+  margin-bottom: 0px;
+  flex: 1.2;
+}
+
+.choose-test-performance-sub-container {
+  display: flex;
+  gap: 2em;
+}
+
+.choose-test-performance-sub-container-score {
+  margin-left: 5px;
+  flex: 0.1;
+}
+
+.choose-test-performance-sub-container:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.choose-test-your-performance-header {
+  color: #1f6bd9;
+  text-transform: uppercase;
+}
+
+.choose-test-your-performance-desc {
+  color: #9e9e9e;
+  margin-bottom: 22px;
+}
+
+.choose-test-performance-sub-container-header {
+  color: #666666;
+  flex: 1.2;
+}
+
+.last-test-marker {
+  width: 17px;
+  height: 8px;
+  background-color: #dc5748;
+  border-radius: 4px;
+}
+
+.choose-test-container .survey-footer-lower-container {
+  margin-bottom: 20px;
+}
+
+.choose-test-container .preference-container {
+  min-width: 215px;
+}
+
+@media screen and (max-width: 768px) {
+  .test-list-container .question-list-item-question-type-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .question-list-item-button-container {
+    width: 100%;
+  }
+  .question-list-item-button-container .generic-button-one-container {
+    width: 100%;
+  }
+}

@@ -1,0 +1,22 @@
+@media screen and (max-width: 735px) {
+  .requested-survey-filter-button-container.uploaded-project-files-filter-button-container {
+    display: none;
+  }
+  .requested-surveys-navigate-container.uploaded-project-files-navigate-container {
+    display: flex;
+  }
+}
+
+@media screen and (min-width: 735px) {
+  .requested-surveys-navigate-container.uploaded-project-files-navigate-container {
+    display: none;
+  }
+}
+
+.code-online-text {
+  background-color: rgba(52, 204, 9, 0.11);
+  color: #7ed321;
+  padding: 5px;
+  border-radius: 4px;
+  display: inline;
+}

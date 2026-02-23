@@ -1,0 +1,138 @@
+@import "../../../styles/variables";
+
+.profile-bottom {
+    .fixed-bottom {
+        background-color: #fafafa;
+        margin-left: 260px;
+        margin-right: 350px;
+    }
+
+    .send-request-btn {
+        font-size: 16px;
+        font-weight: 500;
+        font-family: $font_montserrat;
+
+        .disable {
+            background-color: #ebebeb;
+            background: #ebebeb !important;
+            color: #9e9e9e;
+            border: none;
+        }
+
+        .enable {
+            background-color: #1f6bd9;
+            background: #1f6bd9 !important;
+            color: #ffffff;
+            border: none;
+        }
+    }
+}
+
+@media (max-width: 992px) {
+  .profile-bottom {
+    .fixed-bottom {
+      margin-left: 50px;
+      margin-right: 50px;
+    }
+  }
+}
+
+.technical-skills-edit {
+  position: relative;
+  background-color: rgba(31, 107, 217, 0.06);
+
+  .css-13cymwt-control {
+    height: 46px;
+    font-size: 15px;
+    border: 1px solid #1f6bd9;
+  }
+
+  .label-heading {
+    margin-left: 0px;
+    font-size: 13px;
+    position: relative;
+    top: -3px;
+  }
+
+  .skill-div {
+    position: relative;
+    .close-icon-div {
+      position: absolute;
+      right: -7px;
+      text-align: right;
+      top: 35px;
+      cursor: pointer;
+      color: #860121;
+      width: 18px;
+      padding: 0px;
+    }
+  }
+}
+.technical-edit-div {
+  .skill-name {
+    // display: block;
+    margin-top: 10px;
+    // width: 139px;
+    height: 38px;
+    justify-content: space-between;
+    // margin: 0 28px 0 0;
+    font-family: OpenSans;
+    font-size: 15px;
+    font-weight: 600;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.5;
+    letter-spacing: normal;
+    color: black;
+  }
+  .close-circle {
+    width: 16px;
+    height: 16px;
+    margin: 8px 0 8px 50px;
+    opacity: 0.87;
+  }
+  // .selected-skills{
+  //   height: 300px;
+  //   overflow-y: scroll;
+  // }
+}
+.step-count {
+  color: #9e9e9e;
+  width: 49px;
+  height: 17px;
+  margin: 40px 17px 2px 0px;
+  font-family: OpenSans;
+  font-size: 12px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+}
+.let-show {
+  width: 348px;
+  height: 23px;
+  // margin: 3px 187px 30px 0px;
+  margin-bottom: 15px;
+  font-family: OpenSans;
+  font-size: 14px;
+  font-weight: normal;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1.6;
+  letter-spacing: normal;
+  color: var(--brownish-grey);
+}
+.tech-selected {
+  width: 108px;
+  height: 14px;
+  margin: 0 108.5px 20px 0;
+  font-family: Metropolis;
+  font-size: 17px;
+  font-weight: bold;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  color: #2c2c2c;
+}

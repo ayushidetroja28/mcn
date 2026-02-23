@@ -1,0 +1,40 @@
+.feedback-modal-container {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 98;
+}
+
+.feedback-modal-wrapper {
+  background-color: #fff;
+  width: 1100px;
+  z-index: 99;
+  border-radius: 8px;
+}
+
+.feedback-modal-close-image {
+  width: 22px;
+}
+
+.feedback-modal-project-header-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.feedback-modal-project-upper-container {
+  gap: 9em;
+}
+
+.past-submitted-project-details-image-container0 {
+  background-color: #56d1f4;
+}
+
+.past-submitted-project-details-image0 {
+  width: 12px;
+}

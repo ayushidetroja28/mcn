@@ -1,0 +1,143 @@
+.proctor-container {
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.ctas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+    button {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+}
+
+#btn-start {
+    background-color: green;
+    color: white;
+}
+
+#btn-stop {
+    background-color: red;
+    color: white;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+#ap-test-proctoring-status {
+    margin-bottom: 2px;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-left: 14px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+#proctor-feedback {
+    margin-bottom: 2px;
+    border-radius: 9999px;
+    transition: all 0.3s;
+    color: #ff9800;
+    font-weight: bolder;
+    font-size: 0.75rem;
+    padding: 8px 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+#test-attempt-report {
+    display: none;
+}
+
+#ap-test-report-overview {
+    max-width: 72rem;
+    margin: 0 auto;
+    background-image: linear-gradient(to right, var(--gradient-from), var(--gradient-to));
+    padding: 10px;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#tab-1-content,
+#tab-2-content {
+    max-width: 72rem;
+    margin: 0 auto;
+    background-image: linear-gradient(to left, var(--gradient-from), var(--gradient-to));
+    padding: 10px;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.text-2xl {
+    font-size: 1.25rem;
+}
+
+.text-3xl {
+    font-size: 1.875rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.my-4 {
+    margin: 1rem 0;
+}
+
+.bg-gradient-to-l {
+    background-image: linear-gradient(to left, var(--gradient-from), var(--gradient-to));
+}
+
+.p-10 {
+    padding: 2.5rem;
+}
+
+.rounded-2xl {
+    border-radius: 2rem;
+}
+
+.shadow-2xl {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.my-10 {
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.bg-blue-300 {
+    background-color: #2196f3;
+}
+
+.bg-gray-500 {
+    background-color: #6b7280;
+}
+
+.text-gray-700 {
+    color: #4b5563;
+}
+
+.text-white {
+    color: #ffffff;
+}

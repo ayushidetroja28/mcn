@@ -1,0 +1,231 @@
+@import "../../styles/variables";
+
+.image-div,
+.content-div {
+  position: relative;
+}
+
+.joinbtn {
+  color: blue;
+  background-color: white;
+  border: 1px solid blue;
+  width: 100px;
+  height: 38px;
+  font-family: $font_montserrat;
+  font-weight: 500;
+  font-size: 14px;
+  // padding-top: 5px;
+}
+
+.auth-header a.nav-link,
+.auth-header .dropdown-item {
+  // line-height: 30px;
+  // color: #fff;
+  // font-size: 14px;
+  // font-weight: 500;
+}
+
+.dropdown-toggle::after {
+  display: none;
+}
+
+.auth-header .dropdown-item svg {
+  margin-right: 5px;
+}
+
+.image-div {
+  background: #fff6d6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+}
+
+.main-image {
+  width: 433px;
+  height: 262px;
+  margin: 135px 100px 50px 75px;
+  object-fit: contain;
+  opacity: 0.68;
+}
+
+.div-width {
+  width: 60%;
+}
+
+.logWrapper {
+  position: absolute;
+  top: 23px;
+  left: 55px;
+
+  .myCareerNext {
+    font-size: 24px;
+    font-weight: bold;
+
+    .my-text {
+      color: $color_black;
+    }
+
+    .career-text {
+      color: $color_blue;
+    }
+  }
+}
+
+.img-text {
+  font-family: $font_montserrat;
+  font-size: 24px;
+  font-weight: $font_weight_bold;
+  color: $color_blue;
+  margin: 0 auto;
+  display: block;
+  width: 70%;
+  text-align: center;
+
+  .img-text-black {
+    color: $color_black;
+  }
+}
+
+.top-div {
+  margin: 26px 12px 25px 47px;
+  text-align: right;
+  color: #9e9e9e;
+  font-family: $font_open_sans;
+  font-size: 12px;
+  font-weight: 600;
+
+  button {
+    margin-left: 10px;
+  }
+}
+
+.auth-submit-btn {
+  font-family: $font_montserrat !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+}
+
+.signup-steps {
+  width: 500px;
+  height: 2px;
+  border: solid 1px $color_brown_grey;
+  margin: 65px auto;
+  display: block;
+
+  .levels-auth {
+    display: flex;
+    justify-content: space-between;
+    margin-top: -10px;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .signup-steps {
+    width: 400px;
+    height: 2px;
+    border: solid 1px $color_brown_grey;
+    margin: 65px auto;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 530px) {
+  .signup-steps {
+    width: 300px;
+    height: 2px;
+    border: solid 1px $color_brown_grey;
+    margin: 65px auto;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .signup-steps {
+    width: 300px;
+    height: 2px;
+    border: solid 1px $color_brown_grey;
+    margin: 65px auto;
+    display: none;
+  }
+}
+
+
+.auth-level {
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  margin-top: -5px;
+  font-size: 10px;
+  font-family: $font_montserrat;
+  font-weight: $font_weight_600;
+  border-radius: 100%;
+  background-color: $color_brown_grey;
+  margin-left: -7px;
+  color: $color_white;
+
+  span {
+    font-size: 10px;
+    font-weight: $font_weight_600;
+    line-height: 1.96;
+    color: #666666;
+    display: block;
+    width: 120px;
+    margin-left: -40px;
+  }
+
+  &.active {
+    background: $color_blue;
+    color: $color_white;
+
+    span {
+      color: $color_blue;
+      font-weight: $font_weight_bold;
+    }
+  }
+
+  &:last-child {
+    margin-right: -20px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .logWrapper {
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  .image-div {
+    min-height: auto;
+  }
+
+  .main-image {
+    margin: 0vh 0;
+  }
+
+  .image-text {
+    font-size: 19px;
+    line-height: normal;
+    margin-bottom: 40px;
+  }
+
+  .content-div {
+    padding: 0px 0 50px 0;
+  }
+
+  .top-div {
+    margin: 20px 0;
+    text-align: center;
+  }
+
+  .div-width {
+    width: 100%;
+  }
+
+  .pagination li::after {
+    top: 18%;
+    left: 40px;
+  }
+}

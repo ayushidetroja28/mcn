@@ -1,0 +1,67 @@
+@import '../../../styles/variables';
+
+.pro-images {
+    margin-top: 20px;
+}
+
+.project-modal .modal-title {
+    font-family: $font_montserrat;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.project-modal h2 {
+    font-family: $font_montserrat;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.project-modal h1 {
+    font-family: $font_montserrat;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.project-modal .p-icons {
+    display: flex;
+}
+
+.project-modal .project-content-div {
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.project-modal .social-links-div {
+    float: left;
+}
+
+.project-modal .materials {
+    padding-left: 0px;
+}
+
+.project-modal .materials li {
+    margin-top: 3px;
+    list-style: inside;
+}
+
+.project-modal {
+
+    .thumbnail-img {
+        border: 1px solid #ccc;
+        padding: 10px;
+        float: left;
+        margin: 10px;
+        text-align: center;
+        position: relative;
+
+    }
+
+    .thumbnail-img:first-child {
+        margin-left: 0px;
+    }
+
+    img {
+        height: 100px;
+        object-fit: cover;
+    }
+}

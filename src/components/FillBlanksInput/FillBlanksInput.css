@@ -1,0 +1,22 @@
+.fill-blanks-answer-textfield {
+  border: solid 1px #f4c92e;
+  border-radius: 4px;
+  background-color: #fafafa;
+  padding: 10px;
+}
+
+.fill-blanks-answer-textfield.disabled {
+  pointer-events: none;
+}
+
+.fill-blanks-answer-textfield.response {
+  background-color: rgba(244, 201, 46, 0.05);
+}
+
+.fill-blanks-answer-textfield:focus {
+  outline: none;
+}
+
+.fill-blanks-answer-label.response {
+  visibility: hidden;
+}

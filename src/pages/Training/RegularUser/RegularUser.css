@@ -1,0 +1,19 @@
+.regular-user-container {
+  padding: 40px 50px;
+}
+
+.regular-user-upper-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.regular-user-header {
+  margin: 0;
+}
+
+.regular-user-middle-container {
+  display: flex;
+  gap: 1.5em;
+}

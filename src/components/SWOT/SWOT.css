@@ -1,0 +1,70 @@
+.swot-strength-container,
+.swot-weakness-container,
+.swot-oppurtunities-container,
+.swot-threat-container {
+  width: 230px;
+  height: 230px;
+  cursor: pointer;
+}
+
+.swot-item-text {
+  border-radius: 20px;
+}
+
+.swot-modal-close-image {
+  width: 22px;
+  height: 22px;
+}
+
+.swot-modal-container {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 98;
+}
+
+.swot-modal-wrapper {
+  background-color: #fff;
+  z-index: 99;
+  border-radius: 8px;
+  width: 525px;
+  height: 345px;
+}
+
+.swot-modal-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid rgba(51, 51, 51, 0.1);
+  padding: 20px 30px;
+}
+
+.swot-list-item-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1em;
+  padding: 25px 30px;
+}
+
+.swot-item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.past-submitted-project-swot-container {
+  width: 500px;
+}
+
+@media screen and (max-width: 705px) {
+  .past-submitted-project-upper-container {
+    overflow-x: scroll;
+  }
+}

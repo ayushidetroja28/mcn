@@ -1,0 +1,24 @@
+.take-test-question-timer-container {
+  display: inline-block;
+}
+
+.question-timer-image {
+  width: 11px;
+  height: 14px;
+}
+
+.question-timer-container {
+  margin-left: 10px;
+  padding: 2px 5px;
+  border: solid 1px #1f6bd9;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.question-timer-countdown {
+  color: #1f6bd9;
+}

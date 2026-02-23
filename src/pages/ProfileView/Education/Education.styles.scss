@@ -1,0 +1,110 @@
+.exp-select {
+  .css-1nmdiq5-menu {
+    z-index: 9999 !important;
+  }
+
+  .css-b62m3t-container {
+    width: 400px;
+  }
+}
+
+.new-education-input {
+  .form-react-bootstrap {
+    max-width: 500px;
+    width: 100%;
+  }
+
+  .accordion {
+    width: 100%;
+  }
+
+  .accordion-item {
+    width: 100%;
+  }
+
+  .accordion-header {
+    padding-right: 10px !important;
+
+    button {
+      padding: 10px !important;
+
+      p {
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+  }
+
+  .accordion-body {
+    padding: 10px !important;
+  }
+
+}
+
+
+.react-datepicker-popper {
+  z-index: 999999;
+}
+
+.education-addedit-div {
+  .step-form-button {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .edu-title {
+    font-size: xx-large;
+    font-weight: 600;
+  }
+
+  .edu-step-name {
+    color: grey;
+    font-size: medium;
+  }
+}
+
+.edu-flot-label {
+  .form-floating>label {
+    z-index: 1 !important;
+  }
+}
+
+.edu-label {
+  // transform: scale(0.85) translateY(-2.3rem) translateX(-0.55rem);
+  height: 23px;
+  opacity: 0.95;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0px 3px;
+  color: #6e6e6e;
+  margin-top: 8px;
+}
+
+.education-success-div {
+  .card-div.card {
+    margin-top: 0px;
+  }
+
+  .card-body {
+    margin-top: 0px;
+  }
+
+  h3 {
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  p {
+    font-size: 14px;
+    color: #959393;
+  }
+
+  .edit-button {
+    position: relative;
+    margin-right: 15px;
+    top: 0px;
+  }
+}

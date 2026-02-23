@@ -1,0 +1,92 @@
+@import "../../styles/variables";
+
+.token {
+    thead {}
+
+    tr {}
+
+    .header {
+        th {
+            padding: 12px !important;
+            font-family: $font_montserrat;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+    }
+
+    th {
+        padding: 12px !important;
+    }
+
+    .token-card-div {
+        // width: 100%;
+        // flex-direction: row;
+        // flex-wrap: wrap;
+        // gap: 12px;
+        // justify-content: space-between;
+        // background: #fff;
+        // border: 0px !important;
+        // box-shadow: 0 0px 7px rgb(0 0 0 /25%);
+        // padding: 20px 15px;
+        // border-radius: 5px;
+        // margin-bottom: 30px;
+
+        h2 {
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-right: 10px;
+            float: left;
+            font-stretch: normal;
+            font-style: normal;
+            line-height: normal;
+            letter-spacing: normal;
+            // height: 22px;
+        }
+
+        .subtext {
+            font-family: $font_open_sans;
+            font-size: 12px;
+            font-weight: 500;
+            color: #717171;
+            // height: 21px;
+            font-stretch: normal;
+            font-style: normal;
+            line-height: 1.5;
+            letter-spacing: normal;
+        }
+
+        .int-top-div {
+            overflow: hidden;
+        }
+
+        .coins {
+            border: 1px solid #1f6bd9;
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #1f6bd9;
+            background-color: #f4f4fe;
+            display: inline-block;
+            font-family: $font_montserrat;
+            font-size: 12px;
+            font-weight: bold;
+
+            svg {
+                font-size: 15px;
+                color: #f4c92d;
+            }
+        }
+    }
+
+    .credit {
+        color: #7ed321;
+    }
+
+    .debit {
+        color: #e45756;
+    }
+
+
+    
+}

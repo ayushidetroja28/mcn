@@ -1,0 +1,236 @@
+{
+    "main_section": {
+        "title": "Foundations Certification Course in Deep Learning",
+        "offered_under": "Punyashlok Ahilyadevi Holkar Solapur University, Solapur - Skill Development Centre",
+        "logo_url": "https://s3mcnfiles.s3.ap-south-1.amazonaws.com/logo/pasus_logo.png",
+        "highlights": [
+            {
+                "number": "6",
+                "text": "Months Duration"
+            },
+            {
+                "number": "12",
+                "text": "Credits"
+            },
+            {
+                "number": "120+",
+                "text": "Course Hours"
+            },
+            {
+                "number": "6",
+                "text": "Months Internship"
+            }
+        ]
+    },
+    "course_overview": {
+        "description": "The <strong>Deep Learning Foundations</strong> course offers an in-depth exploration of modern neural network architectures and deep learning techniques. It begins with the fundamentals of AI and the importance of neural networks, followed by essential mathematical foundations including linear algebra, probability, and optimization methods.",
+        "cards": [
+            {
+                "title": "Duration & Structure",
+                "description": "6-month certification course followed by 6-month internship program for practical experience and industry exposure."
+            },
+            {
+                "title": "Credits & Recognition",
+                "description": "Earn 12 credits with 120 total course hours, providing university-level recognition for your achievements."
+            },
+            {
+                "title": "Hands-on Learning",
+                "description": "Practical projects, assignments, and real-world applications to ensure comprehensive skill development."
+            }
+        ]
+    },
+    "why_choose_course": {
+        "benefits": [
+            {
+                "title": "High Industry Demand",
+                "description": "Deep Learning is the backbone of most modern AI systems, essential for data-driven decision-making."
+            },
+            {
+                "title": "Foundation for Advanced AI",
+                "description": "Serves as a prerequisite for deeper AI learning, including deep learning, reinforcement learning, and generative AI."
+            },
+            {
+                "title": "Growing Industry Adoption",
+                "description": "Used in sectors like healthcare, fintech, edtech, and entertainment for automation, diagnostics, and personalization"
+            },
+            {
+                "title": "Foundation for AI Research",
+                "description": "Essential for careers in AI research, model innovation, and development of custom AI solutions"
+            }
+        ]
+    },
+    "course_syllabus": {
+        "description": "Our comprehensive curriculum is designed to provide both theoretical knowledge and practical skills in Deep Learning technologies.",
+        "activities": [
+            {
+                "type": "training",
+                "name": "Introduction to Deep Learning",
+                "syllabus": "Overview of AI & ML, Basics of Deep Learning, Importance of Neural Networks"
+            },
+            {
+                "type": "training",
+                "name": "Mathematics for Deep Learning",
+                "syllabus": "Linear Algebra basics, Probability & Statistics, Optimization Techniques"
+            },
+            {
+                "type": "training",
+                "name": "Neural Network Architecture",
+                "syllabus": "Perceptrons, Activation Functions, Backpropagation, Gradient Descent"
+            },
+            {
+                "type": "assignment",
+                "name": "Building a Basic Neural Network",
+                "syllabus": "Use Python & TensorFlow/PyTorch to implement a simple neural network"
+            },
+            {
+                "type": "training",
+                "name": "Convolutional Neural Networks (CNNs)",
+                "syllabus": "Concepts of Convolution & Pooling, CNN Architectures, Applications in Image Processing"
+            },
+            {
+                "type": "project",
+                "name": "Image Classification with CNN",
+                "syllabus": "Train a CNN on a dataset (e.g., MNIST, CIFAR-10), Evaluate performance"
+            },
+            {
+                "type": "training",
+                "name": "Recurrent Neural Networks (RNNs) & LSTMs",
+                "syllabus": "Understanding sequential data, Vanishing Gradient Problem, LSTMs & GRUs"
+            },
+            {
+                "type": "assignment",
+                "name": "Text Generation using RNN",
+                "syllabus": "Train an RNN model for text generation, Experiment with different architectures"
+            },
+            {
+                "type": "training",
+                "name": "Attention Mechanisms & Transformers",
+                "syllabus": "Introduction to Self-Attention, Transformers Overview, BERT & GPT models"
+            },
+            {
+                "type": "project",
+                "name": "NLP Task with Transformers",
+                "syllabus": "Fine-tune a transformer model for text classification or summarization"
+            },
+            {
+                "type": "training",
+                "name": "Autoencoders & Generative Models",
+                "syllabus": "Autoencoder Architecture, Variational Autoencoders (VAEs), GANs"
+            },
+            {
+                "type": "assignment",
+                "name": "Generating Images using GANs",
+                "syllabus": "Train a GAN on a simple dataset, Experiment with generated outputs"
+            },
+            {
+                "type": "interview",
+                "name": "Knowledge Assessment",
+                "syllabus": "Q&A on deep learning fundamentals, Neural networks, Model evaluation"
+            },
+            {
+                "type": "exam",
+                "name": "Final Certification Exam",
+                "syllabus": "MCQ on Deep Learning concepts, Hands-on neural network task, Case study analysis"
+            }
+        ]
+    },
+    "examination_structure": {
+        "total_marks": {
+            "value": "100 Marks",
+            "description": "Total Assessment Marks:"
+        },
+        "assessment_breakdown": [
+            {
+                "score": "80",
+                "title": "Certification Exam",
+                "description": "Written examination covering all course topics and practical applications"
+            },
+            {
+                "score": "20",
+                "title": "Projects & Assignments",
+                "description": "Continuous assessment through hands-on projects and practical assignments"
+            }
+        ],
+        "passing_criteria": {
+            "title": "Minimum Passing Requirements",
+            "description": "To successfully complete the course, students must achieve:",
+            "requirements": [
+                {
+                    "score": "40",
+                    "label": "Total Minimum Marks"
+                },
+                {
+                    "score": "32",
+                    "label": "Certification Exam"
+                },
+                {
+                    "score": "8",
+                    "label": "Projects & Assignments"
+                }
+            ]
+        }
+    },
+    "career_opportunities": {
+        "description": "Upon completion of this course, students will be well-equipped to pursue various career paths and entrepreneurial ventures in the rapidly growing field of generative AI.",
+        "opportunities": [
+            {
+                "title": "AI Product Development",
+                "description": "Build foundation for jobs in AI, R&D, computer vision, NLP, and autonomous systems as a Deep Learning Engineer or Specialist."
+            },
+            {
+                "title": "Freelancing in Deep Learning",
+                "description": "Offer services in training deep learning models, building APIs, or optimizing existing AI systems."
+            },
+            {
+                "title": "Startup Potential",
+                "description": "Create foundation for startups focused on AI-driven tools for healthcare, edtech, media creation, or cybersecurity."
+            },
+            {
+                "title": "AI Consulting & training",
+                "description": "Provide training, workshops, or consultancy for organizations adopting Deep Learning."
+            }
+        ]
+    },
+    "students_gain": {
+        "gains": [
+            {
+                "icon": "🧠",
+                "title": "Technical Expertise",
+                "description": "Deep Learning is the backbone of most modern Generative AI systems, essential for data-driven decision-making."
+            },
+            {
+                "icon": "⚡",
+                "title": "Practical Skills",
+                "description": "Hands-on experience with industry-standard tools and platforms for AI development, deployment, and optimization in real-world scenarios."
+            },
+            {
+                "icon": "💼",
+                "title": "Professional Portfolio",
+                "description": "Complete multiple industry-relevant projects demonstrating your capabilities in data preprocessing, feature engineering, model evaluation, and optimization"
+            },
+            {
+                "icon": "🚀",
+                "title": "Industry Readiness",
+                "description": "6-month structured internship program providing real-world experience, mentorship, and valuable industry connections for career advancement."
+            },
+            {
+                "icon": "🧱",
+                "title": "Foundation for Advanced AI",
+                "description": "Serves as a prerequisite for deeper AI learning, including deep learning, reinforcement learning, and generative AI."
+            },
+            {
+                "icon": "🎓",
+                "title": "University Certification",
+                "description": "Official certification from Punyashlok Ahilyadevi Holkar Solapur University with 12 academic credits and industry recognition."
+            }
+        ]
+    },
+    "cta_section": {
+        "title": "Ready to Shape the Future with AI?",
+        "description": "Join our comprehensive program and become a certified professional in Deep Learning. Limited seats available.",
+        "course_fee": {
+            "amount": "₹18,000",
+            "description": "Complete Course Fee (6 Months + Internship)"
+        }
+    }
+}

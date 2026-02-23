@@ -1,0 +1,25 @@
+.submitted-project-wrapper {
+  padding: 25px 50px 40px 50px;
+}
+
+.submitted-project-sub-container {
+  margin-top: 20px;
+}
+
+.submitted-project-uploaded-files-container {
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #eaeaea;
+}
+
+.submitted-project-wrapper-results-status {
+  display: block;
+  color: #7ed321;
+}
+
+.submitted-project-header-wrapper-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}

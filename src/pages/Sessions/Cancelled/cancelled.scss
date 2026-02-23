@@ -1,0 +1,27 @@
+.cancelled-interview-container {
+  display: flex;
+  gap: 20px;
+}
+
+.cancelled-interview-upper-container {
+  width: 80%;
+}
+
+.rightpast-navcard {
+  width: 100%;
+}
+
+@media screen and (max-width: 1200px) {
+  .cancelled-interview-container {
+    flex-wrap: wrap;
+  }
+  .cancelled-interview-upper-container {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .rightpast-navcard {
+    width: 330px;
+  }
+}

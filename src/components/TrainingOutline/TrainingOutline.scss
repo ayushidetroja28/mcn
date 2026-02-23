@@ -1,0 +1,30 @@
+.training-outline-container {
+  padding: 30px 50px;
+}
+
+.training-outline-item:not(:last-child) {
+  margin-bottom: 40px;
+}
+
+
+.training-outline-container {
+  .accordion-header {
+    padding-right: 10px !important;
+
+    button {
+      padding: 10px !important;
+
+      p {
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+  }
+
+  .accordion-body {
+    padding: 10px !important;
+  }
+}

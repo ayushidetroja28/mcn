@@ -1,0 +1,20 @@
+.cep-card-item-wrapper {
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.cep-card-item-mentored-text {
+  margin: 0;
+}
+
+.cep-card-item-button-container {
+  display: flex;
+  align-items: flex-end;
+}
+
+.cep-card-item-inner-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}

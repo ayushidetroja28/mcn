@@ -1,0 +1,16 @@
+.survey-grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2em;
+}
+
+.survey-container-item{
+    flex: 1;
+}
+
+.survey-grid-container-no-surveys{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}

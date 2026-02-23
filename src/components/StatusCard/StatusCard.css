@@ -1,0 +1,148 @@
+.status-card-div {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+  /* align-items: center; */
+  justify-content: space-between;
+  background: #fff;
+  border: 0px !important;
+  box-shadow: 0 0px 7px rgb(0 0 0 /25%);
+  padding: 20px 15px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+.sub-title {
+  margin-left: 90px;
+  margin-top: -32px;
+  margin-bottom: 10px;
+  color: lightgray;
+}
+.status-card-div h2 {
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.status-card-div .subtext {
+  font-size: 15px;
+  color: #a1a1a1;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.status-card-div .rating {
+  border: 2px solid #1f6bd9;
+  padding: 2px 12px;
+  border-radius: 5px;
+  color: #1f6bd9;
+  font-weight: 700;
+  background-color: #e6e6ff;
+  margin-top: 10px;
+  display: inline-block;
+  height: 33px;
+}
+/* .status-card-div p {
+  font-size: 15px;
+  color: #a1a1a1;
+}
+.status-card-div span {
+  border: 2px solid #1f6bd9;
+  padding: 2px 12px;
+  border-radius: 5px;
+  color: #1f6bd9;
+  font-weight: 700;
+  background-color: #e6e6ff;
+} */
+.status-card-div svg {
+  color: #f4c92d;
+  font-size: 20px;
+  position: relative;
+  top: -1px;
+  margin-right: 3px;
+}
+.status-card-status {
+  padding: 5px 15px;
+  font-weight: 600;
+  background-color: #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-bottom: 60px;
+  height: 34px;
+}
+.status-card-status.pending {
+  background-color: #ffcccc;
+  color: #e55756;
+}
+.status-card-status.completed {
+  background-color: #ccffcc;
+  color: #44cc00;
+}
+.connections {
+  margin-top: 10px;
+}
+
+.connections img {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+/* .view-btn{
+  margin-top: 75px;
+  border: 1px solid blue;
+  color: blue;
+  width: 65px;
+  height: 30px;
+  background-color:white;
+  text-align: center;
+  line-height: 29px;
+  border-radius: 6px;
+} */
+.upi-btn {
+  /* display: flex;
+
+  margin-right: -8px;
+  margin-top: 78px; */
+}
+.Rectangle-btn1 {
+  width: 118px;
+  height: 32px;
+  margin: 74px 21px -32px -147px;
+  padding: 4px 16px;
+  border-radius: 4px;
+  border: solid 1px blue;
+}
+.res-btn1 {
+  width: 86px;
+  height: 24px;
+  font-family: Montserrat;
+  font-size: 12px;
+  font-weight: 500;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 2;
+  letter-spacing: normal;
+  color: blue;
+}
+.Rectangle-btn2 {
+  width: 157px;
+  height: 32px;
+  margin: 1px 0 2px 16px;
+  padding: 4px 16px;
+  border-radius: 4px;
+  border: solid 1px blue;
+}
+
+.res-btn2 {
+  width: 125px;
+  height: 24px;
+  font-family: Montserrat;
+  font-size: 12px;
+  font-weight: 500;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 2;
+  letter-spacing: normal;
+  color: blue;
+}

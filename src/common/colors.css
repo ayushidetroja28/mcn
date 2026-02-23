@@ -1,0 +1,162 @@
+.blue-blue {
+  background-color: #1f6bd9;
+  color: #fff;
+}
+.blue-blue.outlined {
+  border: solid 1px #1f6bd9;
+  color: #1f6bd9;
+  background-color: #fff;
+}
+.black {
+  background-color: #212121;
+  color: #fff;
+}
+.black.outlined {
+  border: solid 1px #212121;
+  color: #212121;
+  background-color: #fff;
+}
+.brownish-grey {
+  background-color: #666;
+  color: #fff;
+}
+.brownish-grey.outlined {
+  border: solid 1px #666;
+  color: #666;
+  background-color: #fff;
+}
+.brown-grey {
+  background-color: #9e9e9e;
+  color: #fff;
+}
+.brown-grey.outlined {
+  border: solid 1px #9e9e9e;
+  color: #9e9e9e;
+  background-color: #fff;
+}
+.colors-background-white {
+  background-color: #ebebeb;
+  color: #fff;
+}
+.colors-background-white.outlined {
+  border: solid 1px #ebebeb;
+  color: #ebebeb;
+  background-color: #fff;
+}
+.very-light-pink {
+  background-color: #ededed;
+  color: #fff;
+}
+.very-light-pink.outlined {
+  border: solid 1px #ededed;
+  color: #ededed;
+  background-color: #fff;
+}
+.white {
+  background-color: #fafafa;
+  color: #fff;
+}
+.white.outlined {
+  border: solid 1px #fafafa;
+  color: #fafafa;
+  background-color: #fff;
+}
+.white-two {
+  background-color: #fff;
+  color: #fff;
+}
+.white-two.outlined {
+  border: solid 1px #fff;
+  color: #fff;
+  background-color: #fff;
+}
+.very-light-pink-two {
+  background-color: #ccc;
+  color: #fff;
+}
+.very-light-pink-two.outlined {
+  border: solid 1px #ccc;
+  color: #ccc;
+  background-color: #fff;
+}
+.apple-green {
+  background-color: #7ed321;
+  color: #fff;
+}
+.apple-green.outlined {
+  border: solid 1px #7ed321;
+  color: #7ed321;
+  background-color: #fff;
+}
+.macaroni-and-cheese {
+  background-color: #f4c92e;
+  color: #fff;
+}
+.macaroni-and-cheese.outlined {
+  border: solid 1px #f4c92e;
+  color: #f4c92e;
+  background-color: #fff;
+}
+.pastel-blue {
+  background-color: #a5c4f0;
+  color: #fff;
+}
+.pastel-blue.outlined {
+  border: solid 1px #a5c4f0;
+  color: #a5c4f0;
+  background-color: #fff;
+}
+.wheat {
+  background-color: #ffe482;
+  color: #fff;
+}
+.wheat.outlined {
+  border: solid 1px #ffe482;
+  color: #ffe482;
+  background-color: #fff;
+}
+.tomato {
+  background-color: #e23531;
+  color: #fff;
+}
+.tomato.outlined {
+  border: solid 1px #e23531;
+  color: #e23531;
+  background-color: #fff;
+}
+.colors-secondary {
+  background-color: rgba(78, 78, 78, 0.8);
+  color: #fff;
+}
+.colors-secondary.outlined {
+  border: solid 1px rgba(78, 78, 78, 0.8);
+  color: rgba(78, 78, 78, 0.8);
+  background-color: #fff;
+}
+.white {
+  background-color: #f6f2ee;
+  color: #fff;
+}
+.white.outlined {
+  border: solid 1px #f6f2ee;
+  color: #f6f2ee;
+  background-color: #fff;
+}
+.orange {
+  background-color: #fa9c00;
+  color: #fff;
+}
+.orange.outlined {
+  border: solid 1px #fa9c00;
+  color: #fa9c00;
+  background-color: #fff;
+}
+.colors-background-white {
+  background-color: #efefef;
+  color: #fff;
+}
+.colors-background-white.outlined {
+  border: solid 1px #efefef;
+  color: #efefef;
+  background-color: #fff;
+}

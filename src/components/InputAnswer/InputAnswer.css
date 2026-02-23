@@ -1,0 +1,28 @@
+.input-answer-textfield {
+  border: solid 1px #f4c92e;
+  border-radius: 4px;
+  background-color: #fafafa;
+  padding: 10px;
+}
+
+.input-answer-textfield.disabled {
+  pointer-events: none;
+}
+
+.input-answer-textfield.response {
+  background-color: rgba(244, 201, 46, 0.05);
+}
+
+.input-answer-textfield:focus {
+  outline: none;
+}
+
+.input-answer-label.response {
+  visibility: hidden;
+}
+
+@media screen and (max-width: 790px) {
+  .input-answer-textfield {
+    width: 100%;
+  }
+}

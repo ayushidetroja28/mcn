@@ -1,0 +1,5 @@
+@media screen and (max-width: 550px){
+    .bubble-chart-main-container{
+        width: 400px;
+    }
+}

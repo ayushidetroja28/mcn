@@ -1,0 +1,231 @@
+@font-face {
+  font-family: mont-bold;
+  src: url(../../assets/fonts/Montserrat/static/Montserrat-Bold.ttf);
+}
+
+.calendar-main-container {
+  padding: 50px 40px 0 40px;
+  height: 115vh;
+  background-color: #fafafa;
+}
+
+.calendar-wrapper {
+  height: 80vh;
+  margin-top: 15px;
+  padding-bottom: 20px;
+}
+
+.calendar-arrow-image {
+  width: 20px;
+  cursor: pointer;
+}
+
+.calendar-active-date-text {
+  margin: 0 10px;
+  display: inline;
+}
+
+.calendar-active-date-container {
+  display: flex;
+  align-items: center;
+}
+
+.calendar-main-container .rbc-toolbar {
+  display: none;
+}
+
+.calendar-main-container .rbc-event-label {
+  display: none;
+}
+
+.calendar-main-container .rbc-event.calendar-assignment-activity-container {
+  height: auto !important;
+}
+
+.calendar-main-container .rbc-calendar {
+  border-radius: 4px;
+  box-shadow: 0px 2px 10px #00000014;
+  flex: 5;
+}
+
+.calendar-main-container .rbc-header {
+  border-bottom: 1px solid #efefef;
+  padding: 2%;
+}
+
+.calendar-main-container .rbc-month-view {
+  border-bottom: 1px solid #efefef;
+}
+
+.calendar-main-container .rbc-day-bg + .rbc-day-bg {
+  border-bottom: 1px solid #efefef;
+}
+
+.calendar-main-container .rbc-header + .rbc-header {
+  border-left: none;
+}
+
+.calendar-main-container .rbc-header span {
+  margin: 2% 0;
+  color: #9e9e9e;
+  font-family: mont-bold;
+  font-size: 12px;
+}
+
+.calendar-main-container .rbc-date-cell button {
+  color: #9e9e9e;
+  font-family: mont-bold;
+  font-size: 14px;
+}
+
+.calendar-main-container .rbc-day-bg.rbc-today {
+  background-color: #fff;
+}
+
+.calendar-main-container .rbc-date-cell {
+  padding: 5px;
+}
+
+.calendar-main-container .rbc-day-bg.rbc-off-range-bg {
+  background-color: #efefef;
+}
+
+.calendar-main-container .rbc-date-cell.rbc-now.rbc-current button {
+  background-color: #7ed321;
+  padding: 2px;
+  height: 25px;
+  width: 25px;
+  border-radius: 50% !important;
+  color: #fff;
+}
+
+.calendar-header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #efefef;
+}
+
+.calendar-header-title {
+  margin: 0;
+  padding: 15px 0;
+}
+
+.calendar-wrapper {
+  display: flex;
+  gap: 2em;
+}
+
+.calendar-main-container .rbc-button-link {
+  pointer-events: none;
+}
+
+.calendar-main-container .rbc-button-link.rbc-show-more {
+  pointer-events: auto;
+}
+
+.calendar-sub-wrapper {
+  flex: 4.5;
+}
+
+.calendar-view-selector-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.calendar-view-selector-container .home-drop-down-options {
+  z-index: 99;
+}
+
+.calendar-test-activity-container {
+  background-color: #d6f3e8;
+  color: #000;
+  border-left: 4px solid #47d59f;
+  border-radius: 0px;
+}
+.calendar-test-activity-container.rbc-event.rbc-selected,
+.rbc-day-slot .rbc-selected.rbc-background-event {
+  background-color: #d6f3e8;
+  color: #000;
+  border-left: 4px solid #47d59f;
+  border-radius: 0px;
+}
+.calendar-training-activity-container {
+  background-color: #eaf5f7;
+  color: #000;
+  border-left: 4px solid #75cddb;
+  border-radius: 0px;
+}
+.calendar-training-activity-container.rbc-event.rbc-selected,
+.rbc-day-slot .rbc-selected.rbc-background-event {
+  background-color: #eaf5f7;
+  color: #000;
+  border-left: 4px solid #75cddb;
+  border-radius: 0px;
+}
+.calendar-interview-activity-container {
+  background-color: #faf2e9;
+  color: #000;
+  border-left: 4px solid #f4b36d;
+  border-radius: 0px;
+}
+.calendar-interview-activity-container.rbc-event.rbc-selected,
+.rbc-day-slot .rbc-selected.rbc-background-event {
+  background-color: #faf2e9;
+  color: #000;
+  border-left: 4px solid #f4b36d;
+  border-radius: 0px;
+}
+.calendar-coaching-activity-container {
+  background-color: #f8e6e6;
+  color: #000;
+  border-left: 4px solid #e45756;
+  border-radius: 0px;
+}
+.calendar-coaching-activity-container.rbc-event.rbc-selected,
+.rbc-day-slot .rbc-selected.rbc-background-event {
+  background-color: #f8e6e6;
+  color: #000;
+  border-left: 4px solid #e45756;
+  border-radius: 0px;
+}
+.calendar-mentoring-activity-container {
+  background-color: #fbe7f5;
+  color: #000;
+  border-left: 4px solid #ff5cc8;
+  border-radius: 0px;
+}
+.calendar-mentoring-activity-container.rbc-event.rbc-selected,
+.rbc-day-slot .rbc-selected.rbc-background-event {
+  background-color: #fbe7f5;
+  color: #000;
+  border-left: 4px solid #ff5cc8;
+  border-radius: 0px;
+}
+.calendar-project-activity-container {
+  background-color: #dfe9f7;
+  color: #000;
+  border-left: 4px solid #1f6bd9;
+  border-radius: 0px;
+}
+.calendar-project-activity-container.rbc-event.rbc-selected,
+.rbc-day-slot .rbc-selected.rbc-background-event {
+  background-color: #dfe9f7;
+  color: #000;
+  border-left: 4px solid #1f6bd9;
+  border-radius: 0px;
+}
+.calendar-assignment-activity-container {
+  background-color: #f5f5e4;
+  color: #000;
+  border-left: 4px solid #cace41;
+  border-radius: 0px;
+}
+.calendar-assignment-activity-container.rbc-event.rbc-selected,
+.rbc-day-slot .rbc-selected.rbc-background-event {
+  background-color: #f5f5e4;
+  color: #000;
+  border-left: 4px solid #cace41;
+  border-radius: 0px;
+}

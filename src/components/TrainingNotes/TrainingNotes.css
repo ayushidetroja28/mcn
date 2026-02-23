@@ -1,0 +1,51 @@
+.training-notes-input {
+  width: 100%;
+  outline: none;
+  height: 150px;
+  border: 1px solid #f4c92e;
+  border-radius: 4px;
+}
+
+.training-notes-save-button-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.training-notes-date-button-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.training-notes-button-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.training-notes-list-item {
+  border: 1px solid #f4c92e;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.training-notes-container {
+  padding: 30px;
+}
+
+.training-notes-text {
+  color: #666666;
+}
+
+.training-notes-input {
+  color: #666666;
+}
+
+.training-notes-list-item:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.training-notes-list-container{
+    margin-top: 70px;
+}

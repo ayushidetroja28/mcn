@@ -1,0 +1,50 @@
+.leader-board-item-header-text {
+  font-size: 10px;
+  margin: 0;
+}
+
+.leader-board-item-header-container {
+  display: flex;
+  background-color: #fceebd;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.leader-board-item-container .leader-board-activity-list-item-container {
+  margin: 0;
+}
+
+.leader-board-item-list-item-container {
+  /* padding: 0 20px; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #f5f6f9;
+}
+
+.leader-board-item-container .activity-list-item-image {
+  width: 35px;
+  border-radius: 50%;
+}
+
+.leader-board-item-list-item-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.leader-board-item-rank-container {
+  background-color: #daf7ec;
+  padding: 5px;
+  border-radius: 3px;
+  height: 25px;
+  width: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.leader-board-count-text {
+  font-size: 10px;
+}

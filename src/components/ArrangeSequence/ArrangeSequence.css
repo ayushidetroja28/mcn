@@ -1,0 +1,31 @@
+.arrange-sequence-list {
+  list-style: none;
+}
+
+.arrange-sequence-list-image {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.arrange-sequence-list-item-container {
+  display: flex;
+  align-items: center;
+}
+
+.arrange-sequence-text {
+  margin: 0;
+}
+
+.arrange-sequence-list-item {
+  display: flex;
+  align-items: center;
+  border: solid 2px #f4c92e;
+  border-radius: 4px;
+  padding: 10px;
+  min-width: 297px;
+}
+
+.arrange-sequence-list-item-container:not(:last-child) {
+  margin-bottom: 25px;
+}

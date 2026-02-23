@@ -1,0 +1,24 @@
+.recommended-trainings-trainings-card-container {
+  display: flex;
+  gap: 1em;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  width: 67%;
+}
+
+.recommended-trainings-container {
+  padding: 40px 50px;
+}
+
+.training-list-lower-container {
+  display: flex;
+  gap: 0.5em;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.training-list-lower-container .recommended-trainings-trainings-card-container {
+  width: 100%;
+}

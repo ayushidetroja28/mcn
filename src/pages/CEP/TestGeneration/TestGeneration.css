@@ -1,0 +1,28 @@
+.test-generation-container {
+  padding-right: 40px;
+}
+
+.test-generation-description {
+  color: #666666;
+}
+
+.test-generation-take-test-card {
+  padding: 30px;
+  border-radius: 6px;
+  box-shadow: 0px 2px 10px #0000001e;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.test-generation-container {
+  height: 100%;
+  position: relative;
+}
+
+.cep-test-generation-tip-container {
+  position: absolute;
+  bottom: 0;
+  right: 40px;
+}

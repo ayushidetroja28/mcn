@@ -1,0 +1,46 @@
+
+
+@import "../../styles/variables";
+
+.line-progress-div {
+  padding: 5px 20px;
+
+  .rs-progress-line {
+    padding-left: 0px;
+    align-self: baseline;
+  }
+
+  h6 {
+    font-size: 13px;
+    font-family: $font_open_sans;
+    margin-bottom: 0px;
+  }
+
+  .h6-horizontal {
+    flex-basis: 300px;
+    width: 300px;
+    align-self: center;
+  }
+
+  .h6-vertical {
+  }
+
+  span {
+    font-family: $font_montserrat;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  img {
+    height: 30px;
+    align-self: center;
+    margin-right: 10px;
+  }
+
+  .icon-vertical-div {
+    .rs-progress-line {
+      float: left;
+      width: 90%;
+    }
+  }
+}

@@ -1,0 +1,17 @@
+.activity-list-item-container {
+  padding: 0;
+}
+
+.activity-list-item-image {
+  width: 15px;
+}
+
+.activity-list-item-image-container {
+  width: 35px;
+  height: 35px;
+}
+
+.dashboard--middle-container {
+  padding: 20px;
+  padding-top: 100px;
+}

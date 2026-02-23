@@ -1,0 +1,33 @@
+.requested-survey-container {
+  padding: 40px 50px;
+}
+
+.requested-survey-filter-button-container {
+  display: flex;
+  gap: 1em;
+  margin: 28px 0;
+}
+
+.requested-survey-arrow {
+  width: 20px;
+}
+
+.requested-surveys-navigate-container {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1em;
+  align-items: center;
+  margin: 28px 0;
+}
+
+@media screen and (max-width: 570px) {
+  .requested-survey-filter-button-container {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 570px) {
+  .requested-surveys-navigate-container {
+    display: none;
+  }
+}

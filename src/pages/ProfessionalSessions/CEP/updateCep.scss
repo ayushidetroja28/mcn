@@ -1,0 +1,26 @@
+@import "../../../styles/variables";
+
+.cep {
+    // .pagination {
+    // ul {
+    //     margin-bottom: 0px !important;
+    // }
+    // }
+}
+
+.cep-activity-css {
+    border-left: 4px double rgb(177, 177, 177);
+    height: 80px;
+
+    .header {
+        font-weight: 600;
+        font-size: 14px;
+        font-family: $font_montserrat;
+    }
+
+    .sub-header {
+        font-weight: 400;
+        font-size: 12px;
+        font-family: $font_montserrat;
+    }
+}

@@ -1,0 +1,68 @@
+.cep-results-header-container {
+  border-bottom: 1px solid #eaeaea;
+  padding-bottom: 10px;
+}
+
+.cep-results-container {
+  padding-right: 50px;
+}
+
+.cep-results-percent-image-container {
+  padding: 20px;
+  background-color: #75cddb;
+  border-radius: 50%;
+}
+
+.cep-results-percent-image {
+  width: 35px;
+}
+
+.cep-results-score-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 1em;
+}
+
+.cep-results-percent-text {
+  color: #666666;
+  margin: 0;
+}
+
+.cep-results-marks-obtained-text {
+  font-size: 50px;
+  color: #1f6bd9;
+  margin: 0;
+}
+
+.cep-results-marks-obtained-text-2 {
+  color: #000;
+}
+
+.cep-results-lower-container {
+  padding-top: 20px;
+  display: flex;
+  gap: 4em;
+  align-items: flex-start;
+}
+
+.cep-results-rating-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 1em;
+}
+
+.cep-results-emoji-image {
+  width: 90px;
+}
+
+.cep-results-view-details-container {
+  margin-top: 100px;
+  display: flex;
+  gap: 2em;
+}
+
+.cep-results-percent-text-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}

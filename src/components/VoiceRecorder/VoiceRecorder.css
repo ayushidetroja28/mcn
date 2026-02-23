@@ -1,0 +1,31 @@
+.voice-recorder-text-check-image {
+  width: 16px;
+  height: 16px;
+}
+
+.voice-recorder-text {
+  color: #7ed321;
+  margin: 0;
+}
+
+.voice-recorder-text-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin: 10px 0;
+}
+
+.voice-recorder-record-again-button-container {
+  margin-top: 70px;
+}
+
+.voice-recorder-audio-player .hide-container {
+  visibility: hidden;
+}
+
+.voice-recorder-sub-wrapper {
+  display: flex;
+  gap: 2em;
+  align-items: center;
+}

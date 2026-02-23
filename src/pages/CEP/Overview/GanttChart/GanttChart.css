@@ -1,0 +1,60 @@
+.cep-gantt-chart-trainings-legend-container {
+  display: flex;
+  gap: 1em;
+}
+
+.cep-gantt-chart-trainings-color-container {
+  display: flex;
+}
+
+.cep-gantt-chart-training-legend-color-1 {
+  height: 20px;
+  width: 10px;
+  background-color: #d83ba4;
+  border-top-left-radius: 2px;
+  border-bottom-left-radius: 2px;
+}
+.cep-gantt-chart-training-legend-color-2 {
+  height: 20px;
+  width: 10px;
+  background-color: #ff5cc8;
+}
+.cep-gantt-chart-training-legend-color-3 {
+  height: 20px;
+  width: 10px;
+  background-color: #ff5cc880;
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+}
+
+.cep-gantt-chart-assignments-legend-color-1 {
+  height: 20px;
+  width: 10px;
+  background-color: #57b5c4;
+  border-top-left-radius: 2px;
+  border-bottom-left-radius: 2px;
+}
+.cep-gantt-chart-assignments-legend-color-2 {
+  height: 20px;
+  width: 10px;
+  background-color: #75cddb;
+}
+.cep-gantt-chart-assignments-legend-color-3 {
+  height: 20px;
+  width: 10px;
+  background-color: #75cddbb3;
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+}
+
+.cep-gantt-chart-text-container {
+  display: flex;
+  gap: 8px;
+  color: #666666;
+}
+
+.cep-gantt-chart-legends-container {
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+}

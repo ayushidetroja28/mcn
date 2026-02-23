@@ -1,0 +1,49 @@
+.resume-interview-option {
+    .options-container {
+        display: flex;
+        gap: 20px;
+        margin-top: 40px;
+    }
+
+    .option-card {
+        flex: 1;
+        border: 1px solid #dce4ec;
+        border-radius: 8px;
+        padding: 25px 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        transition: all 0.3s;
+        cursor: pointer;
+    }
+
+    .option-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        border-color: #3498db;
+    }
+
+    .option-icon {
+        width: 60px;
+        height: 60px;
+        background-color: #f8f9fa;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 15px;
+        font-size: 24px;
+    }
+
+    .option-title {
+        font-weight: 600;
+        margin-bottom: 8px;
+        font-size: 18px;
+    }
+
+    .option-description {
+        color: #7f8c8d;
+        font-size: 14px;
+        line-height: 1.4;
+    }
+}

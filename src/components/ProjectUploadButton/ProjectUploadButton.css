@@ -1,0 +1,25 @@
+.project-upload-image {
+  width: 24px;
+}
+
+.project-upload-button-text {
+  color: #1f6bd9;
+  width: 7em;
+  text-align: center;
+}
+
+.project-upload-button-wrapper {
+  border: 2px dashed #f4c92e;
+  width: 130px;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  cursor: pointer;
+}
+
+.project-upload-zip-icon {
+  width: 20px;
+}

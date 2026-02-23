@@ -1,0 +1,45 @@
+.header-options-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.date-button-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.survey-list-view-response-button {
+  max-width: 12em;
+  height: 40px;
+}
+
+.survey-list-item-container {
+  padding: 20px;
+  box-shadow: 0 2px 10px #00000010;
+  height: 97px;
+}
+
+.survey-list-item-container:not(:last-child) {
+  margin-bottom: 2em;
+}
+
+.survey-list-header {
+  margin: 0;
+}
+
+.survey-list-date {
+  color: #727272;
+  margin: 0;
+}
+
+.data-image-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.data-image-container-image {
+  height: 18px;
+  margin-top: 5px;
+}

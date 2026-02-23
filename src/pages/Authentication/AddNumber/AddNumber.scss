@@ -1,0 +1,29 @@
+@import "../../../styles/variables";
+
+.lets-reset {
+  font-family: $font_open_sans;
+  font-size: 12px;
+  font-weight: normal;
+  color: #666666;
+  margin-top: -10px;
+  margin-bottom: 30px;
+}
+
+.react-tel-input {
+  margin-right: 10px;
+  width: 320px !important;
+  height: 50px !important;
+
+  .form-control {
+    height: 50px !important;
+    width: 320px !important;
+    background: #FFFFFF !important;
+    border: 1px solid #f4c92f !important;
+  }
+
+  .flag-dropdown {
+    height: 50px !important;
+    background: #f4c92f2b !important;
+    border: 1px solid #f4c92f !important;
+  }
+}

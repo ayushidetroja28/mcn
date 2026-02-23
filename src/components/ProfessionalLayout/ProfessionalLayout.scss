@@ -1,0 +1,236 @@
+.profile-layout {
+  background: #fafafa;
+  font-family: "Open Sans", sans-serif;
+}
+
+.app-left {
+  padding: 90px 15px 0px 15px !important;
+}
+
+.app-right {
+  margin: 90px 0px 0px 0 !important;
+}
+
+.user-avatar img.card-img-top {
+  border-radius: 50%;
+  height: 120px;
+  margin-left: 100px;
+  border-bottom: 10px;
+  width: 112px;
+  margin: 0 -25px 16px;
+  border: solid 2px #ebebeb;
+}
+
+.graph-div img.card-img-top {
+  /* border-radius: 50%; */
+  width: 107px;
+  height: 105px;
+  padding: 0 3px 2px 2px;
+  margin: 2px 0px -5px 10px;
+  /* border-radius: 8px; */
+}
+
+.profile-user-div {
+  padding: 20px;
+  text-align: center;
+  background-color: rgba(255, 228, 130, 0.87) !important;
+}
+
+.profile-user-div .card-title.h5 {
+  margin-bottom: 5px;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.profile-user-div .card-text {
+  font-family: Montserrat;
+  font-size: 12px;
+}
+
+.profile-user-div .card-body {
+  padding: 0px;
+}
+
+.graph-div {
+  padding: 20px 5px;
+  text-align: center;
+}
+
+.graph-div.card {
+  background: url(../../assets/images/blue-bg.png) left top no-repeat;
+  background-size: 100%;
+  border-radius: 11px;
+}
+
+.graph-div .card-body {
+  padding: 10px !important;
+}
+
+.graph-text h4 {
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.graph-text p {
+  font-size: 10px;
+  color: #898989;
+}
+
+.graph-text {
+  align-items: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.apexcharts-toolbar {
+  display: none !important;
+}
+
+.chart {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: left;
+  width: 278px;
+  height: 123px;
+}
+
+.chart h6 {
+  font-family: Montserrat;
+  font-size: 10px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #212121;
+}
+
+.chart-lef-text p {
+  font-family: OpenSans;
+  font-size: 9px;
+  font-weight: 600;
+  margin-bottom: 0px;
+  color: #9e9e9e;
+}
+
+.chart-lef-text h4 {
+  font-family: Montserrat;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 0px;
+}
+
+.chart-lef-text svg {
+  color: green;
+  width: 15px;
+  height: 15px;
+  display: inline;
+  margin: -2px 0 0 -4px;
+}
+
+.graph-div .card-title.h5 {
+  font-size: 12px;
+  font-weight: bold;
+  font-family: Montserrat;
+  margin-bottom: 0px;
+}
+
+.graph-div .card-text {
+  color: #9e9e9e;
+  margin-bottom: 20px;
+  font-family: OpenSans;
+  font-size: 10px;
+}
+
+.graph-div .profile-score h4 {
+  font-family: Montserrat;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.graph-div .profile-score p {
+  font-family: Montserrat;
+  font-size: 9px;
+  font-weight: 500;
+  color: #9f9f9f;
+}
+
+.boder-divider {
+  position: relative;
+  width: 45%;
+}
+
+.boder-divider::after,
+.boder-divider::before {
+  position: absolute;
+  width: 1px;
+  height: 45px;
+  top: 0;
+  left: 15%;
+  content: "";
+  background-color: #d6d4d4;
+}
+
+.boder-divider::after {
+  top: 0;
+  right: 15%;
+  left: auto;
+}
+
+.hexagon-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.hexagon {
+  background: url(../../assets/images/numbers.png) left top no-repeat;
+  width: 37px;
+  box-sizing: border-box;
+  font-size: 20px;
+  font-weight: 600;
+  color: #484849;
+  text-align: center;
+  margin: 2px 7px 1px -5px;
+  padding: 5px;
+  background-size: cover;
+}
+
+.hexagon:last-child {
+  margin-right: 0px;
+}
+
+.hexagon.silver {
+  background-position: -44px 0px;
+}
+
+.hexagon.turquoise {
+  background-position: -88px 0px;
+}
+
+.hexagon.red {
+  background-position: -132px 0px;
+}
+
+.hexagon.malachite {
+  background-position: -176px 0px;
+}
+
+.hexagon.blue {
+  background-position: -220px 0px;
+}
+
+.hexagon.yellow {
+  background-position: -264px 0px;
+}
+
+@media (max-width: 992px) {
+  .app-left {
+    padding: 90px 15px 0px 15px !important;
+  }
+
+  .app-right {
+    margin: 30px 0 0 0 !important;
+  }
+}

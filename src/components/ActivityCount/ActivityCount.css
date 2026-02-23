@@ -1,0 +1,100 @@
+.activity-test-container {
+  background-color: rgba(71, 213, 159, 0.2);
+}
+
+.activity-count-test-image {
+  background-color: #47d59f;
+}
+
+.activity-trainings-container {
+  background-color: rgba(117, 205, 219, 0.12);
+}
+
+.activity-count-trainings-image {
+  background-color: #75cddb;
+}
+
+.activity-interview-container {
+  background-color: rgba(244, 179, 109, 0.12);
+}
+
+.activity-count-interview-image {
+  background-color: #f4b36d;
+}
+
+.activity-coaching-container {
+  background-color: rgba(228, 87, 86, 0.12);
+}
+
+.activity-count-coaching-image {
+  background-color: #e45756;
+}
+
+.activity-mentoring-container {
+  background-color: rgba(255, 92, 200, 0.12);
+}
+
+.activity-count-mentoring-image {
+  background-color: #ff5cc8;
+}
+
+.activity-projects-container {
+  background-color: rgba(31, 107, 217, 0.12);
+}
+
+.activity-count-projects-image {
+  background-color: #1f6bd9;
+}
+
+.activity-assignment-container {
+  background-color: rgba(202, 206, 65, 0.12);
+}
+
+.activity-count-assignment-image {
+  background-color: #cace41;
+}
+
+.activity-count-image {
+  width: 20px;
+}
+
+.calendar-wrapper-activity-count-container {
+  flex: 0.8;
+}
+
+.activity-count-container {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  padding: 11px;
+  border-radius: 5px;
+}
+
+.activity-count-container:not(:first-child) {
+  margin-top: 16px;
+}
+
+.activity-count-image-container {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.activity-count-text-container h1 {
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.activity-count-text-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 75%;
+}
+
+.activity-count-text {
+  color: #666666;
+}

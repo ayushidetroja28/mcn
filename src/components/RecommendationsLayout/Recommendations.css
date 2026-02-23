@@ -1,0 +1,13 @@
+y.rec-layout {
+    background: #fafafa;
+  }
+  
+  .app-main-rec {
+    /* overflow-y : scroll; */
+    margin-left: 260px;
+    min-height: 700px;
+    padding: 50px 0px 0px 0px !important;
+    position: relative;
+  }
+
+  

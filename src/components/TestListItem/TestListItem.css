@@ -1,0 +1,22 @@
+.question-list-item-question-type-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.question-list-item-question-type{
+    color: #717171;
+    width: 80%;
+}
+
+.question-list-item-button-container {
+  display: flex;
+  gap: 1em;
+}
+
+.question-list-item-container {
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin: 15px;
+}

@@ -1,0 +1,16 @@
+.breadcrumbs-item {
+  text-decoration: none;
+  color: #6b6b6b;
+}
+
+.breadcrumbs-item small {
+  color: #6b6b6b;
+}
+
+.breadcrumbs-item.active {
+  color: #196ed9;
+}
+
+.breadcrumbs-item:last-child{
+  color: #1f6bd9;
+}

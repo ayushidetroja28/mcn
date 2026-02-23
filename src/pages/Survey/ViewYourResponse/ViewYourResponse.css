@@ -1,0 +1,9 @@
+.survey-response-container{
+    padding: 40px 50px;
+}
+
+.survey-response-header{
+    height: 1px;
+    background-color: #ebebeb;
+    margin: 24px 0 38px 0;
+}

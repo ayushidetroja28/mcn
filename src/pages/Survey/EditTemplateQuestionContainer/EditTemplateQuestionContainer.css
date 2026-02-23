@@ -1,0 +1,23 @@
+.edit-question-container-main {
+  padding: 40px 40px 0 40px;
+  justify-content: space-between;
+  display: flex;
+  gap: 2em;
+}
+
+.edit-question-container-footer {
+  padding: 15px 40px 0 40px;
+}
+
+@media screen and (max-width: 990px) {
+  .edit-question-list-container {
+    display: none;
+  }
+  .edit-question-list-container.edit-question-list-modal-container {
+    display: block;
+  }
+  .edit-question-list-container.edit-question-list-modal-container
+    .question-list-wrapper {
+    width: 100%;
+  }
+}

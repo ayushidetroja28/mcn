@@ -1,0 +1,109 @@
+.match-making-container {
+  display: flex;
+  gap: 5em;
+}
+
+.match-making-item {
+  border: 1px solid #f4c92e;
+  color: #666666;
+  padding: 10px 15px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  cursor: pointer;
+  min-width: 150px;
+}
+
+.match-making-item.match-making-right-item {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.match-making-item:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.match-container-0 {
+  border-color: red;
+  background-color: rgba(255, 0, 0, 0.15);
+}
+.match-container-1 {
+  border-color: green;
+  background-color: rgba(0, 128, 0, 0.15);
+}
+.match-container-2 {
+  border-color: blue;
+  background-color: rgba(0, 0, 255, 0.15);
+}
+.match-container-3 {
+  border-color: black;
+  background-color: rgba(0, 0, 0, 0.15);
+}
+.match-container-4 {
+  border-color: yellow;
+  background-color: rgba(255, 228, 0, 0.15);
+}
+.match-container-5 {
+  border-color: brown;
+  background-color: rgba(148, 45, 45, 0.15);
+}
+.match-container-6 {
+  border-color: cyan;
+  background-color: rgba(0, 255, 255, 0.15);
+}
+.match-container-7 {
+  border-color: violet;
+  background-color: rgba(226 ,136, 238 , 0.15);
+}
+.match-container-8 {
+  border-color: gold;
+  background-color: rgba(255, 200, 0, 0.15);
+}
+.match-container-9 {
+  border-color: greenyellow;
+  background-color: rgba(215, 251, 59 , 0.15);
+}
+.match-container-10 {
+  border-color: tan;
+  background-color: rgba(204, 159, 92, 0.15);
+}
+.match-container-11 {
+  border-color: azure;
+  background-color: rgba(192, 245, 244, 0.15);
+}
+.match-container-12 {
+  border-color: cadetblue;
+  background-color: rgba(88, 139, 137, 0.15);
+}
+.match-container-13 {
+  border-color: bisque;
+  background-color: rgba(241, 205, 170, 0.15);
+}
+.match-container-14 {
+  border-color: darkmagenta;
+  background-color: rgba(147, 2, 148 , 0.15);
+}
+.match-container-15 {
+  border-color: darkorange;
+  background-color: rgba(148, 84, 2 , 0.15);
+}
+
+
+@keyframes example {
+  0% {
+    -webkit-transform: scale(0.9);
+    -ms-transform: scale(0.9);
+    transform: scale(0.9);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+.match-making-item-selected {
+  animation: 1s linear infinite alternate example;
+}

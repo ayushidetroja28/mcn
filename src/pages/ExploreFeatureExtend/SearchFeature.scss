@@ -1,0 +1,671 @@
+@import "../../styles/variables";
+
+// .row {
+//     margin-left: 0px !important;
+//     margin-right: 0px !important;
+// }
+
+.padding-top-responsive-pahsus {
+  margin-top: 110px;
+}
+
+@media (max-width: 1200px) {
+  .padding-top-responsive-pahsus {
+    margin-top: 194px;
+  }
+}
+
+.padding-top-responsive {
+  margin-top: 90px;
+}
+
+@media (max-width: 1200px) {
+  .padding-top-responsive {
+    margin-top: 194px;
+  }
+}
+
+.match-height {
+  >[class*="col"] {
+    display: flex;
+    flex-flow: column;
+
+    >.card {
+      flex: 1 1 auto;
+    }
+  }
+}
+
+.card {
+  border: none;
+}
+
+.low-hr {
+  background-color: #1f6bd9;
+  height: 2px;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.feedback-nav {
+  font-family: $font_montserrat !important;
+  font-weight: 600;
+  font-size: 16px;
+
+  .fs-12 {
+    font-size: 12px;
+  }
+}
+
+.feedback-nav-active {
+  font-family: $font_montserrat !important;
+  font-weight: bold;
+  font-size: 16px;
+
+  .fs-12 {
+    font-size: 12px;
+  }
+}
+
+.ask-feedback {
+  font-family: $font_montserrat !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  color: white !important;
+}
+
+.no-feedback-text {
+  font-family: $font_montserrat !important;
+  font-size: 20px;
+  font-weight: bold;
+  color: #212121 !important;
+}
+
+.feedback-bottom {
+  .fixed-bottom {
+    font-size: 14px;
+    font-family: $font_open_sans !important;
+    font-weight: normal;
+    color: #666666;
+
+    .feedback-count {
+      font-family: $font_open_sans !important;
+      font-weight: bold;
+    }
+
+    .coin-count {
+      font-family: $font_montserrat !important;
+      font-weight: bold;
+      color: #1f6bd9;
+    }
+  }
+}
+
+.feedback {
+
+  .fs-14,
+  .fs-12,
+  .fs-20 {
+    font-family: $font_montserrat;
+    font-weight: bold;
+    color: black;
+  }
+
+  .feedback-name-bg {
+    --bs-bg-opacity: 0.15;
+  }
+
+  .email {
+    font-family: $font_montserrat;
+    font-weight: 700;
+  }
+
+  .email-display {
+    font-family: $font_montserrat;
+    font-weight: 500;
+    font-size: 10px;
+  }
+
+  .profile-score {
+    font-family: $font_montserrat;
+    font-weight: 500;
+    font-size: 12px;
+  }
+
+  .designation {
+    font-size: 10px;
+    color: #9e9e9e;
+    font-family: $font_open_sans;
+    font-weight: normal;
+    height: 30px;
+  }
+
+  .feedback-request-date {
+    font-size: 10px;
+    color: #717171;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+
+  .cancel-request {
+    font-family: $font_montserrat;
+    font-weight: 500;
+    font-size: 12px;
+    color: white;
+  }
+
+  .Rectangle-Copy {
+    width: 22px;
+    height: 12px;
+    margin-top: 4px;
+    padding: 4px 3px 3px 4px;
+    border-radius: 2px;
+    background-color: #f4c92e;
+
+    .text {
+      margin-left: 3px;
+      margin-top: -3px;
+      font-family: $font_montserrat;
+      font-weight: 600;
+      font-size: 8px;
+      color: white;
+    }
+  }
+
+  .rating-text {
+    font-size: 10px;
+    color: #9e9e9e;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+
+  .rating {
+    font-size: 24px;
+    color: black;
+    font-family: $font_montserrat;
+    font-weight: bold;
+  }
+
+  .total-rate {
+    top: 28%;
+    margin-left: 36px;
+  }
+
+  .rating-head {
+    font-family: $font_open_sans;
+    font-weight: 600;
+    font-size: 12px;
+    color: #666666;
+  }
+
+  .progress-bar {
+    background-color: #f4c92e;
+  }
+
+  .connection-name {
+    font-family: $font_open_sans;
+    font-weight: 600;
+    font-size: 10px;
+    color: #717171;
+
+    .sub-text {
+      color: #9e9e9e;
+    }
+  }
+}
+
+.feedback-info-only {
+  max-width: 240px;
+
+  .fs-14,
+  .fs-12,
+  .fs-20 {
+    font-family: $font_montserrat;
+    font-weight: bold;
+    color: black;
+  }
+
+  .feedback-name-bg {
+    --bs-bg-opacity: 0.15;
+  }
+
+  .designation {
+    font-size: 10px;
+    color: #666666;
+    font-family: $font_open_sans;
+    font-weight: normal;
+  }
+
+  .feedback-request-date {
+    font-size: 10px;
+    color: #9e9e9e;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+
+  .view-feedback {
+    font-family: $font_montserrat;
+    font-weight: 500;
+    font-size: 12px;
+    color: white;
+  }
+
+  .Rectangle-Copy {
+    width: 22px;
+    height: 12px;
+    margin-top: 4px;
+    padding: 4px 3px 3px 4px;
+    border-radius: 2px;
+    background-color: #f4c92e;
+
+    .text {
+      margin-left: 3px;
+      margin-top: -3px;
+      font-family: $font_montserrat;
+      font-weight: 600;
+      font-size: 8px;
+      color: white;
+    }
+  }
+
+  .rating-text {
+    font-size: 10px;
+    color: #9e9e9e;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+
+  .rating {
+    font-size: 24px;
+    color: black;
+    font-family: $font_montserrat;
+    font-weight: bold;
+  }
+}
+
+.feedback-info-modal {
+  --bs-modal-width: 550px;
+
+  .modal-name {
+    font-size: 18px;
+    font-family: $font_montserrat;
+    font-weight: bold;
+  }
+
+  .fs-14,
+  .fs-12,
+  .fs-20 {
+    font-family: $font_montserrat;
+    font-weight: bold;
+    color: black;
+  }
+
+  .designation {
+    max-width: 151px;
+    font-size: 10px;
+    color: #666666;
+    font-family: $font_open_sans;
+    font-weight: normal;
+  }
+
+  .feedback-to {
+    font-family: $font_open_sans;
+    font-weight: 600;
+    font-size: 14px;
+    color: #212121;
+  }
+
+  .feedback-request-date {
+    font-size: 10px;
+    color: #717171;
+    font-family: $font_montserrat;
+    font-weight: 500;
+  }
+
+  .feedback-date {
+    font-size: 12px;
+    color: #666666;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+
+  .feedback-worked {
+    padding: 5px 10px;
+    border-radius: 21px;
+    border: solid 0.5px #7ed321;
+    color: #7ed321;
+    font-size: 10px;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+
+  .Rectangle-Copy {
+    width: 22px;
+    height: 12px;
+    margin-top: 4px;
+    padding: 4px 3px 3px 4px;
+    border-radius: 2px;
+    background-color: #f4c92e;
+
+    .text {
+      margin-left: 3px;
+      margin-top: -3px;
+      font-family: $font_montserrat;
+      font-weight: 600;
+      font-size: 8px;
+      color: white;
+    }
+  }
+}
+
+.feedback-congo-modal {
+  .congo-text {
+    font-size: 20px;
+    font-family: $font_montserrat;
+    font-weight: bold;
+    color: #7ed321;
+  }
+
+  .congo-description {
+    max-width: 200px;
+    font-family: $font_open_sans;
+    font-weight: normal;
+    font-size: 14px;
+    color: #666666;
+
+    .coin-count {
+      font-family: $font_montserrat;
+      font-weight: bold;
+      font-size: 14px;
+      color: #1f6bd9;
+    }
+  }
+
+  .button-hurray {
+    font-size: 16px;
+    color: white;
+    font-family: $font_montserrat;
+    font-weight: 500;
+  }
+
+  .emogi-m {
+    margin-top: -58px;
+  }
+}
+
+.give-feedback {
+
+  .fs-14,
+  .fs-12,
+  .fs-20 {
+    font-family: $font_montserrat;
+    font-weight: bold;
+    color: black;
+  }
+
+  .email {
+    font-family: $font_montserrat;
+    font-weight: 700;
+  }
+
+  .profile-score {
+    font-family: $font_montserrat;
+    font-weight: 500;
+    font-size: 12px;
+  }
+
+  .designation {
+    // width: 149px;
+    font-size: 12px;
+    color: #9e9e9e;
+    font-family: $font_open_sans;
+    font-weight: normal;
+  }
+
+  .feedback-request-date {
+    font-size: 10px;
+    color: #717171;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+
+  .give-feedback-btn {
+    font-family: $font_montserrat;
+    font-weight: 500;
+    font-size: 12px;
+    color: white;
+  }
+
+  .feedback-message {
+    font-size: 14px;
+    color: #666666;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+
+  .ignore-btn {
+    font-family: $font_montserrat;
+    font-weight: 500;
+    font-size: 12px;
+    // color: #1f6bd9;
+    // border-radius: 4px;
+    // border: solid 1px #1f6bd9;
+    // background-color: white !important;
+  }
+
+  // .btn:hover {
+  //     border: solid 1px #1f6bd9;
+  //     color: #1f6bd9;
+  // }
+
+  .bottom-button {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .Rectangle-Copy {
+    width: 22px;
+    height: 12px;
+    margin-top: 4px;
+    padding: 4px 3px 3px 4px;
+    border-radius: 2px;
+    background-color: #f4c92e;
+
+    .text {
+      margin-left: 3px;
+      margin-top: -3px;
+      font-family: $font_montserrat;
+      font-weight: 600;
+      font-size: 8px;
+      color: white;
+    }
+  }
+}
+
+.feedback-slide {
+  margin-bottom: 11rem;
+}
+
+.feedback-on-bottom {
+  .fixed-bottom {
+    margin-left: 500px;
+    font-size: 12px;
+    font-family: $font_open_sans !important;
+    font-weight: normal;
+    color: #666666;
+
+    .pop-up {
+      max-width: 203px;
+      top: -50px;
+      right: 53px;
+    }
+  }
+}
+
+.over-view {
+  .box-points {
+    font-family: $font_montserrat;
+    font-size: 24px;
+    font-weight: bold;
+    color: #212121;
+  }
+
+  .box-name {
+    font-family: $font_open_sans;
+    font-size: 12px;
+    font-weight: 600;
+    color: #666666;
+  }
+
+  .received {
+    min-width: 220px;
+    border-radius: 5px;
+    background-color: rgba(71, 213, 159, 0.2);
+
+    .icon {
+      width: 40px;
+      height: 40px;
+      padding: 8px;
+      background-color: #47d59f;
+      border-radius: 50%;
+    }
+  }
+
+  .given {
+    min-width: 220px;
+    border-radius: 5px;
+    background-color: rgba(244, 179, 109, 0.2);
+
+    .icon {
+      width: 40px;
+      height: 40px;
+      padding: 8px;
+      background-color: #f4b36d;
+      border-radius: 50%;
+    }
+  }
+
+  .avg-feedback {
+    min-width: 220px;
+    border-radius: 5px;
+    background-color: rgba(222, 225, 115, 0.35);
+
+    .icon {
+      width: 40px;
+      height: 40px;
+      padding: 8px;
+      background-color: #cace41;
+      border-radius: 50%;
+    }
+  }
+
+  .avg-rating {
+    min-width: 220px;
+    border-radius: 5px;
+    background-color: rgba(255, 92, 200, 0.12);
+
+    .icon {
+      width: 40px;
+      height: 40px;
+      padding: 8px;
+      background-color: #ff5cc8;
+      border-radius: 50%;
+    }
+  }
+
+  .earn-box {
+    border-radius: 5px;
+    min-width: 230px;
+    // margin-top: -50px;
+
+    .text {
+      width: 126px;
+      font-family: $font_open_sans;
+      font-size: 14px;
+      font-weight: normal;
+      color: #666666;
+    }
+
+    .coin-count {
+      font-family: $font_montserrat;
+      font-size: 14px;
+      font-weight: bold;
+      color: #1f6bd9;
+    }
+  }
+}
+
+.chart-bg {
+  border-radius: 5px;
+  box-shadow: 0 0 26px -10px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  font-family: $font_open_sans;
+  color: #212121;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.feedback-request-message-container {
+  max-width: 75%;
+}
+
+.feedback-request-message-container-25 {
+  max-width: 25%;
+}
+
+.extend-top-margin {
+  margin-top: 100px !important;
+}
+
+.extend-left-right-margin {
+  margin-left: 150px !important;
+  margin-right: 150px !important;
+}
+
+@media screen and (max-width: 1000px) {
+  .extend-top-margin {
+    margin-top: 160px !important;
+  }
+
+  .extend-left-right-margin {
+    margin-left: 50px !important;
+    margin-right: 50px !important;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .feedback-request-message-container-25 {
+    max-width: none;
+  }
+
+  .extend-left-right-margin {
+    margin-left: 25px !important;
+    margin-right: 25px !important;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .feedback-request-rectangle-copy-container {
+    align-items: flex-start !important;
+  }
+
+  .extend-left-right-margin {
+    margin-left: 15px !important;
+    margin-right: 15px !important;
+  }
+}
+
+@media screen and (min-width: 1460px) {
+  .feedback-overview-madhuri-container {
+    margin-left: auto;
+  }
+}
+
+@media screen and (max-width: 530px) {
+  .ask-feedback-madhuri-container {
+    width: 400px;
+    margin-left: 45px;
+  }
+}

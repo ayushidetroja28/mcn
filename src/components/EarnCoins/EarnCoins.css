@@ -1,0 +1,23 @@
+@media screen and (max-width: 645px) {
+  .my-survey-madhuri-image-image {
+    width: 100px;
+  }
+}
+
+@media screen and (max-width: 610px) {
+  .my-survey-madhuri-container {
+    gap: 0;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .my-survey-madhuri-container {
+    gap: 0;
+  }
+  .my-survey-madhuri-text {
+    width: 50%;
+  }
+  .my-survey-madhuri-container{
+    width: 300px;
+  }
+}

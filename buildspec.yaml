@@ -1,0 +1,27 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 18  # Use the Node.js version you prefer
+    commands:
+      - |
+        if [ "$BUILD_ENV" = "development" ]; then
+          cp .env.dev .env
+        fi
+        if [ "$BUILD_ENV" = "production" ]; then
+          cp .env.prod .env
+        fi
+        npm install
+
+  build:
+    commands:
+      - npm run build
+
+artifacts:
+  # base-directory: build
+  files:
+  - 'build/**/*'
+  - appspec.yml
+  - 'scripts/**/*'
+  - '.env'

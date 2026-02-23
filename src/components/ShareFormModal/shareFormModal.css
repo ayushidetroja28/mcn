@@ -1,0 +1,97 @@
+.share-form-modal-container {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 99;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.share-form-modal-wrapper {
+  background-color: #fff;
+  min-height: 301px;
+  width: 523px;
+  border-radius: 8px;
+}
+
+.share-form-modal-header {
+  display: inline;
+  font-weight: bold;
+  margin: 0;
+}
+
+.share-form-modal-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 20px;
+}
+
+.share-form-modal-close-icon {
+  height: 24px;
+  cursor: pointer;
+}
+
+.share-form-divider {
+  height: 1px;
+  background-color: #ebebeb;
+}
+
+.share-form-divider-lower {
+  margin: 10px 0;
+}
+
+.share-form-input-wrapper {
+  border: solid 1px #f4c92e;
+  min-height: 50px;
+  width: 100%;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 9px 10px;
+  gap: 1px 5px;
+}
+
+.share-form-input-container {
+  padding: 20px;
+}
+
+.share-form-input {
+  border: none;
+}
+
+.share-form-input:focus {
+  outline: none;
+}
+
+.share-form-user-close-icon {
+  width: 14px;
+  cursor: pointer;
+}
+
+.share-form-user-name {
+  margin-right: 2px;
+}
+
+.share-form-user-container {
+  display: flex;
+  align-items: center;
+}
+
+.share-form-button-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 2em;
+  padding: 1em 2em;
+}
+
+.share-form-user-container {
+  background-color: rgba(244, 201, 46, 0.3);
+  padding: 7px 9px;
+  border-radius: 3px;
+}

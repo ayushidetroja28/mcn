@@ -1,0 +1,42 @@
+.join-room-form {
+    .join-room-card {
+        max-width: 500px;
+        margin: 0 auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+    }
+
+    .join-room-card .card-header {
+        padding: 1.5rem;
+        border-bottom: none;
+    }
+
+    .join-room-card .card-body {
+        padding: 2rem;
+    }
+
+    .form-group label {
+        font-size: 1rem;
+        color: #333;
+    }
+
+    .form-control {
+        border-radius: 8px;
+        padding: 0.75rem;
+    }
+
+    .btn-primary {
+        font-weight: 600;
+        text-transform: uppercase;
+        transition: background-color 0.3s ease;
+    }
+
+    .btn-primary:hover {
+        background-color: #005f99;
+    }
+
+    .d-none {
+        display: none !important;
+    }
+}

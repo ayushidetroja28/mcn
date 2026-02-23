@@ -1,0 +1,82 @@
+.cep-coins-colected-container {
+  background-color: #ffe482;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.cep-coins-collected-header-text {
+  margin: 0;
+  color: #091e42;
+}
+
+.cep-coins-collected-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+}
+
+.cep-coins-collected-coins-container {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.cep-coins-collected-image {
+  width: 20px;
+  height: 20px;
+}
+
+.cep-coins-collected-count {
+  margin: 0;
+  color: #091e42;
+}
+
+.cep-coins-collected-header-container {
+  border-bottom: 1px solid rgba(9, 30, 66, 0.097);
+}
+
+.cep-coins-collected-lower-container {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.cep-coins-text {
+  display: inline;
+  color: #091e42;
+}
+
+.cep-coins-lock-image {
+  height: 17px;
+}
+
+.cep-coins-collected-feature-extra-text-container {
+  background-color: #f4c92e;
+  padding: 5px;
+  border-radius: 2px;
+}
+
+.cep-coins-collected-feature-extra-text {
+  color: #091e42;
+  margin: 0;
+}
+
+.cep-coins-collected-feature {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.cep-coins-collected-feature-text {
+  margin: 0;
+  color: #091e42;
+}
+
+
+.cep-coins-collected-features-container{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}

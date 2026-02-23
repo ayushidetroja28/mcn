@@ -1,0 +1,217 @@
+.dummy-layout {
+    .meet-container {
+        width: 100vw;
+        height: 100vh;
+        background: #c4c8de;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow: hidden;
+    }
+
+    .video-area {
+        position: relative;
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #c4c8de;
+        transition: all 0.3s ease;
+        margin: 10px;
+
+        &.shifted {
+            margin-right: 320px;
+            width: calc(100% - 330px);
+            margin: 10px;
+        }
+    }
+
+    .video-placeholder {
+        width: 100%;
+        height: 100%;
+        background: #666;
+        border-radius: 10px;
+    }
+
+    .meeting-popup {
+        position: absolute;
+        bottom: 20px;
+        /* Position at bottom */
+        left: 20px;
+        /* Position at left */
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        text-align: center;
+        z-index: 10;
+        max-width: 300px;
+        /* Optional: constrain width */
+
+        span {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: block;
+
+            &.close-btn {
+                position: absolute;
+                top: 10px;
+                right: 10px;
+                font-size: 24px;
+                cursor: pointer;
+                color: #555;
+
+                &:hover {
+                    color: #000;
+                }
+            }
+        }
+
+        .add-others-btn {
+            background: #1a73e8;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        p {
+            font-size: 14px;
+            color: #555;
+            margin: 5px 0;
+        }
+    }
+
+    .control-bar {
+        width: 100%;
+        /* Set to full width */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #1a1a1a;
+        padding: 10px 0;
+        gap: 15px;
+        z-index: 5;
+
+        button {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: none;
+            background: #333;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            &.leave-btn {
+                background: #d93025;
+                color: white;
+                border-radius: 20px;
+                padding: 8px 16px;
+                width: auto;
+                height: auto;
+            }
+        }
+
+        .mic-btn {
+            background: #FFF url('data:image/svg+xml;utf8,<svg>...</svg>') center no-repeat;
+        }
+
+        .cam-btn {
+            background: #FFF url('data:image/svg+xml;utf8,<svg>...</svg>') center no-repeat;
+        }
+
+        .screen-share-btn {
+            background: #FFF url('data:image/svg+xml;utf8,<svg>...</svg>') center no-repeat;
+        }
+
+        .chat-btn {
+            background: #FFF url('data:image/svg+xml;utf8,<svg>...</svg>') center no-repeat;
+        }
+
+        .people-btn {
+            background: #FFF url('data:image/svg+xml;utf8,<svg>...</svg>') center no-repeat;
+        }
+
+        .more-btn {
+            background: #FFF url('data:image/svg+xml;utf8,<svg>...</svg>') center no-repeat;
+        }
+    }
+
+    .chat-window {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 300px;
+        height: calc(100% - 90px);
+        background: #fff;
+        box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2);
+        z-index: 15;
+        display: flex;
+        flex-direction: column;
+        margin: 10px;
+        border-radius: 10px;
+
+        .close-chat-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 24px;
+            cursor: pointer;
+            color: #555;
+
+            &:hover {
+                color: #000;
+            }
+        }
+
+        .chat-content {
+            flex-grow: 1;
+            position: relative;
+            height: calc(100% - 90px);
+            border-radius: 0 0 10px 10px;
+
+            .chat-message {
+                height: calc(100% - 90px);
+                padding: 20px;
+                overflow-y: auto;
+
+                .name {
+                    font-size: 12px;
+                    font-weight: 700;
+                    color: #000;
+                }
+
+                .time {
+                    font-size: 12px;
+                    font-weight: 400;
+                    color: #909090;
+                }
+
+                .msg {
+                    font-size: 13px;
+                    font-weight: 400;
+                    color: #4b4b4b;
+                }
+            }
+
+            .chat-bottom {
+                position: absolute;
+                bottom: 0px;
+                padding: 20px;
+            }
+        }
+    }
+}

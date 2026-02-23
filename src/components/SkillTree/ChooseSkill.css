@@ -1,0 +1,99 @@
+.choose-skill-temp-main {
+  padding: 40px 50px 20px 50px;
+}
+
+.choose-skill-tem-container {
+  margin-bottom: 20px;
+}
+
+.choose-skill-tem-container-text {
+  color: #9e9e9e;
+  text-transform: uppercase;
+}
+
+.choose-skill-select-time-container {
+  margin-top: 20px;
+  display: flex;
+  gap: 2em;
+  flex-direction: column;
+}
+
+.choose-skill-select-time-container .single-input-option {
+  width: auto;
+}
+
+.choose-skill .rct-text label {
+  border-radius: 4px;
+  border: solid 1px #1f6bd9;
+  background-color: rgba(31, 107, 217, 0.06);
+  margin-top: 6px;
+  padding: 8px;
+}
+
+.rct-text label {
+  border: 1px solid #1e6cd8;
+  padding: 1px 5px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.rct-node-icon {
+  display: none;
+}
+
+.rct-title {
+  padding: 0 5px;
+}
+
+.choose-skill .react-checkbox-tree {
+  font-size: 14px !important;
+}
+
+svg.rct-icon.rct-icon-expand-open,
+svg.rct-icon.rct-icon-expand-close {
+  color: #1e6cd8;
+  position: relative;
+  top: -5px;
+  width: 17px;
+}
+
+.react-checkbox-tree .rct-icon {
+  display: inline-block;
+  text-align: center;
+  text-rendering: auto;
+  font-family: "Font Awesome 5 Free", "FontAwesome", sans-serif;
+  font-weight: normal;
+  -webkit-font-feature-settings: normal;
+  font-feature-settings: normal;
+  font-variant: normal;
+  font-style: normal;
+  width: 17px;
+  height: 17px;
+}
+
+.rct-collapse.rct-collapse-btn {
+  font-size: 20px;
+}
+
+.skill-name {
+  border: 1px solid #f5cf4a;
+  padding: 2px 14px 6px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0px 10px 10px 0px;
+}
+
+.skill-name span {
+  color: #f5cf4a;
+  font-size: 18px;
+  padding-left: 4px;
+  position: relative;
+  top: -1px;
+  cursor: pointer;
+}
+
+.template-selector-options2 {
+  height: auto;
+}

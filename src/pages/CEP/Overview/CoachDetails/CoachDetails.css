@@ -1,0 +1,18 @@
+.coach-details-card-container {
+  box-shadow: 0 2px 10px #00000013;
+  padding-top: 20px;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.coach-details-card-upper-container {
+  margin-top: 0;
+}
+
+.take-survey-layout-user-additional-details-container.coach-details-layout-user-additional-details-container {
+  height: 18vh;
+}
+
+.coach-details-no-of-coaching-sessions {
+  margin-top: 10px;
+}

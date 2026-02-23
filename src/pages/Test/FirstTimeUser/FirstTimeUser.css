@@ -1,0 +1,28 @@
+.testimg-col {
+  display: flex;
+  flex-direction: row;
+}
+.img-group5 {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+}
+
+.first-time-user-container {
+  padding: 40px 50px 0 50px;
+}
+
+.first-time-user-header{
+  margin-bottom: 20px;
+}
+
+
+@media screen and (max-width: 750px){
+  .first-time-user-container{
+    padding: 40px 50px 135px 50px;
+  }
+  .first-time-user-madhuri-container{
+    width: 95%;
+    margin-left: 5%;
+  }
+}

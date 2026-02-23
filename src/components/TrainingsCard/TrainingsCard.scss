@@ -1,0 +1,97 @@
+@import "../../styles/variables";
+
+.training-card-container {
+  width: 255px;
+  /* height: 100%; */
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px #00000017;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 300px;
+}
+
+.training {
+  .myCareerNext {
+    font-size: 10px;
+    font-weight: 600;
+
+    .my-text {
+      color: $color_black;
+    }
+
+    .career-text {
+      color: $color_blue;
+    }
+  }
+
+}
+
+
+.training-card-image {
+  width: 235px;
+  height: 130px;
+}
+
+.coin-duration-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.training-card-duration-text {
+  margin: 0;
+}
+
+.coin-container {
+  width: 64px;
+  height: 29px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #1f6bd914;
+  border: solid 2px #1f6dd9;
+  border-radius: 5px;
+}
+
+.coin-image {
+  width: 15px;
+}
+
+.coin-image-text {
+  margin-bottom: 0;
+  color: #1f6dd9;
+}
+
+.duration-container {
+  margin-right: 20px;
+}
+
+.training-card-duration {
+  font-size: 8px;
+}
+
+.training-card-duration-value {
+  font-size: 12px;
+  color: #000;
+  font-weight: bold;
+}
+
+.training-card-date-text {
+  color: #717171;
+}
+
+.training-card-duration-date-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coin-duration-container-with-date {
+  display: block;
+}

@@ -1,0 +1,22 @@
+.cep-slider-label-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.cep-slider-label {
+  color: #1f6bd9;
+}
+
+.cep-slider-display {
+
+  .rc-slider-track,
+  .rc-slider-tracks {
+    background-color: #1f6bd9;
+  }
+
+  .rc-slider-handle {
+    background-color: #1f6bd9;
+    border: solid 2px #1f6bd9;
+  }
+}

@@ -1,0 +1,548 @@
+@import "../../styles/variables";
+
+.circle-progress-job-div {
+  width: 68px;
+  display: inline-block;
+  margin-right: 10px;
+  position: relative;
+
+  .rating-info {
+    text-align: center;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+    right: 0px;
+
+    .star {
+      margin-top: -30px;
+    }
+
+    h3 {
+      color: #212121;
+      font-weight: bold;
+      font-size: 16px;
+      font-family: $font_montserrat;
+      margin-bottom: 0px;
+      margin-top: -10px;
+    }
+
+    p {
+      color: $color_brown_grey;
+      margin-top: -3px;
+      font-size: 8px;
+      font-weight: 600;
+      font-family: $font_open_sans;
+    }
+
+    h4 {
+      color: #212121;
+      font-weight: bold;
+      font-size: 11px;
+      font-family: $font_montserrat;
+      margin-bottom: 0px;
+      margin-top: -10px;
+
+    }
+
+  }
+
+  .avg-text {
+    font-size: 10px;
+    margin-top: 5px;
+    color: #717171;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+}
+
+.circle-progress-job-div-relevance {
+  width: 94px;
+  display: inline-block;
+  margin-right: 10px;
+  position: relative;
+
+  .rating-info {
+    text-align: center;
+    position: absolute;
+    top: 40px;
+    left: 0px;
+    right: 0px;
+
+    .star {
+      margin-top: -30px;
+    }
+
+    h3 {
+      color: #212121;
+      font-weight: bold;
+      font-size: 20px;
+      font-family: $font_montserrat;
+      margin-bottom: 0px;
+      margin-top: -10px;
+    }
+
+    p {
+      color: $color_brown_grey;
+      margin-top: -3px;
+      font-size: 10px;
+      font-weight: 600;
+      font-family: $font_open_sans;
+    }
+
+    h4 {
+      color: #212121;
+      font-weight: bold;
+      font-size: 14px;
+      font-family: $font_montserrat;
+      margin-bottom: 0px;
+      margin-top: -10px;
+
+    }
+
+  }
+
+  .avg-text {
+    font-size: 12px;
+    margin-top: 5px;
+    color: #717171;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+}
+
+
+@media screen and (max-width: 1300px) {
+  .circle-progress-job-div {
+    width: 58px;
+    display: inline-block;
+    margin-right: 10px;
+    position: relative;
+
+    .rating-info {
+      text-align: center;
+      position: absolute;
+      top: 28px;
+      left: 0px;
+      right: 0px;
+
+      .star {
+        margin-top: -30px;
+      }
+
+      h3 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 14px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+      }
+
+      p {
+        color: $color_brown_grey;
+        margin-top: -3px;
+        font-size: 8px;
+        font-weight: 600;
+        font-family: $font_open_sans;
+      }
+
+      h4 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 12px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+
+      }
+
+    }
+
+    .avg-text {
+      font-size: 10px;
+      margin-top: 5px;
+      color: #717171;
+      font-family: $font_open_sans;
+      font-weight: 600;
+    }
+  }
+
+  .circle-progress-job-div-relevance {
+    width: 84px;
+    display: inline-block;
+    margin-right: 10px;
+    position: relative;
+
+    .rating-info {
+      text-align: center;
+      position: absolute;
+      top: 36px;
+      left: 0px;
+      right: 0px;
+
+      .star {
+        margin-top: -30px;
+      }
+
+      h3 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 18px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+      }
+
+      p {
+        color: $color_brown_grey;
+        margin-top: -3px;
+        font-size: 10px;
+        font-weight: 600;
+        font-family: $font_open_sans;
+      }
+
+      h4 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 14px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+
+      }
+
+    }
+
+    .avg-text {
+      font-size: 10px;
+      margin-top: 5px;
+      color: #717171;
+      font-family: $font_open_sans;
+      font-weight: 600;
+    }
+  }
+
+}
+
+@media screen and (max-width: 1200px) {
+  .circle-progress-job-div {
+    width: 48px;
+    display: inline-block;
+    margin-right: 10px;
+    position: relative;
+
+    .rating-info {
+      text-align: center;
+      position: absolute;
+      top: 24px;
+      left: 0px;
+      right: 0px;
+
+      .star {
+        margin-top: -30px;
+      }
+
+      h3 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 12px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+      }
+
+      p {
+        color: $color_brown_grey;
+        margin-top: -3px;
+        font-size: 7px;
+        font-weight: 600;
+        font-family: $font_open_sans;
+      }
+
+      h4 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 10px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+
+      }
+
+    }
+
+    .avg-text {
+      font-size: 9px;
+      margin-top: 5px;
+      color: #717171;
+      font-family: $font_open_sans;
+      font-weight: 600;
+    }
+  }
+
+  .circle-progress-job-div-relevance {
+    width: 74px;
+    display: inline-block;
+    margin-right: 10px;
+    position: relative;
+
+    .rating-info {
+      text-align: center;
+      position: absolute;
+      top: 32px;
+      left: 0px;
+      right: 0px;
+
+      .star {
+        margin-top: -30px;
+      }
+
+      h3 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 16px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+      }
+
+      p {
+        color: $color_brown_grey;
+        margin-top: -3px;
+        font-size: 9px;
+        font-weight: 600;
+        font-family: $font_open_sans;
+      }
+
+      h4 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 14px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+
+      }
+
+    }
+
+    .avg-text {
+      font-size: 9px;
+      margin-top: 5px;
+      color: #717171;
+      font-family: $font_open_sans;
+      font-weight: 600;
+    }
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .circle-progress-job-div {
+    width: 48px;
+    display: inline-block;
+    margin-right: 10px;
+    position: relative;
+
+    .rating-info {
+      text-align: center;
+      position: absolute;
+      top: 24px;
+      left: 0px;
+      right: 0px;
+
+      .star {
+        margin-top: -30px;
+      }
+
+      h3 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 12px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+      }
+
+      p {
+        color: $color_brown_grey;
+        margin-top: -3px;
+        font-size: 7px;
+        font-weight: 600;
+        font-family: $font_open_sans;
+      }
+
+      h4 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 12px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+
+      }
+
+    }
+
+    .avg-text {
+      font-size: 9px;
+      margin-top: 5px;
+      color: #717171;
+      font-family: $font_open_sans;
+      font-weight: 600;
+    }
+  }
+
+  .circle-progress-job-div-relevance {
+    width: 64px;
+    display: inline-block;
+    margin-right: 10px;
+    position: relative;
+
+    .rating-info {
+      text-align: center;
+      position: absolute;
+      top: 28px;
+      left: 0px;
+      right: 0px;
+
+      .star {
+        margin-top: -30px;
+      }
+
+      h3 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 14px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+      }
+
+      p {
+        color: $color_brown_grey;
+        margin-top: -3px;
+        font-size: 9px;
+        font-weight: 600;
+        font-family: $font_open_sans;
+      }
+
+      h4 {
+        color: #212121;
+        font-weight: bold;
+        font-size: 14px;
+        font-family: $font_montserrat;
+        margin-bottom: 0px;
+        margin-top: -10px;
+
+      }
+
+    }
+
+    .avg-text {
+      font-size: 9px;
+      margin-top: 5px;
+      color: #717171;
+      font-family: $font_open_sans;
+      font-weight: 600;
+    }
+  }
+}
+
+.circle-progress-div {
+
+  display: inline-block;
+  margin-right: 10px;
+  position: relative;
+  width: 94px;
+
+
+  .rating-info {
+    left: 0;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: 40px;
+
+    p {
+      color: $color_brown_grey;
+      font-size: 10px;
+      font-weight: 600;
+      margin-top: -3px;
+      font-family: $font_open_sans;
+    }
+
+    h3 {
+      font-family: $font_montserrat;
+      color: #212121;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 0;
+      margin-top: -10px;
+    }
+
+    h4 {
+      color: #212121;
+      font-weight: bold;
+      font-size: 14px;
+      font-family: $font_montserrat;
+      margin-bottom: 0px;
+      // margin-top: -10px;
+
+    }
+
+  }
+
+  .avg-text {
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 5px;
+    color: #717171;
+    font-family: $font_open_sans;
+  }
+}
+
+.circle-progress-div-profile {
+  width: 114px;
+  display: inline-block;
+  margin-right: 10px;
+  position: relative;
+
+  .rs-progress-circle .rs-progress-trail {
+    stroke-width: 8px;
+  }
+
+  .rating-info {
+    text-align: center;
+    position: absolute;
+    top: 36px;
+    left: 0px;
+    right: 0px;
+
+    p {
+      color: $color_brown_grey;
+      margin-top: -3px;
+      font-size: 10px;
+      font-weight: 600;
+      font-family: $font_open_sans;
+    }
+
+    h4 {
+      color: #1F6BD9;
+      font-weight: bold;
+      font-size: 20px;
+      font-family: $font_montserrat;
+      margin-bottom: 0px;
+      // margin-top: -10px;
+
+    }
+
+  }
+
+  .avg-text {
+    font-size: 12px;
+    margin-top: 5px;
+    color: #717171;
+    font-family: $font_open_sans;
+    font-weight: 600;
+  }
+}

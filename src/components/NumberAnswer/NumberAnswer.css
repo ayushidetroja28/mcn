@@ -1,0 +1,35 @@
+.number-rating-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 5px;
+}
+
+.number-rating-table,
+.number-rating-table-row,
+.number-rating-table-data {
+  border: 1px solid #e8c753;
+}
+
+.number-rating-table-data {
+  padding: 20px;
+  cursor: pointer;
+}
+
+.number-rating-table-data {
+  color: #666666;
+}
+
+.number-rating-table-data.selected {
+  background-color: rgba(244, 201, 46, 0.25);
+  color: #212121;
+}
+
+.number-answer-container.disabled {
+  pointer-events: none;
+}
+
+@media screen and (max-width: 640px) {
+  .number-answer-container {
+    display: none;
+  }
+}

@@ -1,0 +1,38 @@
+.cep-interviewer-detail-container {
+  padding: 40px 50px;
+}
+
+.cep-interviewer-graph-container {
+  margin-top: 20px;
+  border-bottom: 2px solid #eaeaea;
+}
+
+.cep-interviewer-graph-header {
+  margin: 0;
+}
+
+.past-submitted-project-details-upper-container.cep-interviewer-graph-wrapper {
+  margin-left: 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 60%;
+  grid-row-gap: 1em;
+}
+
+.cep-graph-sub-wrapper {
+  width: 60%;
+}
+
+.past-submitted-project-details-image-container.cep-graph-image-wrapper {
+  width: 40px;
+  height: 40px;
+}
+
+.past-submitted-project-details-image-container.cep-graph-image-wrapper img {
+  width: 18px;
+}
+
+
+.view-project-lower-container .training-feedback-container{
+    padding-left: 0;
+}

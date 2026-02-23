@@ -1,0 +1,19 @@
+.suggestion-tests-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.suggestion-tests-header-text {
+  margin: 0;
+}
+
+.suggestion-test-filter-buttons-container {
+  display: flex;
+  gap: 1em;
+  margin: 28px 0;
+}
+
+.suggestion-test-list-container {
+  margin-top: 20px;
+}

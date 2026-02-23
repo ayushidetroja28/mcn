@@ -1,0 +1,37 @@
+@import "../../styles/variables";
+
+.coins {
+  border: 1px solid #1f6bd9;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #1f6bd9;
+  background-color: #f4f4fe;
+  display: inline-block;
+  font-family: $font_montserrat;
+  font-size: 12px;
+  font-weight: bold;
+
+  svg {
+    font-size: 15px;
+    color: #f4c92d;
+  }
+}
+
+.ci-rating {
+  background-color: #7ed320;
+  width: 42px;
+  padding: 2px 8px 1px 7px;
+  border-radius: 11px;
+  color: #ffffff;
+  text-align: center;
+  font-family: $font_open_sans;
+  font-size: 10px;
+  font-weight: 600;
+
+  svg {
+    position: relative;
+    top: -1px;
+    right: -3px;
+    size: 9px;
+  }
+}

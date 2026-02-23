@@ -1,0 +1,26 @@
+import checkIcon from "../../assets/images/survey/check-copy-6@3x.png";
+import "./AnswerBlock.css";
+
+export default function AnswerBlock(props) {
+  return (
+
+    <div
+      className={`answer-block-container h-100 ${props.disabled ? "disabled" : ""} ${props.selected ? "selected" : ""
+        }`}
+      onClick={() => props.onClick(props.index)}
+    >
+      {props.selected && (
+        <img
+          id='check_ison'
+          className="answer-block-check-icon"
+          src={checkIcon}
+          alt="check icon"
+        />
+      )}
+      <div className="answer-block-header-container">
+        <h1 id='option' className="text-1 answer-block-text">{props.option}</h1>
+      </div>
+    </div>
+
+  );
+}

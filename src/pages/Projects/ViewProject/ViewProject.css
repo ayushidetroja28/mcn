@@ -1,0 +1,106 @@
+.view-project-header-container {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid #eaeaea;
+  padding: 25px 20px;
+}
+
+.view-project-attribute-container {
+  display: flex;
+  gap: 5em;
+  flex-wrap: wrap;
+}
+
+.view-project-lower-first-wrapper {
+  border-bottom: 2px solid #eaeaea;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  padding-bottom: 32px;
+}
+
+.view-project-header-text {
+  margin: 0;
+}
+
+.view-project-skills-list-wrapper {
+  display: flex;
+  gap: 2em;
+  flex-wrap: wrap;
+  row-gap: 0.5em;
+}
+
+.view-project-skill-item {
+  border: 1px solid #f4c92e;
+  padding: 7px 16px;
+  border-radius: 20px;
+}
+
+.view-project-materials-wrapper:not(:last-child) {
+  border-bottom: 2px solid #eaeaea;
+}
+
+.view-project-sub-container {
+  padding: 40px 50px;
+}
+
+.view-project-wrapper {
+  box-shadow: 0 2px 10px #0000001b;
+  border-radius: 6px;
+}
+
+.view-project-lower-container {
+  padding: 30px 20px;
+}
+
+.view-project-description-wrapper {
+  padding: 32px 0;
+  border-bottom: 2px solid #eaeaea;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.view-project-materials-list-item-text {
+  margin: 0;
+}
+
+.view-project-material-list {
+  margin: 0;
+}
+
+.view-project-materials-wrapper {
+  padding: 32px 0;
+}
+
+.view-project-getting-started-container {
+  padding: 32px 0 10px 0;
+}
+
+.view-project-getting-started-description {
+  margin-bottom: 40px;
+}
+
+.view-project-color-brown {
+  color: #666666;
+}
+
+.view-project-material-list-item:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+.view-project-header-margin {
+  margin-bottom: 15px;
+}
+
+.view-project-header-sub-container {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+}
+
+@media screen and (max-width: 720px){
+  .view-project-attribute-container{
+    gap: 2em;
+  }
+}

@@ -1,0 +1,50 @@
+.project-card-attribute-image {
+  width: 16px;
+  height: 16px;
+}
+
+.project-card-attribute {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  padding: 10px 0;
+}
+
+.project-card-sub-header-text {
+  color: #666666;
+  margin-top: 12px;
+}
+
+.project-card-header-container {
+  background-color: #1f6dd92f;
+}
+
+.project-card-header-container {
+  padding: 15px;
+}
+
+.project-card-container {
+  width: 230px;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px #00000017;
+}
+
+.project-card-atrribute-text {
+  margin: 0;
+}
+
+.project-card-coin-duration-container {
+  margin-bottom: 10px;
+}
+
+.project-card-lower-container {
+  padding: 15px;
+}
+
+.project-card-header-text {
+  text-overflow: -o-ellipsis-lastline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

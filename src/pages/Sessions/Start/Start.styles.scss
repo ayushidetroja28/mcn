@@ -1,0 +1,298 @@
+@import "../../../styles/variables";
+
+.start-interview-layout {
+  background: #fafafa;
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+
+.interview-details-div {
+  .left-side {
+    background-color: #fff;
+    box-shadow: 0 0px 7px rgb(0 0 0 / 25%);
+    padding: 20px;
+    border-radius: 4px;
+    // height: 380px;
+    // width: 400px;
+  }
+
+  .interview-heading {
+    font-family: $font_montserrat;
+    font-size: 24px;
+    font-weight: bold;
+  }
+
+  .interview-date {
+    display: flex;
+    justify-content: space-between;
+
+    h3 {
+      font-size: 18px;
+      font-weight: bold;
+      color: #2c2c2c;
+    }
+
+    span.int-date {
+      font-family: $font_open_sans;
+      font-size: 14px;
+      font-weight: 600;
+      color: #717171;
+    }
+
+    span.coins {
+      border: 1px solid #1f6bd9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #1f6bd9;
+      font-weight: 700;
+      background-color: #e6e6ff;
+      display: inline-block;
+      height: 26px;
+      width: 60px;
+
+      svg {
+        font-size: 18px;
+        color: #f4c92d;
+      }
+    }
+  }
+
+  .interview-img {
+    height: 20px;
+    margin-right: 5px;
+  }
+
+  .interview-summary-heading {
+    font-size: 14px;
+    font-weight: 600;
+    color: $color_brown_grey;
+  }
+
+  .interview-summary-div {
+    span {
+      font-size: 16px;
+      font-weight: 500;
+      color: #2c2c2c;
+      display: block;
+      margin-bottom: 15px;
+    }
+  }
+
+  .right-side {
+    .user-name {
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    p {
+      font-family: $font_open_sans;
+      font-size: 14px;
+      color: $color_brown_grey;
+    }
+  }
+
+  .inter-details {
+    display: flex;
+    justify-content: space-between;
+
+    span {
+      color: #636363;
+      font-size: 16px;
+      font-weight: 600;
+    }
+  }
+
+  .level-feedback {
+    margin-top: 15px;
+
+    span {
+      color: #636363;
+    }
+  }
+}
+
+.img-group40 {
+  position: fixed;
+  right: 35px;
+  bottom: 1px;
+}
+
+.interview-call-start {
+  height: 100vh;
+  overflow: scroll;
+  padding-bottom: 50px;
+
+  .interview-image-div {
+    padding: 0px !important;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0px 7px rgb(0 0 0 / 25%);
+
+    img {
+      max-height: 600px;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .end-call-btn {
+      display: flex;
+      padding: 10px 15px;
+      border-radius: 4px;
+      background-color: #e02020;
+      color: #ffffff;
+      cursor: pointer;
+      font-family: $font_montserrat;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .mute-btn {
+      display: flex;
+      padding: 10px 15px;
+      border-radius: 4px;
+      color: #ffffff;
+      cursor: pointer;
+      background-color: #1f6bd9;
+      font-family: $font_montserrat;
+      font-size: 14px;
+      font-weight: bold;
+    }
+  }
+
+  .interview-call-div {
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0px 7px rgb(0 0 0 / 25%);
+
+
+    .interview-heading {
+      font-family: $font_montserrat;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .interview-nav {
+      font-family: $font_montserrat !important;
+      font-size: 14px;
+      font-weight: 600;
+      color: #9e9e9e;
+
+      .active {
+        color: #1f6bd9;
+      }
+
+      .de-active {
+        color: #9e9e9e;
+      }
+
+      .nav-link {
+        padding: 14px 10px 10px 10px !important;
+        // border-bottom: 2px solid #1f6bd9 !important;
+      }
+    }
+
+    .low-hr {
+      background-color: #1f6bd9;
+      height: 2px;
+    }
+
+    .details-head {
+      font-family: $font_open_sans;
+      font-size: 12px;
+      font-weight: normal;
+      color: #666666;
+    }
+
+    .details-data {
+      font-family: $font_open_sans;
+      font-size: 16px;
+      font-weight: 600;
+      color: #212121;
+    }
+
+
+
+    .notes-view {
+      height: 450px;
+
+      .take-note-empty {
+        font-family: $font_open_sans;
+        font-size: 14px;
+        font-weight: normal;
+        color: #666666;
+      }
+
+      textarea:focus-visible {
+        outline-offset: 0px;
+        outline: none !important;
+      }
+
+
+      .add-note-input {
+        height: 80px;
+        width: 100%;
+        padding: 9px 13px 8px 14px;
+        border-radius: 2px;
+        border: solid 1px rgba(51, 51, 51, 0.1);
+        font-family: $font_open_sans;
+        font-size: 12px;
+        font-weight: 600;
+        color: #212121;
+      }
+
+      .note-list {
+        max-height: 340px;
+        overflow-y: scroll;
+      }
+
+      .note-box {
+        border-radius: 2px;
+        background-color: rgba(190, 190, 190, 0.1);
+
+        .note-text {
+          font-family: $font_open_sans;
+          font-size: 12px;
+          font-weight: 600;
+          color: #212121;
+        }
+
+        .note-date {
+          font-family: $font_open_sans;
+          font-size: 12px;
+          font-weight: 600;
+          color: #9e9e9e;
+        }
+
+        .note-btn {
+          padding: 4px 8px;
+          display: flex;
+          cursor: pointer;
+          border-radius: 4px;
+          border: solid 1px #1f6bd9;
+          background-color: #ffffff;
+          color: #1f6bd9;
+          font-family: $font_montserrat;
+          font-size: 10px;
+          font-weight: 600;
+
+          svg {
+            font-size: 12px;
+          }
+        }
+      }
+    }
+  }
+
+  .chat-now-btn {
+    display: flex;
+    padding: 10px 15px;
+    border-radius: 23.5px;
+    color: #ffffff;
+    cursor: pointer;
+    background-color: #1f6bd9;
+    font-family: $font_montserrat;
+    font-size: 13px;
+    font-weight: 600;
+  }
+}

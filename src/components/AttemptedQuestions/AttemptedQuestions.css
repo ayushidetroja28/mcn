@@ -1,0 +1,129 @@
+.attempted-question-button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: solid 1px rgba(31, 107, 217, 0.54);
+  background-color: rgba(31, 107, 217, 0.06);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.attempted-question-button.visited.no-response.active-question {
+  border: solid 1px rgba(31, 107, 217, 0.54);
+  background-color: rgba(31, 107, 217, 0.06);
+  color: #000;
+}
+
+.attempted-question-button.responded {
+  background-color: #7ed321;
+  border: solid 1px #7ed321;
+  color: #fff;
+}
+
+.attempted-question-button.responded.visited.flagged {
+  background-color: #fdd365;
+  border: solid 1px #fdd365;
+  color: #fff;
+}
+
+.attempted-question-button.visited.flagged {
+  background-color: #fdd365;
+  border: solid 1px #fdd365;
+  color: #fff;
+}
+
+.attempted-question-button.flagged {
+  background-color: #fdd365;
+  border: solid 1px #fdd365;
+  color: #fff;
+}
+
+.attempted-question-button.responded.visited {
+  background-color: #7ed321;
+  border: solid 1px #7ed321;
+  color: #fff;
+}
+
+.attempted-question-button.visited {
+  background-color: #e23531;
+  border: solid 1px #e23531;
+  color: #fff;
+}
+
+.take-survey-question-container {
+  display: flex;
+  justify-content: space-between;
+  height: 63vh;
+  position: relative;
+}
+
+.attemplted-question-container {
+  padding: 20px;
+  background-color: #ffffff;
+  margin-top: 10px;
+  border-radius: 4px;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.attempted-question-button-container {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+  width: 182px;
+  justify-content: flex-start;
+}
+
+.attemplted-question-header {
+  text-transform: uppercase;
+}
+
+.attempted-question-divider {
+  height: 1px;
+  background-color: #ebebeb;
+  margin: 15px 0;
+}
+
+.no-response.last {
+  background-color: #e23531;
+  border: solid 1px #e23531;
+  color: #fff;
+}
+
+.current-question.attempted-question-button {
+  border: solid 1px rgba(31, 107, 217, 0.54);
+  background-color: rgba(31, 107, 217, 0.06);
+  color: #000;
+}
+
+.current-question.attempted-question-button.no-response.last {
+  border: solid 1px rgba(31, 107, 217, 0.54);
+  background-color: red;
+  color: #000;
+}
+
+.current-question.attempted-question-button.responded.visited {
+  border: solid 1px rgba(31, 107, 217, 0.54);
+  background-color: rgba(31, 107, 217, 0.06);
+  color: #000;
+}
+
+.attempted-question-instructions-container {
+  text-align: center;
+  text-transform: uppercase;
+  color: #1f6bd9;
+  cursor: pointer;
+}
+
+.attempted-question-instructions-text {
+  margin-top: 20px;
+}
+
+.attemplted-question-container-survey {
+  overflow-y: scroll;
+  height: 40vh;
+}

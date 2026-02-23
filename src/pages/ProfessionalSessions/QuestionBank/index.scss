@@ -1,0 +1,40 @@
+.question-bank-bottom {
+    .fixed-bottom {
+        z-index: 1;
+        background-color: #ffffff;
+        margin-left: 260px;
+        // margin-right: 350px;
+    }
+}
+
+.rdw-editor-main {
+    height: 60vh;
+    padding-left: 25px;
+}
+
+.rdw-option-disabled {
+    opacity: 0.6;
+}
+
+.rdw-editor-toolbar {
+    background-color: #f4c92e;
+    border: none;
+    border-radius: 0;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    padding: 12px;
+}
+
+.rdw-option-wrapper {
+    border: none;
+    padding: 15px;
+}
+
+.rdw-dropdown-selectedtext {
+    text-decoration: none;
+    color: #000;
+}
+
+.rdw-colorpicker-option {
+    width: auto;
+}

@@ -1,0 +1,32 @@
+.project-add-links-urls-container {
+  min-height: 300px;
+}
+
+.project-add-link-remove-icon {
+  width: 15px;
+  cursor: pointer;
+}
+
+.project-add-link-list-text {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.project-add-link-list-item {
+  display: flex;
+  gap: 2em;
+  align-items: center;
+}
+
+.project-add-link-list-container {
+  margin: 10px 0;
+}
+
+.project-add-links-tags-container {
+  min-height: 300px;
+}
+
+.project-add-links-tags-list-container {
+  display: flex;
+  gap: 1em;
+}

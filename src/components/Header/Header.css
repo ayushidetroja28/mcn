@@ -1,0 +1,135 @@
+
+
+
+.header-div .header {
+  height: 55px;
+  min-width: 320px;
+  box-sizing: border-box;
+  z-index: 99999;
+  width: 100%;
+  position: fixed;
+  background-color: #fff;
+  box-shadow: 0 1px 5px 0 rgba(0, 0, 0, 0.1);
+  padding: 5px 0px;
+  background-color: #1f6bd9;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.header-div .header .header-left {
+  -webkit-box-flex: 0;
+  -ms-flex: 0 0 401px;
+  flex: 0 0 280px;
+  height: 60px;
+}
+
+.header-div .header .header-right {
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1;
+  flex: 1 1;
+  position: relative;
+}
+
+.header-div .header .header-right a.nav-link,
+.header-div .header .header-right .dropdown-item {
+  padding: 0 40px;
+  line-height: 30px;
+  color: #fff;
+  width: 41px;
+  height: 24px;
+  margin: 0 75px 0 0;
+  font-family: Montserrat;
+  font-size: 14px;
+  font-weight: 500;
+  
+  line-height: 14px;
+  
+  
+}
+
+.header-div .header .header-right .dropdown-item svg {
+  margin-right: 5px;
+}
+
+.logo {
+  /* 
+  display: block;
+  font-size: 22px;
+  font-weight: 600; */
+  width: 107px;
+  margin-left: 15px;
+  height: 14px;
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-top: 10px;
+  display: flex;
+
+
+  
+
+}
+
+.logo span {
+  color: #f4c92d;
+  margin-left: 0;
+}
+
+.last-menu {
+  border-right: 1px solid #faceae;
+  margin-right: 15px;
+}
+
+.prof-border {
+  border-left: 2px solid #2d79e7;
+}
+
+#dropdownUser {
+  color: #fff !important;
+}
+
+.header-div .icon-div {
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+}
+
+.header-div .icon-div .icon {
+  line-height: 40px;
+  padding-right: 6px;
+}
+
+.header-div .icon-div .icon svg {
+  font-size: 25px;
+  color: #f4c92d;
+}
+
+.header-div .icon-text h4 {
+  padding-left: 0px;
+  margin-bottom: 0px;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 10px;
+}
+.header-div .icon-text span {
+  font-size: 10px;
+  line-height: 10px;
+}
+.my {
+  width: 29px;
+  height: 15px;
+  margin:  0 0 5px;
+  color: white;
+}
+.CareerNext {
+  width: 107px;
+  height: 14px;
+  margin: 0 0 5px;
+  color:#f4c92e;
+}
+
+.header-avatar.img{
+  height: 70px;
+width: 50px;
+float: left;
+}

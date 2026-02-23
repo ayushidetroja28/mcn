@@ -1,0 +1,8 @@
+.cep-card-item-container:not(:last-child) {
+  margin-bottom: 20px;
+  border-radius: 2px;
+}
+
+.cep-card-item-wrapper{
+    border-radius: 8px;
+}

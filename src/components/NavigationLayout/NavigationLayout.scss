@@ -1,0 +1,341 @@
+.breadcrumbs-item {
+  text-decoration: none;
+  color: #6b6b6b;
+}
+
+.text-container {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+
+/* Text element to animate */
+.moving-text {
+  display: inline-block;
+  animation: slide 15s linear infinite;
+}
+
+.moving-text::after {
+  content: attr(data-text);
+  display: inline-block;
+  margin-left: 90%;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.nav-top-circle {
+  .rs-progress-circle-info {
+    top: 6px !important;
+    font-size: 13px !important;
+  }
+}
+
+.breadcrumbs-item small {
+  color: #6b6b6b;
+}
+
+.breadcrumbs-item.active {
+  color: #196ed9;
+}
+
+.breadcrumbs-item:last-child {
+  color: #1f6bd9;
+}
+
+.navigation-layout-container {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.navigation-layout-navbar-container {
+  background-color: #1f6bd9;
+  display: flex;
+  justify-content: flex-end;
+  height: 6vh;
+}
+
+.navigation-layout-links {
+  display: flex;
+  align-items: center;
+  width: 70%;
+  justify-content: flex-end;
+  gap: 2em;
+}
+
+.navigation-layout-right-container {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  margin-right: 1em;
+}
+
+.navigation-layout-left-container {
+  display: flex;
+  gap: 4em;
+}
+
+.navigation-layout-links p {
+  margin: 0;
+  color: #fff;
+}
+
+.navigation-layout-links small {
+  color: #fff;
+}
+
+.profile-score-container {
+  display: flex;
+  align-items: center;
+}
+
+.navigation-layout-user-image {
+  height: 25px;
+  border-radius: 50%;
+}
+
+.profile-score-manager-image {
+  height: 20px;
+  margin-right: 10px;
+}
+
+.token-container {
+  display: flex;
+  align-items: center;
+}
+
+.token-image {
+  height: 20px;
+  margin-right: 10px;
+}
+
+.user-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+}
+
+.nav-bar-links-dropdown {
+  margin-left: 10px;
+  height: 8px;
+}
+
+.profile-score-text-container,
+.token-text-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.notification-image,
+.calendar-image {
+  height: 25px;
+}
+
+.navigation-layout-divider {
+  background-color: #2e7ae8;
+  width: 2px;
+  height: 30px;
+}
+
+.caleder-container,
+.notification-container,
+.user-container {
+  display: flex;
+  align-items: center;
+}
+
+.navigation-layout-content-container-standard {
+  display: flex;
+  height: 95vh;
+  margin-top: 50px;
+  position: relative;
+}
+
+.navigation-layout-content-container.navigation-layout-collapsable-content-container {
+  display: block;
+}
+
+.sidebar-header-container {
+  padding: 0 20px;
+}
+
+.sidebar-header {
+  margin: 25px 0;
+}
+
+.navigation-layout-sidebar-container {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.navigation-layout-container-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ededed;
+  margin-bottom: 20px;
+}
+
+.navigation-layout-nav-link-container {
+  display: flex;
+  align-items: center;
+}
+
+.navigation-container-nav-link .navigation-layout-nav-link-container {
+  border-left: 5px solid rgba(255, 255, 255, 0);
+  height: 36px;
+  margin-bottom: 10px;
+}
+
+.navigation-container-nav-link.active .navigation-layout-nav-link-container {
+  color: #1e6cd9;
+  border-left: 5px solid #1e6cd9;
+}
+
+.navigation-container-nav-link {
+  text-decoration: none;
+  color: #696969;
+}
+
+.nav-link-image {
+  height: 20px;
+  width: 25px;
+  margin: 0 20px;
+}
+
+.my-survey-link-text {
+  margin: 0;
+}
+
+.my-survey-image {
+  background-repeat: no-repeat;
+  width: 22px;
+  background-size: 100%;
+}
+
+.active .my-survey-image {
+  background-repeat: no-repeat;
+  width: 22px;
+  background-size: 100%;
+}
+
+.requested-surveys-image {
+  background-repeat: no-repeat;
+  width: 22px;
+  background-size: 100%;
+}
+
+.active .requested-surveys-image {
+  background-repeat: no-repeat;
+  width: 22px;
+  background-size: 100%;
+}
+
+.navigation-layout-outlet {
+  background-color: #fafafa;
+  width: 100%;
+  /* overflow: scroll; */
+}
+
+.navigation-quote-container {
+  margin: 0 23px 15px 30px;
+}
+
+.navigation-quote {
+  color: #212121;
+}
+
+.navigation-quote-2 {
+  color: #9e9e9e;
+}
+
+.requested-surveys-image.nav-link-image {
+  height: 25px;
+}
+
+.navigation-layout-survey-outlet,
+.navigation-layout-assignment-outlet,
+.navigation-layout-job-outlet,
+.navigation-layout-test-review-outlet,
+.navigation-layout-cep-outlet,
+.navigation-layout-training-outlet,
+.navigation-layout-project-outlet {
+  overflow-y: scroll;
+}
+
+.navigation-layout-cep-outlet {
+  padding-bottom: 70px;
+}
+
+@media screen and (max-width: 992px) {
+  .navigation-layout-content-container-standard .survey-grid-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media screen and (max-width: 1340px) {
+  .navigation-layout-content-container-standard .survey-grid-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media screen and (max-width: 890px) {
+  .navigation-layout-content-container-standard .home-header {
+    margin-bottom: 15px;
+  }
+
+  .navigation-layout-content-container-standard .survey-grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navigation-layout-content-container-standard .home-controls-container {
+    justify-content: space-between;
+  }
+}
+
+@media screen and (max-width: 610px) {
+  .navigation-layout-content-container-standard .survey-grid-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media screen and (max-width: 845px) {
+  .navigation-layout-content-container-standard .home-header-container {
+    flex-direction: column;
+  }
+}
+
+.navigation-layout-content-container.navigation-layout-collapsable-content-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (max-width: 990px) {
+  .navigation-layout-sidebar-container {
+    display: none;
+  }
+
+  .navigation-layout-content-container.navigation-layout-collapsable-content-container .navigation-layout-sidebar-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+@media screen and (min-width: 990px) {
+  .navigation-layout-content-container.navigation-layout-collapsable-content-container {
+    display: none;
+  }
+}
